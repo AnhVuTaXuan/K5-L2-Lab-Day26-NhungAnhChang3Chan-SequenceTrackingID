@@ -1,14 +1,14 @@
 {
   "phase": 2,
-  "status": "local_review_candidate_not_pushed",
+  "status": "local_review_updated_2026_12_13",
   "base_commit": "38bd7ee",
   "inputs_sha256": {
-    "nop_bai/p2/1.json": "124cb7bf5b0e2eb2947c205c94340c5ad67dc647f5dd02c63479585205b650cd",
+    "nop_bai/p2/1.json": "ae42ff2f9975165ad505f538c03bee7184c0b911e3b9742b10b9e01991987d9f",
     "nop_bai/p2/2.json": "2dd6b809c7e446ffd551d7443fdf2453df7e262563eee3acb208d0087bf0138b",
     "nop_bai/p2/3.json": "a41c5534adf15bcbe54b4ba7377ebe00880a749c3e08532cbe82c839bec6b5ae"
   },
   "group_output": "nop_bai/p2/nhom.json",
-  "group_sha256": "632960cf40ffa5c5b01f90b0f792f81e1373f8ab58ea78503db8eb37ffe4226f",
+  "group_sha256": "8e985926e6c5670b925e41639b26a76e61d8f0d8b7bdd221222dcec581dc7cb3",
   "tracks": 17,
   "gids": [
     "1",
@@ -144,5 +144,22 @@
       "uncertain": true,
       "occlusion_attribute": null
     }
-  ]
+  ],
+  "sparse_frames_review": {
+    "frames": [
+      [
+        3,
+        7,
+        9
+      ],
+      [
+        17,
+        9,
+        3
+      ]
+    ],
+    "occluded": false,
+    "uncertain": "có",
+    "status": "geometry_and_threshold_acceptance_pending"
+  }
 }

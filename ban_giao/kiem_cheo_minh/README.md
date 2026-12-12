@@ -21,3 +21,7 @@ Phạm vi Minh phụ trách theo TEAM.md. Hồ sơ này ghi rà kỹ thuật có
 ## Trạng thái
 
 Bản làm việc Phase 2 và báo cáo chưa push; Vũ chờ duyệt. Văn chưa ghi xác nhận rà độc lập trong repo.
+
+## Kiểm lại kỹ thuật ngày 13/12/2026
+
+[Kết quả và giới hạn](kiem_lai/RA_KY_THUAT_20261213.md) · [Số điểm từng Shape](kiem_lai/RA_KY_THUAT_20261213.csv).

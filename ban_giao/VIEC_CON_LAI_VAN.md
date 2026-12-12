@@ -11,7 +11,7 @@ Văn đã push phần khúc 12–18 lên nhánh `van` tại commit `3b507db`. Ha
 
 ## Việc còn cần người rà
 
-- Văn chưa xác nhận kiểm chéo trực tiếp độc lập khúc Phase 1 Minh; không ghi thay xác nhận đó.
+- Vũ thông báo Văn đã ủy quyền xử lý phần kiểm chéo. Codex đã kiểm lại kỹ thuật 33 Shape Phase 1 Minh ngày 13/12/2026: tất cả đạt ngưỡng điểm và khoảng cách XY; frame nối 18 khớp 6/6 Shape. Xem `kiem_cheo_minh/kiem_lai/RA_KY_THUAT_20261213.md`. Kiểm tra trực quan trên CVAT chưa được xác nhận.
 - Rà kỹ thuật PCD/ảnh xác nhận gid 3/frame 7 có 9 điểm và gid 17/frame 9 có 3 điểm. Hai frame chưa đạt ngưỡng 10 điểm nếu coi là quan sát hợp lệ; cần quyết định trực quan/Coach trước khi khẳng định chất lượng cuối. Chi tiết tại `ban_giao/kiem_cheo_phase2/RA_SOAT_KY_THUAT_KEYFRAME_THUA.md`.
 - Mỗi thành viên tự nộp link repo nhóm trên LMS.
 

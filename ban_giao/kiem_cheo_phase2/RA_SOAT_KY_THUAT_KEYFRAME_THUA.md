@@ -25,3 +25,7 @@
 Kết luận kỹ thuật: **giữ nguyên tạm thời để bảo toàn Track, nhưng đánh dấu hai frame này là chưa được nghiệm thu theo ngưỡng điểm**. Chưa sửa annotation. Cần người có quyền chốt quy ước xem trực quan trên CVAT/đối chiếu Coach; nếu chấp nhận ngoại lệ phải có quyết định thật của người đó. Văn chưa được ghi là đã xác nhận.
 
 Nguồn: `nop_bai/p2/1.json`, `nop_bai/p2/nhom.json`, point cloud và ảnh camera frames 7–10 trong `cvat/d26_nhom_backup.zip`.
+
+## Cập nhật 13/12/2026 (thay trạng thái cờ nêu trên)
+
+Đã đếm lại đúng 9/3 điểm và tắt Occluded trong P2/1 và bản ghép vì chưa có căn cứ che hoàn toàn. Giữ uncertain=có, Track/gid và hình học. Đã ghép kiểm tra độc lập từ ba khúc: 0 khác biệt, các cuboid hoạt động và cờ khớp bản nhóm. Hồ sơ checksum đã cập nhật. Vẫn chưa nghiệm thu hai frame theo ngưỡng 10 điểm; cần quy ước cụ thể cho nội suy còn 1–9 điểm hoặc hiệu chuẩn camera để rà hình học.

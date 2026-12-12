@@ -22,3 +22,7 @@ Bằng chứng kiểm tra và lựa chọn: `ban_giao/duyet_10_ca_minh.json`.
 ## Rà lại phạm vi 40 m sau khi ghép Phase 2
 
 Theo quy ước đo ngang từ gốc đến tâm và ngưỡng tối đa 40 m, đã loại 24 shape records ngoài vùng khỏi bản Phase 1 làm việc; gid 19/20 và Car gid 18 khỏi Phase 2; Van gid 14 bắt đầu ở frame 2. Bản gốc trong goc/ không đổi.
+
+## Sửa cờ hai frame thưa điểm — 13/12/2026
+
+Codex thực hiện theo yêu cầu Vũ: tắt Occluded tại gid 3/frame 7 (9 điểm) và gid 17/frame 9 (3 điểm) trong P2/1 và bản ghép. Không có bằng chứng che hoàn toàn 0 điểm để dùng cờ này. Giữ một Track/gid, hình học và uncertain=có; không gán occlusion=0/1/2 vì guideline giới hạn thuộc tính đó cho vật còn ít nhất 10 điểm. Đây là sửa cờ có căn cứ, chưa phải nghiệm thu ngưỡng điểm hay xác nhận Coach chấp nhận nội suy 1–9 điểm. Bản gốc giữ nguyên.
