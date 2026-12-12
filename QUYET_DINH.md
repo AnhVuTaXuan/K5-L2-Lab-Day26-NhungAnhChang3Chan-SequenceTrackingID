@@ -12,7 +12,7 @@
 | 6 | 18–24 | A | Hatchback là Car, Track riêng với Mercedes; giữ nhận diện và kích thước | Minh đã duyệt, đã áp dụng ở nháp |
 | 7 | 18–24 | A | Ba người gần nhau là ba Pedestrian/Track riêng; nối theo trang phục và quỹ đạo | Minh đã duyệt, đã áp dụng ở nháp |
 | 8 | 18–24 | A | Không gán cột biển báo, xe buýt lớn ngoài năm lớp và xe đạp dựng không người | Minh đã duyệt, đã áp dụng |
-| 9 | 0 | B | Áp dụng khoảng cách theo tâm. Tâm van đang ước lượng khoảng 41 m, ngoài ngưỡng nên không thêm Shape ở 0 | Minh đã duyệt; giá trị khoảng cách là ước lượng |
+| 9 | 0 | B | Đo ngang từ gốc tọa độ frame 0 đến tâm Van (41,1413; 3,1504) m được 41,26 m. Mép gần nhất 38,77 m. Dùng giá trị theo tâm để xử lý VU-QC05 | Minh đã chọn cách đo theo tâm. Vũ áp dụng cho frame 0 và bỏ Shape trong bản làm việc. Backup thiếu vị trí cảm biến theo frame |
 | 10 | 12 | A | Giữ một Cyclist cho người và xe. Hai người cạnh cây có 96 và 90 điểm trong các khối đề xuất; bổ sung hai Pedestrian | Minh đã duyệt, đã kiểm tra và bổ sung |
 
 Các frame dưới ngưỡng điểm ở ca 3–4 vẫn là trạng thái ước lượng trong Track nháp, không được dùng để tuyên bố có Shape quan sát đủ điểm. Khi ghép với nhóm cần kiểm tra lại cùng gid và quy ước cho đoạn thưa điểm.
