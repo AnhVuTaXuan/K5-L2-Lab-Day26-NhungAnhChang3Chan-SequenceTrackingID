@@ -34,4 +34,4 @@ Theo [TEAM.md](../../TEAM.md), Vũ phụ trách khúc frame 0–12 và tổng h�
 
 Việc kiểm tra hai frame nối sau mỗi lần cập nhật giúp phát hiện các vật bị thiếu dù phép ghép hình học không báo sai khác. Với các đoạn ít điểm, cần ghi rõ số điểm, mức chắc chắn và quyết định của nhóm; không để uncertain thay cho ngưỡng trong guideline.
 
-Codex hỗ trợ rà dữ liệu, nối thử gid 3, chạy công cụ ghép, kiểm tra các khoảng frame và cập nhật hồ sơ. Bản hiện tại chưa push, để nhóm duyệt.
+Codex hỗ trợ rà dữ liệu, nối thử gid 3, chạy công cụ ghép, kiểm tra các khoảng frame và cập nhật hồ sơ. Bản đồng bộ đã push lên main tại commit `aaa0941`; các keyframe thưa điểm và lượt kiểm độc lập trực tiếp của Văn vẫn được ghi rõ là còn chờ.
