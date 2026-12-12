@@ -2,6 +2,8 @@
 
 ## Thông tin và phân công
 
+Email: 26ai.minhdh3@vinuni.edu.vn
+
 STT 3, nhóm NhungAnhChang3Chan, K5-L2. Khúc phụ trách: frame 18–24, gồm hai đầu. Nhiệm vụ: gán cuboid và tracking đoạn cuối, nhận gid từ Văn ở frame 18, tổng hợp SO_ID.csv của cả nhóm, kiểm chéo Vũ ở 0–12.
 
 ## Kết quả

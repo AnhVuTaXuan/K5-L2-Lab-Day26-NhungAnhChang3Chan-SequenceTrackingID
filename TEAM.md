@@ -8,13 +8,13 @@
 
 ## Thành viên
 
-STT là tên tệp JSON cá nhân ở cả hai phase. Hai khúc liền nhau cùng gán frame gối. Email sẽ được bổ sung sau.
+STT là tên tệp JSON cá nhân ở cả hai phase. Hai khúc liền nhau cùng gán frame gối.
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-| 1 | Tạ Xuân Anh Vũ | 2A202603173 | | 0–12 | Trưởng nhóm, giữ biên bản kiểm chéo, ghép và tự kiểm hai phase, tổng hợp báo cáo nhóm |
-| 2 | Trần Anh Văn | 2A202603058 | | 12–18 | Giữ sổ quyết định, kiểm chéo khúc của Minh |
-| 3 | Đinh Hữu Minh | 2A202603129 | | 18–24 | Giữ sổ ID, kiểm chéo khúc của Vũ |
+| 1 | Tạ Xuân Anh Vũ | 2A202603173 | 26ai.vutxa@vinuni.edu.vn | 0–12 | Trưởng nhóm, giữ biên bản kiểm chéo, ghép và tự kiểm hai phase, tổng hợp báo cáo nhóm |
+| 2 | Trần Anh Văn | 2A202603058 | 26ai.vanta3@vinuni.edu.vn | 12–18 | Giữ sổ quyết định, kiểm chéo khúc của Minh |
+| 3 | Đinh Hữu Minh | 2A202603129 | 26ai.minhdh3@vinuni.edu.vn | 18–24 | Giữ sổ ID, kiểm chéo khúc của Vũ |
 
 Vũ kiểm chéo khúc của Văn. Trong Phase 2, Vũ bàn giao `gid` cho Văn ở frame 12, rồi Văn bàn giao cho Minh ở frame 18.
 
