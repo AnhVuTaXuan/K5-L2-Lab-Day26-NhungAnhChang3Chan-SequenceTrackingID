@@ -1,50 +1,39 @@
 # Báo cáo nhóm — Day 26
 
-**Bản nháp báo cáo.** Kết quả kiểm tra và bàn giao tại [biên bản Phase 2](../../ban_giao/kiem_cheo_phase2/README.md).
+**Bản local để nhóm duyệt trước khi push/nộp LMS.** Số liệu bên dưới phản ánh các tệp làm việc hiện tại; bản gốc trong goc/ được giữ nguyên.
 
 ## 1. Thông tin nhóm
 
-- Tên nhóm: Những Anh Chàng 3 Chân
-- Số thành viên: 3
-- Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
+- Nhóm: Những Anh Chàng 3 Chân, K5-L2
+- Thành viên: Tạ Xuân Anh Vũ (2A202603173), Trần Anh Văn (2A202603058), Đinh Hữu Minh (2A202603129)
+- Khúc và vai trò: xem TEAM.md.
 
-## 2. Quy trình phối hợp và hiệu chỉnh
+## 2. Kết quả ghép
 
-Tóm tắt kết quả buổi hiệu chỉnh frame 0 và frame 12 (số điểm bất đồng ban đầu, các quy ước nhóm đã chốt trong `QUYET_DINH.md`).
-
-...
-
-## 3. Số liệu bất đồng trước và sau xử lý
-
-Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép đầu tiên và sau khi cả nhóm sửa xong:
-
-| Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
-|---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | 0 | 0 | Hai frame gối dùng chung mốc đầu vào. Rà ảnh và LiDAR phát hiện một người thiếu tại frame 18 và bổ sung vào hai bản làm việc. |
-| Phase 2 (`khac_biet_p2.csv`) | ... | ... | ... |
-
-Bản ghép Phase 1 tại commit `1b89f01` có 270 Shape trên 25 frame. Các khúc 0–12, 12–18 và 18–24 lần lượt có 176, 64 và 51 Shape trước khi loại hai phần trùng ở frame gối. Xem `KIEM_CHEO.md` để đối chiếu phạm vi rà nội dung.
-
-## 4. Ba ca khó nhất
-
-Nêu 3 trường hợp khó nhất nhóm gặp phải (ghi rõ frame, vật / `gid`, các ý kiến khác nhau, cách nhóm chốt và lý do):
-
-1. ...
-2. ...
-3. ...
-
-## 5. Trách nhiệm theo phân công
-
-| Thành viên | Khúc | Trách nhiệm |
+| Phase | Kết quả hiện tại | Đối chiếu |
 |---|---|---|
-| [Tạ Xuân Anh Vũ](2A202603173_TaXuanAnhVu.md) | 0–12 | Ghép, tự kiểm và tổng hợp biên bản nhóm |
-| [Trần Anh Văn](2A202603058_TranAnhVan.md) | 12–18 | Giữ sổ quyết định và đối chiếu hai frame gối |
-| [Đinh Hữu Minh](2A202603129_DinhHuuMinh.md) | 18–24 | Nối khúc cuối, tổng hợp sổ gid và kiểm chéo khúc đầu |
+| Phase 1 | 249 Shape trên 25 frame | 0 khác biệt ở frame nối; loại nhãn có tâm ngoài 40 m theo quy ước đo tâm |
+| Phase 2 | 17 Track (gid 1–17), 256 Track-frame đang hoạt động | 0 khác biệt; frame 12 khớp 12/12, frame 18 khớp 7/7 |
+| Sổ ID | 17 gid, liên tục từ 1 đến 17 | gid và khoảng frame đầu/cuối khớp Track ghép |
 
-Xem [TEAM.md](../../TEAM.md) và [gói bàn giao](../../ban_giao/BAN_GIAO_VU_KHUC_12_18.md) để đối chiếu hồ sơ từng khúc.
+Bản ghép Phase 1: nop_bai/p1/nhom.json. Bản ghép Phase 2: nop_bai/p2/nhom.json. Phiếu ghép, checksum và CSV nối nằm trong ban_giao/kiem_cheo_phase1/ và ban_giao/kiem_cheo_phase2/.
 
-## 6. Nếu làm lại (đề xuất bổ sung guideline)
+## 3. Các quyết định và hiệu chỉnh
 
-Những quy ước nào nhóm thấy nên bổ sung vào `GUIDELINE.md` hoặc quy trình kiểm chéo để giảm sai lệch giữa các thành viên:
+1. Bổ sung Pedestrian gid 15 tại frame 18; khối có 32 điểm và được đánh dấu truncated/occluded theo biên ảnh.
+2. Nối Mercedes gid 3 qua frames 16–20; giữ một Track và bật Occluded frames 17–20.
+3. Loại các tâm ngoài 40 m khỏi các bản làm việc: 15 cuboid Pedestrian gid 19/20, Van ở frame 1, và Car gid 18 tại frames 18–24. SO_ID.csv hiện còn 17 gid. Bản goc/ giữ nguyên.
+4. Áp dụng đo khoảng cách ngang từ gốc đến tâm theo quyết định nhóm; gid 14 bắt đầu ở frame 2.
 
-...
+Hai frame thưa điểm được đánh dấu cờ Occluded và uncertain, giữ cùng Track/gid: Car gid 3 frame 7 có 9 điểm; Pedestrian gid 17 frame 9 có 3 điểm. Bỏ thuộc tính occlusion ở hai frame vì dưới 10 điểm. Các keyframe P2 còn lại không bị đánh dấu Occluded có ít nhất 12 điểm; P1 thấp nhất 11 điểm.
+
+## 4. Kiểm chéo và giới hạn
+
+- Ghép Phase 1/2 và tự kiểm cấu trúc không báo sai khác ở frame nối.
+- Các bản làm việc và một phần hồ sơ rà được chuẩn bị với hỗ trợ Codex; Văn cần trực tiếp rà bằng chứng trước khi xác nhận kiểm chéo độc lập phần Minh.
+- Gói bàn giao cho Văn nằm tại ban_giao/GOI_VAN_DE_PUSH.zip.
+- Bản đồng bộ đang được đưa lên main; từng thành viên tự nộp link repo nhóm trên LMS. Hai keyframe thưa điểm và lượt kiểm chéo độc lập trực tiếp của Văn vẫn được ghi là chưa nghiệm thu/chưa xác nhận.
+
+## 5. Bài học
+
+Dùng thống nhất một cách đo phạm vi 40 m; đo điểm trong cuboid và đối chiếu camera trước khi kết luận che khuất; giữ nguyên bản gốc cá nhân để chấm phần độc lập.

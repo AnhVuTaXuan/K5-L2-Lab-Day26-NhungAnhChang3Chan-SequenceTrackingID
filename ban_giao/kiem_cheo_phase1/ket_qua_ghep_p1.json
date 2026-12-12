@@ -1,0 +1,30 @@
+{
+  "phase": 1,
+  "status": "local_review_candidate_not_pushed",
+  "group_output": "nop_bai/p1/nhom.json",
+  "group_sha256": "1c9aa0fe33cfc6cda343e79c442a7069cebb7044d83adbd9c6ea7623970b900e",
+  "shapes": 249,
+  "frames": 25,
+  "boundary_differences": 0,
+  "boundary_report": "ban_giao/kiem_cheo_phase1/khac_biet_p1.csv",
+  "working_chunks": {
+    "nop_bai/p1/1.json": {
+      "sha256": "b176764105446bd765fb6ccfb246fa4ad5270447b51b3515eb1a79071ae58611",
+      "shapes": 175
+    },
+    "nop_bai/p1/2.json": {
+      "sha256": "903599c4fd9ef117bb6ee7887cf4a977b4acefe617a53157670584ff1e935efc",
+      "shapes": 59
+    },
+    "nop_bai/p1/3.json": {
+      "sha256": "5d2d028841c99819a71843f5e58b2a62c8e8d230a02c81c4c1ead180146c2bdd",
+      "shapes": 33
+    }
+  },
+  "originals_preserved": {
+    "nop_bai/p1/goc/1.json": "eed206f4da8906da46617e6cd35724ff882a18d843109512404fbb2e99b0a16a",
+    "nop_bai/p1/goc/2.json": "ef851fd67eb4543a9befbf53f4ac4e83242d562a2609caf364d9360dfa3273d4",
+    "nop_bai/p1/goc/3.json": "51f89278ab8e2087de9a5354fc911f5e9e1039762fea0d0b54dc1e896ead042d"
+  },
+  "excluded_out_of_range_shape_records": 24
+}

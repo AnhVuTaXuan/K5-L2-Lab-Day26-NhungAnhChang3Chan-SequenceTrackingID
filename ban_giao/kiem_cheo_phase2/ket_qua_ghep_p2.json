@@ -1,0 +1,148 @@
+{
+  "phase": 2,
+  "status": "local_review_candidate_not_pushed",
+  "base_commit": "38bd7ee",
+  "inputs_sha256": {
+    "nop_bai/p2/1.json": "124cb7bf5b0e2eb2947c205c94340c5ad67dc647f5dd02c63479585205b650cd",
+    "nop_bai/p2/2.json": "2dd6b809c7e446ffd551d7443fdf2453df7e262563eee3acb208d0087bf0138b",
+    "nop_bai/p2/3.json": "a41c5534adf15bcbe54b4ba7377ebe00880a749c3e08532cbe82c839bec6b5ae"
+  },
+  "group_output": "nop_bai/p2/nhom.json",
+  "group_sha256": "632960cf40ffa5c5b01f90b0f792f81e1373f8ab58ea78503db8eb37ffe4226f",
+  "tracks": 17,
+  "gids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "track_frame_instances": 256,
+  "serialized_track_shapes": 269,
+  "instances_per_frame": {
+    "0": 13,
+    "1": 14,
+    "2": 14,
+    "3": 16,
+    "4": 14,
+    "5": 15,
+    "6": 15,
+    "7": 14,
+    "8": 14,
+    "9": 13,
+    "10": 12,
+    "11": 12,
+    "12": 12,
+    "13": 10,
+    "14": 9,
+    "15": 9,
+    "16": 7,
+    "17": 7,
+    "18": 7,
+    "19": 6,
+    "20": 5,
+    "21": 5,
+    "22": 5,
+    "23": 4,
+    "24": 4
+  },
+  "boundary_checks": {
+    "frame_12_expected": 12,
+    "frame_12_matched": 12,
+    "frame_18_expected": 7,
+    "frame_18_matched": 7,
+    "difference_rows": 0,
+    "csv": "ban_giao/kiem_cheo_phase2/khac_biet_p2.csv"
+  },
+  "so_id_ranges_match_tracks": true,
+  "gid3_bridge": {
+    "frames": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "lidar_points_frame_16": 29,
+    "lidar_points_frames_17_20": 0,
+    "occluded_frames": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "reason": "Camera frames 15–24 support parked-car continuity while the blue van passes; bridge applied to working chunks only."
+  },
+  "excluded_out_of_range_tracks": [
+    {
+      "gid": 19,
+      "frames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "center_range_m": [
+        47.61,
+        49.57
+      ]
+    },
+    {
+      "gid": 20,
+      "frames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "center_range_m": [
+        47.91,
+        49.75
+      ]
+    }
+  ],
+  "locked_phase1_followup": "Phase 1 working labels outside 40 m were removed; all personal originals preserved.",
+  "member_originals_sha256": {
+    "nop_bai/p2/goc/2.json": "c336d2e1cb493102d9ce0f383fa8df7e3620829951ca5967defcdcbc08ba4d53",
+    "nop_bai/p2/goc/3.json": "75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b"
+  },
+  "so_id_sha256": "b159c6d4d55c7cb0210e53f0548100edf5edb858748267dc5e53f15f1288b138",
+  "sparse_occlusion_keyframes": [
+    {
+      "gid": 3,
+      "frame": 7,
+      "points": 9,
+      "occluded": true,
+      "uncertain": true,
+      "occlusion_attribute": null
+    },
+    {
+      "gid": 17,
+      "frame": 9,
+      "points": 3,
+      "occluded": true,
+      "uncertain": true,
+      "occlusion_attribute": null
+    }
+  ]
+}

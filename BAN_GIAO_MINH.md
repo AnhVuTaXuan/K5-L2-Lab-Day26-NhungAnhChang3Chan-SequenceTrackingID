@@ -1,18 +1,14 @@
 # Đinh Hữu Minh · 2A202603129 · STT 3
 
-## Minh bàn giao Phase 2, frame 18–24
+## Bản Minh bàn giao
 
-Từ bản ghép Phase 1 tại `1b89f01` và dữ liệu trên `main` tại `3042003`, Minh đã nhập và xuất lại qua CVAT local (task 62). Hai tệp `nop_bai/p2/3.json` và `nop_bai/p2/goc/3.json` giống hệt nhau trước kiểm chéo. Có 9 Track và 1 Shape đơn, tổng số cuboid hiện theo frame lần lượt là 9, 8, 7, 8, 8, 7, 7.
+Phase 1 khúc 18–24, hiệu chỉnh frame 0/12, Phase 2 nháp và sổ ID tại commit a10c21e; các bản gốc cá nhân được lưu trong nop_bai/p1/goc/ và nop_bai/p2/goc/.
 
-- Frame 18 khớp 9/9 về lớp, gid và toàn bộ 16 giá trị hình học với khúc giữa. Đã đồng bộ kích thước cả đoạn, kể cả gid 2, 11, 12, 13. Gid 15 ở mép trái chỉ hiện tại frame 18 trong khúc Minh.
-- Gid 2 kết thúc ở 19, Outside từ 20. Van gid 14 kết thúc ở 22, Outside từ 23.
-- Giữ gid 3 cho Mercedes đỗ giữa xe gần và hatchback gid 18. Ảnh 15 và 21–24 cùng vị trí đỗ tương đối, van xanh đi qua che xe. Bản ghép thử giữ khoảng trống 16–20 và nối lại ở 21. Nhờ Văn và Vũ kiểm thêm nhận diện này.
-- Gid 19 tại 19 và gid 20 tại 22, 24 lần lượt có 3, 3, 8 điểm trong hộp. Dựa vào ảnh và quỹ đạo, giữ mã với occlusion=2 và uncertain=có. Đây là ước lượng, đặc biệt ở cuối chuỗi. Cần Văn rà trực quan độc lập.
+## Kết quả rà lại sau bàn giao
 
-Ghép thử với `tools/ghep.py --track` cho 20 Track, 275 lượt hiện, 0 khác biệt ở frame 12 và 18. Đã đối chiếu lớp, kích thước cố định và khoảng frame của 20 gid với SO_ID.csv. Không cấp mã mới. Vũ phụ trách ghép chính thức và tự kiểm nhóm.
+- Mercedes gid 3 đã được nối qua frames 16–20 trong các tệp Phase 2 làm việc; giữ nguyên kích thước và bật Occluded frames 17–20. Frame 18 khớp 7/7 vật trong phạm vi 40 m giữa khúc Văn và Minh.
+- Hai người gid 19/20 có tâm cách gốc 47,6–49,8 m ở frames 17–24, vượt giới hạn 40 m. Đã bỏ khỏi nop_bai/p2/2.json, nop_bai/p2/3.json, bản ghép Phase 2 và SO_ID.csv; các tệp gốc cá nhân không sửa.
+- 24 shape records có tâm ngoài 40 m đã được loại khỏi các bản Phase 1 làm việc; goc/ giữ nguyên.
+- Bản ghép Phase 2 hiện có 17 Track (gid 1–17), 256 Track-frame đang hoạt động, frame 12 khớp 12/12, frame 18 khớp 7/7, 0 khác biệt ở biên. Phiếu ghép/checksum tại ban_giao/kiem_cheo_phase2/ket_qua_ghep_p2.json.
 
-## Hồ sơ
-
-- Phase 1 có 51 Shape sau khi bổ sung gid 15 (gid chỉ điền ở Phase 2). Bản gốc giữ nguyên 50 Shape.
-- [Đối chiếu 10 vật](ban_giao/DOI_CHIEU_GID_MINH.csv) · [10 lựa chọn đã duyệt](ban_giao/duyet_10_ca_minh.json) · [Hồ sơ kiểm chéo phần Minh](ban_giao/kiem_cheo_minh/README.md) · [Kiểm lại Vũ](ban_giao/kiem_cheo_vu/kiem_lai_176/README.md)
-- [Cách mở trên CVAT](ban_giao/README.md) · [Tự kiểm](ban_giao/tu_kiem_truoc_ban_giao.txt) · [Báo cáo](report/team/2A202603129_DinhHuuMinh.md)
+Bản đồng bộ hiện được chuẩn bị đưa lên main. Rà kỹ thuật có hỗ trợ Codex; Văn chưa xác nhận lượt kiểm độc lập trực tiếp. Hai keyframe gid 3/frame 7 và gid 17/frame 9 có 9/3 điểm, chưa nghiệm thu ngưỡng 10 điểm; xem biên bản rà kỹ thuật. Ngoại lệ nhóm 3 và sử dụng AI đã được Vũ báo Coach duyệt, nhưng tài liệu RULES.md/SUBMISSION.md trong repo vẫn nêu quy định khác; cần lưu xác nhận Coach trước khi nộp public. Mỗi thành viên vẫn tự nộp link repo trên LMS.

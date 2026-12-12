@@ -18,3 +18,7 @@
 Các frame dưới ngưỡng điểm ở ca 3–4 vẫn là trạng thái ước lượng trong Track nháp, không được dùng để tuyên bố có Shape quan sát đủ điểm. Khi ghép với nhóm cần kiểm tra lại cùng gid và quy ước cho đoạn thưa điểm.
 
 Bằng chứng kiểm tra và lựa chọn: `ban_giao/duyet_10_ca_minh.json`.
+
+## Rà lại phạm vi 40 m sau khi ghép Phase 2
+
+Theo quy ước đo ngang từ gốc đến tâm và ngưỡng tối đa 40 m, đã loại 24 shape records ngoài vùng khỏi bản Phase 1 làm việc; gid 19/20 và Car gid 18 khỏi Phase 2; Van gid 14 bắt đầu ở frame 2. Bản gốc trong goc/ không đổi.

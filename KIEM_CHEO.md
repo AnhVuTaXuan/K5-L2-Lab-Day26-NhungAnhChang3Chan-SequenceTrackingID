@@ -39,50 +39,32 @@ Vũ nhờ trợ lý AI kiểm tra trên bản `bedf2ee`, đối chiếu ảnh ca
 | Mã | Frame | Phát hiện và bằng chứng | Trạng thái |
 |---|---:|---|---|
 | P1-QC18 | 18 | Nghi thiếu người đi bộ bị che, sát mép trái. Ảnh còn thấy đầu và vai, vùng ứng viên quanh (24,98; 8,68; 1,24) m có 32 điểm. So quỹ đạo từ frame 17, nếu khớp thì bổ sung ở cả hai bản làm việc tại frame gối và rà occlusion, truncated. | Vũ bổ sung với hỗ trợ AI vào hai bản làm việc. Khối có 32 điểm, đánh dấu che khuất và cắt mép |
-| P1-QC24 | 24 | Nghi thiếu người xa phía trong vỉa hè. Ảnh còn thấy người tại vùng nối tiếp từ frame 23. Hộp thử quanh (47,39; -4,75; 1,50) m có 42 điểm, trong khi hộp thử phía ngoài chỉ có 9 điểm. Rà ba hình chiếu và ngưỡng 40 m trước khi chốt. | Đã đối chiếu lại: bản Minh đã có đúng người phía trong tại (47,36; -4,86), 45 điểm. Giữ Shape này |
-| P1-QC17 | 17 | Xe đỗ xa ở khoảng (39,46; 6,29) m có 11 điểm. Hai người xa ở khoảng (49,26; -5,47) và (49,34; -6,40) m có 26 điểm mỗi hộp. Cần kiểm lại sự tương ứng giữa ảnh và cụm điểm, cùng phạm vi gán. | Cần đối chiếu |
-| P1-QC19–22 | 19, 22 | Kiểm thử các hộp ước tính cho người xa bị gián đoạn tại (48,68; -5,30) và (48,03; -6,20) m, lần lượt có 3 và 4 điểm. | Giữ trạng thái cần rà tracking |
+| P1-QC24 | 24 | Người phía trong vỉa hè có tâm gần (47,36; -4,86) m, khoảng 47,6 m từ gốc. Có 45 điểm nhưng vượt giới hạn 40 m. | Đã bỏ khỏi bản làm việc Phase 1; goc/ giữ nguyên |
+| P1-QC17 | 17 | Hai người xa có tâm ở khoảng (49,26; -5,47) và (49,34; -6,40) m, vượt giới hạn 40 m. | Đã bỏ khỏi bản làm việc Phase 1; goc/ giữ nguyên |
+| P1-QC19–22 | 19, 22 | Tâm hai người ở khoảng 49,0 m và 48,4 m, vượt giới hạn 40 m; các hộp thử có ít điểm. | Đã bỏ các khối người xa khỏi bản làm việc Phase 1/2 và SO_ID; goc/ giữ nguyên |
 
 ## Chốt sửa khúc 12–24
 
-Sau lượt rà, Vũ bổ sung với hỗ trợ AI một Pedestrian tại frame 18 vào hai bản làm việc. Khối chứa 32 điểm LiDAR. Ở frame 24, người phía trong đã có Shape với 45 điểm LiDAR, nên giữ bản hiện có. Các bản gốc trong goc giữ nguyên. Vị trí xe ghi hình theo frame chưa có trong backup, nên kiểm tra khoảng cách ở ca người xa dựa trên đối chiếu ảnh và đặc điểm cảnh, không phải phép đo có pose chuẩn.
+Sau lượt rà, Vũ bổ sung với hỗ trợ AI một Pedestrian tại frame 18 vào hai bản làm việc; khối chứa 32 điểm LiDAR. Rà phạm vi sau đó xác định các Pedestrian gid 19/20 nằm ngoài 40 m; 24 Shape có tâm ngoài 40 m (15 Pedestrian xa, một Van frame 1 và Car gid 18 frames 18–24) đã bị loại khỏi các bản Phase 1 làm việc; goc/ giữ nguyên.
 
-Bản Phase 1 ghép lại có 270 Shape trong 25 frame. Công cụ ghép không báo khác biệt ở frame 12 và 18. Các ghi chú tại frame 17 được giữ để Minh đối chiếu trong Phase 2.
+Bản Phase 1 làm việc sau rà phạm vi có 249 Shape trong 25 frame. Công cụ ghép không báo khác biệt tại frame nối. Đã áp dụng ngưỡng tâm 40 m nhất quán cho cả ba khúc; goc/ giữ nguyên.
 
 ## Tự kiểm tracking 0–18
 
-Vũ và trợ lý AI thực hiện tracking cho hai khúc đầu trên bản Phase 1 đã chốt. Bản 0–12 có 17 Track. Bản 12–18 có 13 Track và 2 Shape một frame. Đã kiểm tính duy nhất của gid trong từng frame, kích thước cố định theo Track và dữ liệu xuất lại từ CVAT. Ở frame 12, 12 vật trùng lớp, gid và hình học. Frame 18 có 9 vật chờ Minh đối chiếu với khúc cuối.
+Vũ và trợ lý AI thực hiện tracking cho hai khúc đầu trên bản Phase 1 đã chốt. Bản 0–12 có 17 Track. Bản 12–18 hiện có 10 Track và 2 Shape một frame sau lọc phạm vi. Đã kiểm tính duy nhất của gid trong từng frame, kích thước cố định theo Track và dữ liệu xuất lại từ CVAT. Ở frame 12, 12 vật trùng lớp, gid và hình học. Frame 18 hiện khớp 7 vật trong phạm vi giữa hai khúc.
 
 Xem [biên bản rà nối Phase 2](ban_giao/kiem_cheo_phase2/README.md) và [bảng từng vật](ban_giao/kiem_cheo_phase2/chi_tiet_frame_goi.csv). Đối chiếu sơ bộ với bản nháp Minh cho thấy 8 cặp tại frame 18, thiếu người sát mép trái mang gid 15 và có 4 cặp lệch kích thước trên 15%.
 
-## Minh bàn giao Phase 2, frame 18–24
+## Kiểm chéo Phase 2 sau bàn giao Minh
 
-Từ bản ghép Phase 1 tại `1b89f01` và dữ liệu trên `main` tại `3042003`, Minh đã nhập và xuất lại qua CVAT local (task 62). Hai tệp `nop_bai/p2/3.json` và `nop_bai/p2/goc/3.json` giống hệt nhau trước kiểm chéo. Có 9 Track và 1 Shape đơn, tổng số cuboid hiện theo frame lần lượt là 9, 8, 7, 8, 8, 7, 7.
+Rà kỹ thuật có hỗ trợ Codex. Văn đã push phần khúc 12–18; lượt kiểm chéo độc lập trực tiếp của Văn vẫn chưa được xác nhận.
 
-- Frame 18 khớp 9/9 về lớp, gid và toàn bộ 16 giá trị hình học với khúc giữa. Đã đồng bộ kích thước cả đoạn, kể cả gid 2, 11, 12, 13. Gid 15 ở mép trái chỉ hiện tại frame 18 trong khúc Minh.
-- Gid 2 kết thúc ở 19, Outside từ 20. Van gid 14 kết thúc ở 22, Outside từ 23.
-- Giữ gid 3 cho Mercedes đỗ giữa xe gần và hatchback gid 18. Ảnh 15 và 21–24 cùng vị trí đỗ tương đối, van xanh đi qua che xe. Bản ghép thử giữ khoảng trống 16–20 và nối lại ở 21. Nhờ Văn và Vũ kiểm thêm nhận diện này.
-- Gid 19 tại 19 và gid 20 tại 22, 24 lần lượt có 3, 3, 8 điểm trong hộp. Dựa vào ảnh và quỹ đạo, giữ mã với occlusion=2 và uncertain=có. Đây là ước lượng, đặc biệt ở cuối chuỗi. Cần Văn rà trực quan độc lập.
+- Mercedes gid 3 được nối qua frames 16–20 ở hai tệp làm việc; kích thước giữ ổn định, bật Occluded frames 17–20. Bản gốc goc/ giữ nguyên.
+- Gid 19/20 và Car gid 18 đều có tâm ngoài 40 m; đã loại các Track khỏi Phase 2 làm việc/SO_ID. Van gid 14 ở frame 1 có tâm 40,24 m nên frame này cũng đã bỏ; Track bắt đầu ở frame 2.
+- Ghép lại còn 17 Track (gid 1–17), 256 lượt Track-frame hoạt động, 269 shape record gồm Outside; frame 12 khớp 12/12, frame 18 khớp 7/7, CSV biên có 0 khác biệt.
+- Car gid 3 frame 7 (9 điểm) và Pedestrian gid 17 frame 9 (3 điểm) là hai frame thưa điểm; đã đánh dấu cờ Occluded/uncertain để giữ Track, không gán thuộc tính occlusion vì dưới 10 điểm. Keyframe P2 còn lại không bị đánh dấu Occluded có ít nhất 12 điểm; P1 thấp nhất 11 điểm.
+- Các shape có tâm ngoài 40 m đã được loại khỏi bản làm việc: 24 Shape Phase 1 và các keyframe tương ứng trong P2; goc/ giữ nguyên. gid 14 bắt đầu ở frame 2; gid 18/19/20 không còn trong SO_ID.
 
-Ghép thử với `tools/ghep.py --track` cho 20 Track, 275 lượt hiện, 0 khác biệt ở frame 12 và 18. Đã đối chiếu lớp, kích thước cố định và khoảng frame của 20 gid với SO_ID.csv. Không cấp mã mới. Vũ phụ trách ghép chính thức và tự kiểm nhóm.
+Kết quả rà riêng hai keyframe thưa điểm (9 và 3 điểm) được ghi tại [rà kỹ thuật keyframe thưa](ban_giao/kiem_cheo_phase2/RA_SOAT_KY_THUAT_KEYFRAME_THUA.md). Đây là rà kỹ thuật có hỗ trợ Codex, không phải xác nhận trực tiếp của Văn; chưa nghiệm thu ngưỡng 10 điểm.
 
-## Minh phản hồi VAN-MINH-08–10 theo tin bàn giao của Văn
-
-Đối chiếu bản `a10c21e` qua backup xuất lại từ CVAT local (task 63), ảnh camera và PCD đề. [Số điểm từng frame](ban_giao/kiem_cheo_minh/minh_08_10.csv) đếm trong hộp xoay XYZ, không nới biên. Dòng `de_xuat` chỉ có trong bản thử (task 64).
-
-- **08 · Mercedes gid 3.** Hai khúc đã cùng kích thước 3,79252 × 1,73553 × 1,56695 m. Chênh 16,07% tương ứng chiều cao nháp 1,35 m. Còn mở phần trạng thái. Bản hiện tại Outside từ 16 và hiện lại ở 21. Ảnh cho thấy van đi qua vị trí xe đỗ. Khi nội suy XY và hướng giữa 15 và 21, lấy đáy theo xe đỗ cùng lề, hộp thử chứa 29 điểm ở 16 và 0 điểm ở 17–20. Nội suy tuyến tính cả Z cho 26 điểm ở 16. Đây là ước lượng, 0 điểm trong hộp thử chưa tự chứng minh che hoàn toàn. Đề xuất giữ xe ở 16, bật Occluded 17–20, tắt ở 21. Gói của Vũ đã áp dụng phía khúc Văn trong `nop_bai/p2/2.json` tại 16–18. Gói không kèm `nop_bai/p2/3.json` đã nối; bản Minh trên nhánh hiện tại vẫn bắt đầu gid 3 ở 21. Vì vậy frame 18 đang có 10 vật phía Văn và 9 phía Minh, cần đồng bộ bản Minh trước khi ghép chính thức. Lượt rà có hỗ trợ Codex, chờ Văn xác nhận độc lập.
-- **09 · Gid 19.** Frame 18–20 có 25, 3, 13 điểm. Frame 19 dưới ngưỡng, có quan sát hai phía.
-- **10 · Gid 20.** Frame 21–24 có 22, 3, 32, 8 điểm. Frame 22 và 24 dưới ngưỡng. Frame 24 cuối chuỗi nên không có quan sát phía sau để xác nhận.
-
-Theo GUIDELINE mục 1, 3, 4, uncertain không thay thế ngưỡng 10 điểm. Ba trường hợp 3/3/8 điểm không đủ căn cứ bật Occluded cho che hoàn toàn. Bản hiện tại giữ các lựa chọn 3A, 4A của Minh. Đề nghị nhóm thống nhất có loại các lượt dưới ngưỡng khỏi phần hiện của Track và giữ cùng gid khi hiện lại hay không. Nếu loại frame 24 của gid 20, cập nhật mốc cuối thành 23 trong SO_ID.csv. Chưa đóng các mục này.
-
-### Thử đồng bộ Mercedes trước khi ghép
-
-Từ gốc repo tại mốc dữ liệu trên, chạy với thư mục đầu ra mới. Bản thử chỉ thay gid 3, không ghi vào nop_bai hoặc goc.
-
-```powershell
-python ban_giao/kiem_cheo_minh/thu_gid3.py "$env:TEMP/thu_gid3"
-python tools/ghep.py nop_bai/p2/1.json "$env:TEMP/thu_gid3/2.json" "$env:TEMP/thu_gid3/3.json" --track --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/thu_gid3/nhom.zip" --bao-cao "$env:TEMP/thu_gid3/kiem.csv"
-```
-
-Bản thử do Vũ chuẩn bị được báo cáo có 20 Track, 280 lượt Track-frame và 0 sai khác. Kết quả đó cần phân biệt với trạng thái nhánh sau khi nhận gói: chỉ bản khúc Văn đã cập nhật, bản Minh chưa được đồng bộ; chưa có `nop_bai/p2/nhom.json` hoặc phiếu ghép mới trong gói. Xem [checklist phần còn lại của Văn](ban_giao/VIEC_CON_LAI_VAN.md). Các frame gid 19/20 có 3/3/8 điểm vẫn dưới ngưỡng 10, chờ quyết định nhóm.
+Bằng chứng chi tiết ở ban_giao/kiem_cheo_phase2/README.md, ban_giao/kiem_cheo_phase2/RA_SOAT_KY_THUAT_KEYFRAME_THUA.md, ban_giao/kiem_cheo_minh/README.md và ban_giao/kiem_cheo_minh/kiem_lai/README.md. Hai keyframe thưa điểm chưa được nghiệm thu theo ngưỡng 10 điểm; Văn chưa có xác nhận kiểm độc lập trực tiếp trong repo.

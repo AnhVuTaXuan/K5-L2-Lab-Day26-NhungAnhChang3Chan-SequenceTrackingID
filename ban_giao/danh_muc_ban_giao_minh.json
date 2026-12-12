@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "member": "Đinh Hữu Minh",
   "mssv": "2A202603129",
-  "phase1_shapes": 51,
+  "phase1_shapes": 33,
   "draft_tracks": 9,
   "calibration_frame_counts": {
     "0": 11,
@@ -10,14 +10,16 @@
   },
   "group_ready_to_submit": false,
   "blocking_dependencies": [
-    "Independent visual review",
-    "Official Phase 2 merge",
-    "Group, Vu and Van reports"
+    "Vũ duyệt các bản ghép và tài liệu local",
+    "Văn rà trực tiếp hồ sơ kiểm chéo Minh trước khi xác nhận",
+    "Mỗi thành viên tự nộp link LMS"
   ],
   "files": [
     {
       "path": "nop_bai/p1/3.json",
-      "sha256": "871030488d0a5411a09463d97527c87e7c0cbbbe7964734d33b49c33477079d7"
+      "sha256": "871030488d0a5411a09463d97527c87e7c0cbbbe7964734d33b49c33477079d7",
+      "sha256_current": "5d2d028841c99819a71843f5e58b2a62c8e8d230a02c81c4c1ead180146c2bdd",
+      "sha256_current_scope": "Working P1 after all center distances over 40 m were removed; original in goc/ retained."
     },
     {
       "path": "nop_bai/p1/goc/3.json",
@@ -54,7 +56,9 @@
     },
     {
       "path": "nop_bai/p2/3.json",
-      "sha256": "75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b"
+      "sha256": "75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b",
+      "sha256_current": "a41c5534adf15bcbe54b4ba7377ebe00880a749c3e08532cbe82c839bec6b5ae",
+      "sha256_current_scope": "Bản làm việc sau khi nối gid 3 và bỏ gid 19/20 ngoài 40 m; bản gốc tại goc/ giữ nguyên."
     },
     {
       "path": "nop_bai/p2/goc/3.json",
@@ -62,7 +66,7 @@
     },
     {
       "path": "SO_ID.csv",
-      "sha256": "0eba3ceaa1abfb171039c1c4ebd29f8ba008ca9b69a83d9c50d128bfa183e6f9"
+      "sha256": "3b01cd7f25ea19da5b51a78d7e3eafaebfd9b34b5d39a17943a78134aaa82525"
     },
     {
       "path": "BAN_GIAO_MINH.md",
@@ -81,5 +85,9 @@
   "vu_recheck_report": "ban_giao/kiem_cheo_vu/kiem_lai_176/README.md",
   "phase2_tracks": 9,
   "phase2_single_shapes": 1,
-  "sha256_scope": "Mã băm ghi nhận tại thời điểm Minh bàn giao. Dùng path_at_export khi đối chiếu tệp đã chuyển thư mục trong các commit sau."
+  "sha256_scope": "Mã băm sha256 ghi lúc Minh bàn giao được giữ làm lịch sử; sha256_current là bản làm việc sau rà gid 3. Dùng các tệp trong goc/ để đối chiếu bản xuất gốc.",
+  "group_phase2_tracks": 17,
+  "group_phase2_track_frame_instances": 256,
+  "group_phase2_sha256": "632960cf40ffa5c5b01f90b0f792f81e1373f8ab58ea78503db8eb37ffe4226f",
+  "group_phase1_shapes": 249
 }

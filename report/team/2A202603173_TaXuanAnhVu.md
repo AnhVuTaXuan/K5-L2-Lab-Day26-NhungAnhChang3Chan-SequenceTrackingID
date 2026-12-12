@@ -1,33 +1,37 @@
-# Báo cáo cá nhân — Tạ Xuân Anh Vũ (2A202603173)
+# Báo cáo cá nhân — Tạ Xuân Anh Vũ — 2A202603173
 
-**Bản nháp báo cáo.** Kết quả kiểm tra và bàn giao tại [biên bản Phase 2](../../ban_giao/kiem_cheo_phase2/README.md).
+**Bản hoàn thiện để nhóm duyệt trước khi push và nộp LMS.**
 
 ## 1. Thông tin thành viên
 
 - Họ tên: Tạ Xuân Anh Vũ
 - MSSV: 2A202603173
-- Email: ...
-- STT trong nhóm (khớp `<số>.json`): 1
-- Khúc phụ trách (frame): 0–12
-- Vai trò trong nhóm: Trưởng nhóm, giữ biên bản kiểm chéo, ghép và tự kiểm hai phase, tổng hợp báo cáo nhóm
+- Email: Chưa cung cấp
+- STT: 1
+- Khúc phụ trách: frame 0–12
+- Vai trò: Trưởng nhóm, ghép và tự kiểm hai phase, giữ biên bản và tổng hợp báo cáo nhóm
 
-## 2. Phần việc phụ trách
+## 2. Phần việc theo phân công
 
-Theo [TEAM.md](../../TEAM.md), Vũ phụ trách frame 0–12, tổng hợp biên bản kiểm chéo, chạy ghép và tự kiểm bài nhóm.
+Theo [TEAM.md](../../TEAM.md), Vũ phụ trách khúc frame 0–12 và tổng hợp sản phẩm nhóm. Các tệp goc giữ bản xuất ban đầu; những chỉnh sửa sau rà được lưu trong tệp làm việc.
 
-## 3. Đóng góp cụ thể
+## 3. Kết quả
 
-- **Hiệu chỉnh (frame 0 và 12):** ...
-- **Phase 1 (cuboid):** Bản đã rà gồm 176 Shape trên frame 0–12. Bản gốc gồm 213 Shape. Bản ghép nhóm có 270 Shape trên 25 frame tại commit `1b89f01`.
-- **Kiểm chéo & sửa lỗi:** Minh đã kiểm lại 176 Shape và đóng VU-QC01–08. Sau khi rà khúc giữa và khúc cuối, bổ sung người đi bộ ở frame 18 vào hai bản làm việc để giữ nhất quán tại frame gối. Xem `KIEM_CHEO.md` và `ban_giao/kiem_cheo_vu/kiem_lai_176/README.md`.
-- **Phase 2 (tracking & `gid`):** Khúc 0–12 có 17 Track. Kiểm ghép với khúc 12–18 tại frame 12 khớp đủ 12 gid. Minh nhận bảng gid frame 18 để nối khúc cuối.
+- **Hiệu chỉnh:** có 11 khối ở frame 0 và 11 khối ở frame 12; các lựa chọn và cách đo được ghi trong [QUYET_DINH.md](../../QUYET_DINH.md).
+- **Phase 1:** bản làm việc của khúc Vũ có 175 Shape; bản gốc có 213. Bản ghép nhóm hiện có 249 Shape trên 25 frame sau khi loại các khối ngoài 40 m.
+- **Kiểm chéo:** [hồ sơ của Minh](../../ban_giao/kiem_cheo_vu/README.md) ghi nhận VU-QC01–08 và kết quả kiểm lại 176 Shape. Rà lại đã đóng các mục trong phạm vi, đồng thời ghi giới hạn khi thiếu pose cảm biến theo frame.
+- **Phase 2:** khúc 0–12 có 17 Track. Bản ghép local hiện có 17 Track và 256 lượt Track-frame đang hoạt động; frame 12 khớp 12/12, frame 18 khớp 7/7 sau khi bỏ hai đối tượng ngoài 40 m. Kết quả chi tiết ở [biên bản Phase 2](../../ban_giao/kiem_cheo_phase2/README.md) và [kết quả ghép](../../ban_giao/kiem_cheo_phase2/ket_qua_ghep_p2.json).
+- **Còn cần xử lý:** các nhãn có tâm ngoài 40 m đã bị loại khỏi P1/P2 làm việc và SO_ID. 24 shape records có tâm ngoài 40 m đã bị loại khỏi P1 làm việc; goc/ giữ nguyên.
 
 ## 4. Bằng chứng
 
-- Bản gốc cá nhân: `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`
-- Bản sau sửa: `nop_bai/p1/1.json`, `nop_bai/p2/1.json`
-- Ghi nhận khác (nếu có): `QUYET_DINH.md`, `SO_ID.csv`, `KIEM_CHEO.md`
+- Phase 1: [bản làm việc](../../nop_bai/p1/1.json), [bản gốc](../../nop_bai/p1/goc/1.json)
+- Phase 2: [bản làm việc](../../nop_bai/p2/1.json), [bản gốc](../../nop_bai/p2/goc/1.json)
+- Ghép Phase 2: [bản nhóm](../../nop_bai/p2/nhom.json), [SO_ID.csv](../../SO_ID.csv)
+- Kiểm chéo: [KIEM_CHEO.md](../../KIEM_CHEO.md), [hồ sơ Vũ](../../ban_giao/kiem_cheo_vu/README.md)
 
-## 5. Tự đánh giá và bài học rút ra
+## 5. Tự đánh giá
 
-...
+Việc kiểm tra hai frame nối sau mỗi lần cập nhật giúp phát hiện các vật bị thiếu dù phép ghép hình học không báo sai khác. Với các đoạn ít điểm, cần ghi rõ số điểm, mức chắc chắn và quyết định của nhóm; không để uncertain thay cho ngưỡng trong guideline.
+
+Codex hỗ trợ rà dữ liệu, nối thử gid 3, chạy công cụ ghép, kiểm tra các khoảng frame và cập nhật hồ sơ. Bản hiện tại chưa push, để nhóm duyệt.
