@@ -31,3 +31,20 @@ Ground ở các frame thân xe thưa điểm QC06 được ước lượng từ 
 Tự kiểm 63 Shape do Vũ bàn giao với hỗ trợ AI, đủ frame 12–18. Mỗi Shape chứa ít nhất 11 điểm LiDAR. Hai frame gối lấy từ các tệp Phase 1 của Vũ và Minh. Kết quả so khớp ở hai mốc chỉ kiểm tra tính nhất quán của file ghép.
 
 Rà lại các ca khó ở frame 17 gồm một xe đỗ xa và hai người phía xa. Hai cụm người sát lề trái ở frame 16–17 có dưới 10 điểm trong vùng thử và được để ngoài bản ghép. Việc kiểm chéo độc lập khúc 12–18 và quy ước đo khoảng cách theo vị trí cảm biến vẫn cần xác nhận.
+
+## Rà kỹ thuật khúc 12–24
+
+Vũ nhờ trợ lý AI kiểm tra trên bản `bedf2ee`, đối chiếu ảnh camera và đếm điểm trong cuboid. Khúc 12–18 có 63 Shape, ít nhất 11 điểm mỗi khối. Khúc 18–24 có 50 Shape, ít nhất 13 điểm mỗi khối. Cả hai khúc đạt các kiểm tra cấu trúc và thuộc tính Phase 1. Các Shape gối ở frame 12 (12 khối) và 18 (8 khối) khớp tọa độ và thuộc tính do dùng mốc chung. Việc Văn kiểm độc lập phần Minh sẽ ghi khi Văn thực hiện.
+
+| Mã | Frame | Phát hiện và bằng chứng | Trạng thái |
+|---|---:|---|---|
+| P1-QC18 | 18 | Nghi thiếu người đi bộ bị che, sát mép trái. Ảnh còn thấy đầu và vai, vùng ứng viên quanh (24,98; 8,68; 1,24) m có 32 điểm. So quỹ đạo từ frame 17, nếu khớp thì bổ sung ở cả hai bản làm việc tại frame gối và rà occlusion, truncated. | Vũ bổ sung với hỗ trợ AI vào hai bản làm việc. Khối có 32 điểm, đánh dấu che khuất và cắt mép |
+| P1-QC24 | 24 | Nghi thiếu người xa phía trong vỉa hè. Ảnh còn thấy người tại vùng nối tiếp từ frame 23. Hộp thử quanh (47,39; -4,75; 1,50) m có 42 điểm, trong khi hộp thử phía ngoài chỉ có 9 điểm. Rà ba hình chiếu và ngưỡng 40 m trước khi chốt. | Đã đối chiếu lại: bản Minh đã có đúng người phía trong tại (47,36; -4,86), 45 điểm. Giữ Shape này |
+| P1-QC17 | 17 | Xe đỗ xa ở khoảng (39,46; 6,29) m có 11 điểm. Hai người xa ở khoảng (49,26; -5,47) và (49,34; -6,40) m có 26 điểm mỗi hộp. Cần kiểm lại sự tương ứng giữa ảnh và cụm điểm, cùng phạm vi gán. | Cần đối chiếu |
+| P1-QC19–22 | 19, 22 | Kiểm thử các hộp ước tính cho người xa bị gián đoạn tại (48,68; -5,30) và (48,03; -6,20) m, lần lượt có 3 và 4 điểm. | Giữ trạng thái cần rà tracking |
+
+## Chốt sửa khúc 12–24
+
+Sau lượt rà, Vũ bổ sung với hỗ trợ AI một Pedestrian tại frame 18 vào hai bản làm việc. Khối chứa 32 điểm LiDAR. Ở frame 24, người phía trong đã có Shape với 45 điểm LiDAR, nên giữ bản hiện có. Các bản gốc trong goc giữ nguyên. Vị trí xe ghi hình theo frame chưa có trong backup, nên kiểm tra khoảng cách ở ca người xa dựa trên đối chiếu ảnh và đặc điểm cảnh, không phải phép đo có pose chuẩn.
+
+Bản Phase 1 ghép lại có 270 Shape trong 25 frame. Công cụ ghép không báo khác biệt ở frame 12 và 18. Các ghi chú tại frame 17 được giữ để Minh đối chiếu trong Phase 2.

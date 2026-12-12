@@ -8,7 +8,7 @@
 12,12,Pedestrian,32.331,-5.205,-0.969,0,24,STT 1,
 12,13,Pedestrian,32.376,-4.562,-0.904,0,24,STT 1,
 12,14,Van,30.269,3.507,-0.773,1,22,STT 1,
-12,15,Pedestrian,23.91,8.57,-0.568,3,17,STT 1,
+12,15,Pedestrian,23.91,8.57,-0.568,3,18,STT 1,
 12,16,Pedestrian,23.9,8.03,-0.633,3,15,STT 1,
 12,17,Pedestrian,22.855,-9.014,-0.819,5,15,STT 1,rá gián đoạn trước frame 10
 18,2,Car,23.5,6.65,0.936,0,19,STT 1,
@@ -16,6 +16,7 @@
 18,12,Pedestrian,29.7,-4.52,1.028,0,24,STT 1,
 18,13,Pedestrian,29.74,-3.82,0.982,0,24,STT 1,
 18,14,Van,24.15,4.05,1.133,1,22,STT 1,
+18,15,Pedestrian,24.98,8.68,1.24,3,18,STT 1,"Cần Minh đối chiếu người sát mép trái, 32 điểm, truncated và occlusion 2"
 18,18,Car,39.5,6.55,1.01,17,24,STT 2,
 18,19,Pedestrian,48.95,-5.46,0.959,17,24,STT 2,rá gián đoạn trước frame 20
 18,20,Pedestrian,49.12,-6.395,0.965,17,23,STT 2,rá gián đoạn trước frame 23

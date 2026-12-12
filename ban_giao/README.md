@@ -41,3 +41,9 @@ Hiện không thiếu thêm thông tin cá nhân của Minh để bàn giao. Nh�
 - [Bản Track nháp khúc 12–18](2_p2_nhap_gid.json) có 13 Track và hai vật xuất hiện theo Shape một frame.
 - [Bảng gid gợi ý tại frame 12 và 18](DOI_CHIEU_GID_12_18_NHAP.csv) lấy từ kết quả ghép thử Phase 1. Các cột frame đầu và cuối lấy theo chuỗi đã ghép, người cấp là dự kiến theo khúc vật xuất hiện đầu tiên.
 - Vũ và Minh đối chiếu vật và gid tại hai frame gối trước khi điền SO_ID.csv và chốt bài Phase 2. Kiểm tra kích thước Track và các ca gián đoạn trước lần xuất cuối.
+
+### Cập nhật bàn giao khi chốt Phase 1
+
+- [Bản ghép Phase 1](../nop_bai/p1/nhom.json) đã tự kiểm đạt, gồm 270 Shape trên 25 frame. Dùng bản này làm đầu vào cho Phase 2.
+- Frame 18 có 9 vật. Vật bổ sung là người sát mép trái, dùng gid dự kiến 15 nối tiếp từ frame 17. Người phía trong vỉa hè ở frame 24 vẫn giữ Shape Minh đã gán.
+- Các gid trong bảng bàn giao là gợi ý để đối chiếu với Track của Minh. Minh điền SO_ID.csv sau khi rà nhận diện và xác nhận mã.
