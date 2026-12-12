@@ -29,3 +29,9 @@ Nguồn: `nop_bai/p2/1.json`, `nop_bai/p2/nhom.json`, point cloud và ảnh came
 ## Cập nhật 13/12/2026 (thay trạng thái cờ nêu trên)
 
 Đã đếm lại đúng 9/3 điểm và tắt Occluded trong P2/1 và bản ghép vì chưa có căn cứ che hoàn toàn. Giữ uncertain=có, Track/gid và hình học. Đã ghép kiểm tra độc lập từ ba khúc: 0 khác biệt, các cuboid hoạt động và cờ khớp bản nhóm. Hồ sơ checksum đã cập nhật. Vẫn chưa nghiệm thu hai frame theo ngưỡng 10 điểm; cần quy ước cụ thể cho nội suy còn 1–9 điểm hoặc hiệu chuẩn camera để rà hình học.
+
+## Quyết định chốt bản nộp của Vũ — 13/12/2026
+
+Sau khi mở task P2 0–12 trên CVAT và xác nhận hai đối tượng có ít điểm, Vũ yêu cầu giữ nguyên Car gid 3/frame 7 (9 điểm) và Pedestrian gid 17/frame 9 (3 điểm), ghi rõ trong báo cáo và chốt bản nộp hiện tại. Giữ hình học, cùng Track/gid, uncertain=có và Occluded=false theo bản repo; không thay đổi annotation trong lần chốt này. Số điểm là kết quả đo PCD đã lưu, không phải số đếm mới trên CVAT.
+
+Hai frame vẫn dưới ngưỡng 10 điểm; việc chốt nộp là quyết định của Vũ, không phải xác nhận Coach chấp nhận ngoại lệ hoặc xác nhận toàn bộ kiểm chéo trực quan đã hoàn thành. Các giới hạn đã công bố được giữ trong hồ sơ để đánh giá.

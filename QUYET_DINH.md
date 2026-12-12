@@ -26,3 +26,9 @@ Theo quy ước đo ngang từ gốc đến tâm và ngưỡng tối đa 40 m, �
 ## Sửa cờ hai frame thưa điểm — 13/12/2026
 
 Codex thực hiện theo yêu cầu Vũ: tắt Occluded tại gid 3/frame 7 (9 điểm) và gid 17/frame 9 (3 điểm) trong P2/1 và bản ghép. Không có bằng chứng che hoàn toàn 0 điểm để dùng cờ này. Giữ một Track/gid, hình học và uncertain=có; không gán occlusion=0/1/2 vì guideline giới hạn thuộc tính đó cho vật còn ít nhất 10 điểm. Đây là sửa cờ có căn cứ, chưa phải nghiệm thu ngưỡng điểm hay xác nhận Coach chấp nhận nội suy 1–9 điểm. Bản gốc giữ nguyên.
+
+## Quyết định chốt bản nộp của Vũ — 13/12/2026
+
+Sau khi mở task P2 0–12 trên CVAT và xác nhận hai đối tượng có ít điểm, Vũ yêu cầu giữ nguyên Car gid 3/frame 7 (9 điểm) và Pedestrian gid 17/frame 9 (3 điểm), ghi rõ trong báo cáo và chốt bản nộp hiện tại. Giữ hình học, cùng Track/gid, uncertain=có và Occluded=false theo bản repo; không thay đổi annotation trong lần chốt này. Số điểm là kết quả đo PCD đã lưu, không phải số đếm mới trên CVAT.
+
+Hai frame vẫn dưới ngưỡng 10 điểm; việc chốt nộp là quyết định của Vũ, không phải xác nhận Coach chấp nhận ngoại lệ hoặc xác nhận toàn bộ kiểm chéo trực quan đã hoàn thành. Các giới hạn đã công bố được giữ trong hồ sơ để đánh giá.

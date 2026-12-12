@@ -45,3 +45,9 @@ Vũ chọn giữ bản hiện tại để nộp kèm ghi chú, không tuyên b�
 - Kiểm tra tự động không thay thế kiểm chéo trực quan về lớp, độ khít, đáy, hướng và camera visibility. Phần kiểm chéo trực quan độc lập chưa có xác nhận; không đánh dấu hoàn tất C5.
 - Hồ sơ ghi đầy đủ hạn chế để Coach đánh giá. Chưa có mức trừ điểm cố định cho hai ca này trong rubric.
 - Mỗi thành viên tự nộp link repo trên LMS. Chưa có bằng chứng xác nhận đã nộp LMS. Email cá nhân chưa cung cấp, theo yêu cầu để bổ sung sau của Vũ.
+
+## Quyết định chốt bản nộp của Vũ — 13/12/2026
+
+Sau khi mở task P2 0–12 trên CVAT và xác nhận hai đối tượng có ít điểm, Vũ yêu cầu giữ nguyên Car gid 3/frame 7 (9 điểm) và Pedestrian gid 17/frame 9 (3 điểm), ghi rõ trong báo cáo và chốt bản nộp hiện tại. Giữ hình học, cùng Track/gid, uncertain=có và Occluded=false theo bản repo; không thay đổi annotation trong lần chốt này. Số điểm là kết quả đo PCD đã lưu, không phải số đếm mới trên CVAT.
+
+Hai frame vẫn dưới ngưỡng 10 điểm; việc chốt nộp là quyết định của Vũ, không phải xác nhận Coach chấp nhận ngoại lệ hoặc xác nhận toàn bộ kiểm chéo trực quan đã hoàn thành. Các giới hạn đã công bố được giữ trong hồ sơ để đánh giá.

@@ -22,3 +22,9 @@ Vũ chọn giữ bản hiện tại để nộp kèm ghi chú, không tuyên b�
 - Thành viên tự nộp LMS; thời hạn theo thông báo Coach thực tế.
 - Vũ đã thông báo Coach cho phép nhóm 3 và hỗ trợ AI; đây là thông tin do Vũ cung cấp, không phải xác nhận Coach về ngoại lệ 1–9 điểm.
 - Việc chấp nhận bản hiện tại để nộp không thay thế nghiệm thu chất lượng hoặc xác nhận kiểm chéo trực quan.
+
+## Quyết định chốt bản nộp của Vũ — 13/12/2026
+
+Sau khi mở task P2 0–12 trên CVAT và xác nhận hai đối tượng có ít điểm, Vũ yêu cầu giữ nguyên Car gid 3/frame 7 (9 điểm) và Pedestrian gid 17/frame 9 (3 điểm), ghi rõ trong báo cáo và chốt bản nộp hiện tại. Giữ hình học, cùng Track/gid, uncertain=có và Occluded=false theo bản repo; không thay đổi annotation trong lần chốt này. Số điểm là kết quả đo PCD đã lưu, không phải số đếm mới trên CVAT.
+
+Hai frame vẫn dưới ngưỡng 10 điểm; việc chốt nộp là quyết định của Vũ, không phải xác nhận Coach chấp nhận ngoại lệ hoặc xác nhận toàn bộ kiểm chéo trực quan đã hoàn thành. Các giới hạn đã công bố được giữ trong hồ sơ để đánh giá.

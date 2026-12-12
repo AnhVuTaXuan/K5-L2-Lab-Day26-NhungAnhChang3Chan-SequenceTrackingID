@@ -1,0 +1,35 @@
+{
+  "decision": "Vu selected current annotations for submission with disclosed sparse-point limitations",
+  "annotation_base_commit": "21d540f9615079adb4931ed88695f72c82dd051a",
+  "files_sha256": {
+    "nop_bai/p1/1.json": "b176764105446bd765fb6ccfb246fa4ad5270447b51b3515eb1a79071ae58611",
+    "nop_bai/p1/2.json": "903599c4fd9ef117bb6ee7887cf4a977b4acefe617a53157670584ff1e935efc",
+    "nop_bai/p1/3.json": "5d2d028841c99819a71843f5e58b2a62c8e8d230a02c81c4c1ead180146c2bdd",
+    "nop_bai/p1/nhom.json": "1c9aa0fe33cfc6cda343e79c442a7069cebb7044d83adbd9c6ea7623970b900e",
+    "nop_bai/p1/goc/1.json": "eed206f4da8906da46617e6cd35724ff882a18d843109512404fbb2e99b0a16a",
+    "nop_bai/p1/goc/2.json": "ef851fd67eb4543a9befbf53f4ac4e83242d562a2609caf364d9360dfa3273d4",
+    "nop_bai/p1/goc/3.json": "51f89278ab8e2087de9a5354fc911f5e9e1039762fea0d0b54dc1e896ead042d",
+    "nop_bai/p2/1.json": "ae42ff2f9975165ad505f538c03bee7184c0b911e3b9742b10b9e01991987d9f",
+    "nop_bai/p2/2.json": "2dd6b809c7e446ffd551d7443fdf2453df7e262563eee3acb208d0087bf0138b",
+    "nop_bai/p2/3.json": "a41c5534adf15bcbe54b4ba7377ebe00880a749c3e08532cbe82c839bec6b5ae",
+    "nop_bai/p2/nhom.json": "8e985926e6c5670b925e41639b26a76e61d8f0d8b7bdd221222dcec581dc7cb3",
+    "nop_bai/p2/goc/1.json": "418ed7e20df4cb5fcbd3ad0aabc66ba5fd2af2632ff5aef259aa2340f5d071eb",
+    "nop_bai/p2/goc/2.json": "c336d2e1cb493102d9ce0f383fa8df7e3620829951ca5967defcdcbc08ba4d53",
+    "nop_bai/p2/goc/3.json": "75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b",
+    "SO_ID.csv": "b159c6d4d55c7cb0210e53f0548100edf5edb858748267dc5e53f15f1288b138"
+  },
+  "sparse_cases": [
+    {
+      "gid": 3,
+      "frame": 7,
+      "points": 9
+    },
+    {
+      "gid": 17,
+      "frame": 9,
+      "points": 3
+    }
+  ],
+  "coach_exception_confirmed": false,
+  "lms_submission_confirmed": false
+}
