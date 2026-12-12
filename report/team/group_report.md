@@ -1,6 +1,6 @@
 # Báo cáo nhóm — Day 26
 
-**Bản local để nhóm duyệt trước khi push/nộp LMS.** Số liệu bên dưới phản ánh các tệp làm việc hiện tại; bản gốc trong goc/ được giữ nguyên.
+**Bản đồng bộ đã push lên main tại commit `7acfa9c`.** Số liệu bên dưới phản ánh các tệp nhóm hiện hành; bản gốc trong goc/ được giữ nguyên.
 
 ## 1. Thông tin nhóm
 
@@ -32,7 +32,7 @@ Hai frame thưa điểm được đánh dấu cờ Occluded và uncertain, giữ
 - Ghép Phase 1/2 và tự kiểm cấu trúc không báo sai khác ở frame nối.
 - Các bản làm việc và một phần hồ sơ rà được chuẩn bị với hỗ trợ Codex; Văn cần trực tiếp rà bằng chứng trước khi xác nhận kiểm chéo độc lập phần Minh.
 - Gói bàn giao cho Văn nằm tại ban_giao/GOI_VAN_DE_PUSH.zip.
-- Bản đồng bộ đã được push lên main tại commit `aaa0941`; từng thành viên tự nộp link repo nhóm trên LMS. Hai keyframe thưa điểm và lượt kiểm chéo độc lập trực tiếp của Văn vẫn được ghi là chưa nghiệm thu/chưa xác nhận.
+- Bản đồng bộ đã được push lên main tại commit `7acfa9c`; từng thành viên tự nộp link repo nhóm trên LMS. Hai keyframe thưa điểm và lượt kiểm chéo độc lập trực tiếp của Văn vẫn được ghi là chưa nghiệm thu/chưa xác nhận.
 
 ## 5. Bài học
 
