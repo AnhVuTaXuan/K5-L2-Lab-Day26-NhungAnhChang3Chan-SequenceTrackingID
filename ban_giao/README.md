@@ -4,7 +4,9 @@ Bản cập nhật: xem [bàn giao Vũ và khúc 12–18](BAN_GIAO_VU_KHUC_12_18
 
 Chạy `git pull origin main` ở repo nhóm. Xem [mốc chốt Phase 1 và checklist chuyển Phase 2](CHOT_PHASE1.md) trước khi mở bản ghép. Các mục bàn giao ban đầu của Minh bên dưới là lịch sử trước mốc chốt.
 
-| Sản phẩm | Tệp | Trạng thái |
+## Hồ sơ ban đầu của Minh
+
+| Sản phẩm | Tệp | Trạng thái tại thời điểm bàn giao |
 |---|---|---|
 | Phase 1, 50 cuboid ở 18–24 | [3.json](../nop_bai/p1/3.json) | Đã xuất từ CVAT, chờ Văn kiểm chéo |
 | Bản gốc Phase 1 | [goc/3.json](../nop_bai/p1/goc/3.json) | Giữ nguyên |
@@ -27,16 +29,17 @@ python -X utf8 tools/tao_backup_ca_nhan.py hieu_chinh/3.json --goc cvat/d26_nhom
 
 Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu cần tạo lại. ZIP chứa dữ liệu đề chỉ để mở local, không commit. Các URL localhost trong báo cáo chỉ mở task trên máy Minh. Đã kiểm tra ba gói tạo ra giữ nguyên PCD/RGB, đúng JSON và không hỏng ZIP; bản nhãn trước đó đã được mở trong CVAT.
 
-## Thứ tự chốt phần còn lại
+## Kiểm chéo và việc còn lại
 
-1. Văn gửi `nop_bai/p1/2.json`, bản `goc/2.json`, kiểm chéo Minh ở 18–24 và thống nhất frame nối 18.
-2. Vũ đã xử lý VU-QC01–08 và Minh đã kiểm lại, đóng trên bản 176 Shape tại 4f5c3ad; giữ goc/. Nhóm so hiệu chỉnh 0/12, đặc biệt lớp xe buýt và ngưỡng khoảng cách.
-3. Vũ ghép Phase 1, xử lý khác biệt, xuất `nop_bai/p1/nhom.json` và tự kiểm. Không dùng tên commit `Phase 1` để tuyên bố cả nhóm đã đạt khi còn thiếu dữ liệu.
-4. Vũ/Văn gửi sổ gid toàn nhóm, đối chiếu đúng vật ở frame 18, dải số đã dùng và người cấp đầu tiên. Không dùng CVAT object ID hoặc khóa local làm gid.
-5. Minh cập nhật SO_ID.csv, đối chiếu bản Track nháp với bản ghép Phase 1 đã sửa; chốt JSON Phase 2 và lưu goc/ trước kiểm chéo. Chưa được đưa bản nháp thiếu gid vào nop_bai/p2/.
-6. Ghép Phase 2, kiểm nối 12/18 và toàn chuỗi; hoàn thiện báo cáo nhóm/cá nhân, tự kiểm và nộp theo phân công. Mỗi người tự nộp link trên LMS.
+| Theo phân công | Phạm vi |
+|---|---|
+| Minh → Vũ | Khúc 0–12 |
+| Vũ → Văn | Khúc 12–18, ưu tiên frame 12 |
+| Văn → Minh | Khúc 18–24, ưu tiên frame 18 |
 
-Hiện không thiếu thêm thông tin cá nhân của Minh để bàn giao. Những việc còn treo cần dữ liệu hoặc sửa bài từ Vũ/Văn, không thể hoàn tất chỉ bằng bản Minh hiện có.
+1. Phase 1 đã chốt. Các bản làm việc, bản gốc và kết quả kiểm tra nằm trong [checklist Phase 1](CHOT_PHASE1.md).
+2. Hai khúc đầu đã có bản Phase 2. Xem [biên bản nối frame 12 và 18](KIEM_CHEO_PHASE2_12_18.md) và [bảng gid đã cấp](DOI_CHIEU_GID_12_18_DA_CAP.csv).
+3. Minh đối chiếu frame 18, cập nhật [SO_ID.csv](../SO_ID.csv) và bàn giao `nop_bai/p2/3.json` cùng `nop_bai/p2/goc/3.json`. Sau đó nhóm ghép Phase 2, rà toàn chuỗi, hoàn thiện báo cáo và tự kiểm.
 
 ## Bàn giao khúc Văn phụ trách (12–18)
 
@@ -52,7 +55,7 @@ Hiện không thiếu thêm thông tin cá nhân của Minh để bàn giao. Nh�
 
 ## Bàn giao Phase 2 cho Minh
 
-Bản Phase 2 của Vũ (frame 0–12) và khúc 12–18 do Vũ bổ sung với hỗ trợ AI đã được xuất từ CVAT. Bản làm việc nằm ở `nop_bai/p2/1.json` và `nop_bai/p2/2.json`. Các bản xuất đầu tiên nằm trong `goc/`.
+Hai khúc Phase 2 đã có bản xuất CVAT: Vũ phụ trách frame 0–12, Văn phụ trách frame 12–18 theo phân công. Bản làm việc nằm ở `nop_bai/p2/1.json` và `nop_bai/p2/2.json`, bản xuất đầu tiên nằm trong `goc/`. Xem [gói bàn giao](BAN_GIAO_VU_KHUC_12_18.md) và [biên bản kiểm chéo chung](../KIEM_CHEO.md) để đối chiếu.
 
 - [Bảng gid đã cấp ở frame 12 và 18](DOI_CHIEU_GID_12_18_DA_CAP.csv) có tọa độ và kích thước đã chuẩn hóa. Frame 12 có 12 vật và kiểm ghép báo 0 khác biệt. Frame 18 có 9 vật để Minh đối chiếu.
 - [SO_ID.csv](../SO_ID.csv) chứa các gid 1–20 và phạm vi quan sát đã kiểm đến frame 18. Minh nối lại các gid có sẵn, cập nhật frame cuối khi vật còn xuất hiện và dùng từ 21 nếu cần thêm gid mới.

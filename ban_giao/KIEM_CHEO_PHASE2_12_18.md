@@ -1,8 +1,8 @@
 # Biên bản kiểm tra nối Phase 2
 
-Nguồn kiểm là bản Phase 2 của khúc 0–12 và 12–18 ở commit `0c71676`, cùng bản tracking nháp `3_p2_nhap_chua_gid.json` của Minh. Đây là lượt rà kỹ thuật do Vũ thực hiện với hỗ trợ AI. Văn và Minh có thể đối chiếu lại nhận diện trực tiếp trên ảnh camera và CVAT.
+Theo phân công, Vũ phụ trách khúc 0–12, Văn phụ trách khúc 12–18 và Minh phụ trách khúc 18–24. Nguồn đối chiếu gồm hai bản Phase 2 ở commit `0c71676` và bản tracking nháp `3_p2_nhap_chua_gid.json` của Minh. Phạm vi, người rà và nguồn dữ liệu được ghi tại [biên bản chung](../KIEM_CHEO.md).
 
-| Phạm vi | Đã kiểm | Kết quả |
+| Phạm vi theo phân công | Đã kiểm | Kết quả |
 |---|---|---|
 | Khúc 0–12 | 17 Track, gid trong từng frame, kích thước trên keyframe nhìn thấy | Gid hợp lệ và không trùng trong một frame. Kích thước cố định theo từng Track. |
 | Khúc 12–18 | 13 Track và 2 Shape một frame, gid trong từng frame, kích thước trên keyframe nhìn thấy | Gid hợp lệ và không trùng trong một frame. Kích thước cố định theo từng Track. |

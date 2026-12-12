@@ -26,6 +26,6 @@
 
 QC05 chỉ được đóng theo quy ước khoảng cách tới tâm từ gốc frame 0 đã ghi rõ; không suy rộng đó là khoảng cách thật đến xe ghi hình ở mọi frame. QC06 dùng các điểm thấp lân cận và các mẫu hình chiếu vì điểm đường dưới xe thưa; không chứng minh mặt đất chính xác tuyệt đối. Các mẫu camera mép ảnh kiểm lại là F8/F9/F12; không tự chiếu toàn bộ hộp bằng hiệu chuẩn chưa có.
 
-Chờ Văn gửi `nop_bai/p1/2.json`, `nop_bai/p1/goc/2.json` và kiểm chéo phần Minh. Vũ ghép Phase 1, xử lý khác biệt ở 12/18 và tự kiểm trước chốt; chỉ sau đó đối chiếu bản tracking nháp với bản ghép đã sửa và nhận gid tuần tự Vũ → Văn → Minh.
+Tại thời điểm Minh kiểm lại bản này, nhóm đang chờ file khúc 12–18. Trạng thái hiện hành của bản nhóm nằm ở [checklist Phase 1](CHOT_PHASE1.md) và [biên bản nối Phase 2](KIEM_CHEO_PHASE2_12_18.md).
 
 Bằng chứng: [176 khối và điểm bên trong](kiem_cheo_vu/kiem_lai_176/176_cuboid.csv), [10 đáy xe trước/sau](kiem_cheo_vu/kiem_lai_176/10_day_xe_da_sua.csv), [kết quả và mã băm](kiem_cheo_vu/kiem_lai_176/ket_qua.json). Bản báo cáo kiểm chéo cũ giữ làm lịch sử, không còn là kết luận mới nhất.
