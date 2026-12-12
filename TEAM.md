@@ -45,3 +45,7 @@ Mỗi thành viên sao chép [mẫu báo cáo cá nhân](report/team/MSSV_HoTen.
 - Tracking nháp chưa có gid: [ban_giao/3_p2_nhap_chua_gid.json](ban_giao/3_p2_nhap_chua_gid.json).
 - [Hiệu chỉnh độc lập frame 0/12](hieu_chinh/3.json), [quyết định và dữ liệu còn chờ](BAN_GIAO_MINH.md), [báo cáo Minh](report/team/2A202603129_DinhHuuMinh.md).
 - Các URL localhost trong tài liệu chỉ dùng trên máy Minh; thành viên khác lấy JSON từ repo để ghép hoặc nhập vào CVAT của mình.
+
+## Bổ sung khúc 12–18
+
+Vũ phụ trách bàn giao khúc 12–18 với hỗ trợ AI trong việc gán cuboid. Khúc này dùng số tệp 2 theo sơ đồ chia frame. Phần giao gồm 43 Shape ở frame 13–17 và 20 Shape ở hai frame gối. Frame 12 lấy mốc từ bài đã rà của Vũ, frame 18 lấy mốc từ bài Minh. `nop_bai/p1/goc/2.json` lưu lần xuất đầu của phần Vũ bổ sung. Phần kiểm chéo độc lập sẽ được ghi theo người thực hiện.
