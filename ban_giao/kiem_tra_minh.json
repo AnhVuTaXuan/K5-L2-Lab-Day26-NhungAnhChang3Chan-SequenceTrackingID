@@ -1,7 +1,7 @@
 {
-  "phase1_shapes": 50,
+  "phase1_shapes": 51,
   "phase1_frames": {
-    "18": 8,
+    "18": 9,
     "19": 7,
     "20": 7,
     "21": 8,
@@ -11,12 +11,12 @@
   },
   "native_points_length": 16,
   "original_sha256": "51f89278ab8e2087de9a5354fc911f5e9e1039762fea0d0b54dc1e896ead042d",
-  "original_matches_current": true,
+  "original_matches_current": false,
   "cvat_task": 56,
   "p2_draft_task": 59,
   "calibration_task": 60,
-  "phase2_final": false,
-  "gid_handover_received": false,
+  "phase2_final": true,
+  "gid_handover_received": true,
   "vu_cross_review_completed": true,
   "calibration_frames": {
     "0": 11,
@@ -37,5 +37,9 @@
   "vu_cross_review_passed": true,
   "vu_cross_review_report": "ban_giao/KIEM_LAI_VU_176.md",
   "vu_cross_review_scope": "Đóng VU-QC01–08 trên bản 176 Shape; chưa phải nghiệm thu toàn bài nhóm",
-  "vu_reviewed_commit": "4f5c3ad"
+  "vu_reviewed_commit": "4f5c3ad",
+  "p2_task": 62,
+  "p2_tracks": 9,
+  "p2_shapes": 1,
+  "frame18_matches": 9
 }

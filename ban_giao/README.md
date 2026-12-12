@@ -1,5 +1,7 @@
 # Nhận bàn giao phần Minh
 
+[Minh đã bàn giao Phase 2 và cập nhật sổ ID](../BAN_GIAO_MINH.md).
+
 Bản cập nhật: xem [bàn giao Vũ và khúc 12–18](BAN_GIAO_VU_KHUC_12_18.md) và [biên bản kiểm tra nối Phase 2](kiem_cheo_phase2/README.md).
 
 Chạy `git pull origin main` ở repo nhóm. Xem [mốc chốt Phase 1 và checklist chuyển Phase 2](CHOT_PHASE1.md) trước khi mở bản ghép. Các mục bàn giao ban đầu của Minh bên dưới là lịch sử trước mốc chốt.
@@ -23,7 +25,7 @@ JSON ở trên là annotations từ backup, không phải tệp ảnh hay địn
 
 ```powershell
 python -X utf8 tools/tao_backup_ca_nhan.py nop_bai/p1/3.json --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/Minh_P1_review.zip" --ten D26-P1-Minh-review
-python -X utf8 tools/tao_backup_ca_nhan.py ban_giao/3_p2_nhap_chua_gid.json --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/Minh_P2_DRAFT_review.zip" --ten D26-P2-Minh-DRAFT-CHO-GID
+python -X utf8 tools/tao_backup_ca_nhan.py nop_bai/p2/3.json --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/Minh_P2_review.zip" --ten D26-P2-Minh-GID
 python -X utf8 tools/tao_backup_ca_nhan.py hieu_chinh/3.json --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/Minh_calibration_review.zip" --ten D26-Minh-hieu-chinh-0-12
 ```
 
@@ -39,7 +41,7 @@ Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu 
 
 1. Phase 1 đã chốt. Các bản làm việc, bản gốc và kết quả kiểm tra nằm trong [checklist Phase 1](CHOT_PHASE1.md).
 2. Hai khúc đầu đã có bản Phase 2. Xem [biên bản nối frame 12 và 18](kiem_cheo_phase2/README.md) và [bảng gid đã cấp](DOI_CHIEU_GID_12_18_DA_CAP.csv).
-3. Minh đối chiếu frame 18, cập nhật [SO_ID.csv](../SO_ID.csv) và bàn giao `nop_bai/p2/3.json` cùng `nop_bai/p2/goc/3.json`. Sau đó nhóm ghép Phase 2, rà toàn chuỗi, hoàn thiện báo cáo và tự kiểm.
+3. Minh đã đối chiếu frame 18, cập nhật [SO_ID.csv](../SO_ID.csv) và bàn giao `nop_bai/p2/3.json` cùng `nop_bai/p2/goc/3.json`. Sau đó nhóm ghép Phase 2, rà toàn chuỗi, hoàn thiện báo cáo và tự kiểm.
 
 ## Bàn giao khúc Văn phụ trách (12–18)
 

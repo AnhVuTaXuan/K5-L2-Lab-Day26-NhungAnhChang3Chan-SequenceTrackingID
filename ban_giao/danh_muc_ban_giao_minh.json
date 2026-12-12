@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "member": "Đinh Hữu Minh",
   "mssv": "2A202603129",
-  "phase1_shapes": 50,
+  "phase1_shapes": 51,
   "draft_tracks": 9,
   "calibration_frame_counts": {
     "0": 11,
@@ -10,16 +10,14 @@
   },
   "group_ready_to_submit": false,
   "blocking_dependencies": [
-    "Van Phase1/current+goc",
-    "Phase1 group merged export",
-    "Van frame18 gid handover and full gid register",
-    "Phase2 exports and merged group result",
-    "Group report and other individual reports"
+    "Independent visual review",
+    "Official Phase 2 merge",
+    "Group, Vu and Van reports"
   ],
   "files": [
     {
       "path": "nop_bai/p1/3.json",
-      "sha256": "51f89278ab8e2087de9a5354fc911f5e9e1039762fea0d0b54dc1e896ead042d"
+      "sha256": "871030488d0a5411a09463d97527c87e7c0cbbbe7964734d33b49c33477079d7"
     },
     {
       "path": "nop_bai/p1/goc/3.json",
@@ -35,7 +33,7 @@
     },
     {
       "path": "ban_giao/DOI_CHIEU_GID_MINH.csv",
-      "sha256": "f2207b031dc9ac628464ba67efb4909dd0431f0e01ec9adce888386c596dfcad"
+      "sha256": "0ffce1d92d87324704ead76c2a33e8017234af0074f4e6608542609f6b7ce92d"
     },
     {
       "path": "QUYET_DINH.md",
@@ -43,7 +41,7 @@
     },
     {
       "path": "KIEM_CHEO.md",
-      "sha256": "9e95813962462aeb195e0f67c97b5d484bb6893f75f969bf695c48a4e7f81f18"
+      "sha256": "e0ffb712ec1444f61dd8a77bf272db838373f4e1980ba1b65b455fd6df7259dc"
     },
     {
       "path": "ban_giao/KIEM_CHEO_MINH_VU.md",
@@ -51,13 +49,35 @@
     },
     {
       "path": "report/team/2A202603129_DinhHuuMinh.md",
-      "sha256": "994b536b1cdce30bb33028f0f00ea8a46b45d5b31dee13da6be41a36c334ade4"
+      "sha256": "9f9196ac22887ef91f6d4607451992be91c9a821bb5682f2e495ae7bbfad72c7"
+    },
+    {
+      "path": "nop_bai/p2/3.json",
+      "sha256": "75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b"
+    },
+    {
+      "path": "nop_bai/p2/goc/3.json",
+      "sha256": "75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b"
+    },
+    {
+      "path": "SO_ID.csv",
+      "sha256": "0eba3ceaa1abfb171039c1c4ebd29f8ba008ca9b69a83d9c50d128bfa183e6f9"
+    },
+    {
+      "path": "BAN_GIAO_MINH.md",
+      "sha256": "c16af5ac42a6cff363153e6a7b7db893930a218f75af3fcb7a3358a75cc01839"
+    },
+    {
+      "path": "ban_giao/kiem_tra_minh.json",
+      "sha256": "e236ffb1fbbe34b4acbcbd8f2fdb103d4dad208b466e8a66808702c098606517"
     }
   ],
   "backup_packages_tested": true,
   "phase_checks": {
-    "1": 1,
+    "1": 0,
     "2": 1
   },
-  "vu_recheck_report": "ban_giao/KIEM_LAI_VU_176.md"
+  "vu_recheck_report": "ban_giao/KIEM_LAI_VU_176.md",
+  "phase2_tracks": 9,
+  "phase2_single_shapes": 1
 }
