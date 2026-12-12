@@ -1,6 +1,6 @@
 # Nhận bàn giao phần Minh
 
-Bản cập nhật: xem [bàn giao Vũ và khúc 12–18](BAN_GIAO_VU_KHUC_12_18.md) và [biên bản kiểm tra nối Phase 2](KIEM_CHEO_PHASE2_12_18.md).
+Bản cập nhật: xem [bàn giao Vũ và khúc 12–18](BAN_GIAO_VU_KHUC_12_18.md) và [biên bản kiểm tra nối Phase 2](kiem_cheo_phase2/README.md).
 
 Chạy `git pull origin main` ở repo nhóm. Xem [mốc chốt Phase 1 và checklist chuyển Phase 2](CHOT_PHASE1.md) trước khi mở bản ghép. Các mục bàn giao ban đầu của Minh bên dưới là lịch sử trước mốc chốt.
 
@@ -38,7 +38,7 @@ Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu 
 | Văn → Minh | Khúc 18–24, ưu tiên frame 18 |
 
 1. Phase 1 đã chốt. Các bản làm việc, bản gốc và kết quả kiểm tra nằm trong [checklist Phase 1](CHOT_PHASE1.md).
-2. Hai khúc đầu đã có bản Phase 2. Xem [biên bản nối frame 12 và 18](KIEM_CHEO_PHASE2_12_18.md) và [bảng gid đã cấp](DOI_CHIEU_GID_12_18_DA_CAP.csv).
+2. Hai khúc đầu đã có bản Phase 2. Xem [biên bản nối frame 12 và 18](kiem_cheo_phase2/README.md) và [bảng gid đã cấp](DOI_CHIEU_GID_12_18_DA_CAP.csv).
 3. Minh đối chiếu frame 18, cập nhật [SO_ID.csv](../SO_ID.csv) và bàn giao `nop_bai/p2/3.json` cùng `nop_bai/p2/goc/3.json`. Sau đó nhóm ghép Phase 2, rà toàn chuỗi, hoàn thiện báo cáo và tự kiểm.
 
 ## Bàn giao khúc Văn phụ trách (12–18)

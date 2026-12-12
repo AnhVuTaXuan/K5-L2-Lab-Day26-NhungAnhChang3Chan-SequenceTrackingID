@@ -53,4 +53,4 @@ Bản Phase 1 ghép lại có 270 Shape trong 25 frame. Công cụ ghép không 
 
 Vũ và trợ lý AI thực hiện tracking cho hai khúc đầu trên bản Phase 1 đã chốt. Bản 0–12 có 17 Track. Bản 12–18 có 13 Track và 2 Shape một frame. Đã kiểm tính duy nhất của gid trong từng frame, kích thước cố định theo Track và dữ liệu xuất lại từ CVAT. Ở frame 12, 12 vật trùng lớp, gid và hình học. Frame 18 có 9 vật chờ Minh đối chiếu với khúc cuối.
 
-Xem [biên bản rà nối Phase 2](ban_giao/KIEM_CHEO_PHASE2_12_18.md) và [bảng từng vật](ban_giao/KIEM_TRA_FRAME_GOI_PHASE2.csv). Đối chiếu sơ bộ với bản nháp Minh cho thấy 8 cặp tại frame 18, thiếu người sát mép trái mang gid 15 và có 4 cặp lệch kích thước trên 15%.
+Xem [biên bản rà nối Phase 2](ban_giao/kiem_cheo_phase2/README.md) và [bảng từng vật](ban_giao/kiem_cheo_phase2/chi_tiet_frame_goi.csv). Đối chiếu sơ bộ với bản nháp Minh cho thấy 8 cặp tại frame 18, thiếu người sát mép trái mang gid 15 và có 4 cặp lệch kích thước trên 15%.

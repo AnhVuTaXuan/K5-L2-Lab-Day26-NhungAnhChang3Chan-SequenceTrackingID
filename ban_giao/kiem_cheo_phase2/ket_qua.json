@@ -1,0 +1,29 @@
+{
+  "phase": 2,
+  "commit_hai_khuc_dau": "0c71676",
+  "nguon": {
+    "nop_bai/p2/1.json": "418ed7e20df4cb5fcbd3ad0aabc66ba5fd2af2632ff5aef259aa2340f5d071eb",
+    "nop_bai/p2/2.json": "c336d2e1cb493102d9ce0f383fa8df7e3620829951ca5967defcdcbc08ba4d53",
+    "ban_giao/3_p2_nhap_chua_gid.json": "6a09e6ddee8d71899ffa7fd845dc1fac66e56076748848e1a042ca78882f6d1c"
+  },
+  "frame_12": {
+    "so_cap": 12,
+    "so_cap_khop": 12
+  },
+  "frame_18": {
+    "trang_thai": "Đối chiếu với bản nháp Minh, chờ bản Phase 2 cuối để kiểm lại",
+    "so_vat_ban_giao": 9,
+    "so_vat_trong_ban_nhap_minh": 8,
+    "so_cap_doi_chieu": 8,
+    "gid_thieu_vat": [
+      15
+    ],
+    "gid_lech_kich_thuoc_tren_15_pct": [
+      2,
+      11,
+      12,
+      13
+    ]
+  },
+  "bang_chi_tiet": "chi_tiet_frame_goi.csv"
+}

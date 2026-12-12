@@ -19,4 +19,4 @@ Bản ghép đã được tái tạo từ ba tệp cá nhân và khớp bản ch
 
 Trưởng nhóm dùng mã `1b89f01` và [nhom.json tại mốc Phase 1](https://github.com/AnhVuTaXuan/K5-L2-Lab-Day26-NhungAnhChang3Chan-SequenceTrackingID/blob/1b89f01581704385d472558462791c4bab846bf5/nop_bai/p1/nhom.json) để [nộp form](https://docs.google.com/forms/d/e/1FAIpQLSfvNA5SqNbL5TdMYUgxN8H1xjijw7CXsfwfcQts3Ve3J_xxMA/viewform). Form thu một lần cho mỗi nhóm.
 
-Minh dùng bản Phase 1 đã chốt, [bảng gid đã cấp](DOI_CHIEU_GID_12_18_DA_CAP.csv) và [biên bản nối Phase 2](KIEM_CHEO_PHASE2_12_18.md) để hoàn tất khúc 18–24. Hai khúc đầu đã bàn giao trong [gói bàn giao](BAN_GIAO_VU_KHUC_12_18.md).
+Minh dùng bản Phase 1 đã chốt, [bảng gid đã cấp](DOI_CHIEU_GID_12_18_DA_CAP.csv) và [biên bản nối Phase 2](kiem_cheo_phase2/README.md) để hoàn tất khúc 18–24. Hai khúc đầu đã bàn giao trong [gói bàn giao](BAN_GIAO_VU_KHUC_12_18.md).

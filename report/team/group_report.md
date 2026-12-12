@@ -1,6 +1,6 @@
 # Báo cáo nhóm — Day 26
 
-**Bản nháp báo cáo.** Kết quả kiểm tra và bàn giao tại [biên bản Phase 2](../../ban_giao/KIEM_CHEO_PHASE2_12_18.md).
+**Bản nháp báo cáo.** Kết quả kiểm tra và bàn giao tại [biên bản Phase 2](../../ban_giao/kiem_cheo_phase2/README.md).
 
 ## 1. Thông tin nhóm
 
