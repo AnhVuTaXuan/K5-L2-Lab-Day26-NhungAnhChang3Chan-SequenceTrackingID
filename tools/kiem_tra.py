@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SO_ID_COLS = ["gid", "lop", "mo_ta", "frame_dau", "frame_cuoi", "nguoi_cap"]
+SO_NGUOI_HOP_LE = (3, 4, 5, 6)
 REPORT_RE = re.compile(r"^[A-Za-z0-9]+_[A-Za-z0-9]+(?:_[A-Za-z0-9]+)*\.md$")
 
 
@@ -64,8 +65,8 @@ def kiem_tra(phase: int, so_nguoi: int):
     def warn(msg):
         warns.append(msg)
 
-    if so_nguoi not in (4, 5, 6):
-        fail(f"--so-nguoi phải là 4, 5 hoặc 6 (đang nhận {so_nguoi})")
+    if so_nguoi not in SO_NGUOI_HOP_LE:
+        fail(f"--so-nguoi phải thuộc {SO_NGUOI_HOP_LE} (đang nhận {so_nguoi})")
         return fails, warns
 
     # 0. Giữ nguyên tệp đề gốc bắt buộc
@@ -216,7 +217,7 @@ def kiem_tra(phase: int, so_nguoi: int):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--phase", type=int, choices=(1, 2), required=True, help="1: trước push Phase 1; 2: trước nộp cuối")
-    ap.add_argument("--so-nguoi", type=int, choices=(4, 5, 6), required=True, help="số thành viên trong nhóm (4, 5 hoặc 6)")
+    ap.add_argument("--so-nguoi", type=int, choices=SO_NGUOI_HOP_LE, required=True, help="số thành viên trong nhóm")
     a = ap.parse_args()
     fails, warns = kiem_tra(a.phase, a.so_nguoi)
     for w in warns:
