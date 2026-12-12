@@ -1,5 +1,7 @@
 # Minh kiểm chéo Phase 1 của Vũ — frame 0–12
 
+**Lịch sử bản 251 Shape.** Vũ đã sửa thành 176 Shape tại 4f5c3ad; xem [kết quả kiểm lại mới nhất](KIEM_LAI_VU_176.md).
+
 Ngày rà: 12/12/2026. Người kiểm: Đinh Hữu Minh; chủ khúc: Tạ Xuân Anh Vũ.
 
 ## Kết luận

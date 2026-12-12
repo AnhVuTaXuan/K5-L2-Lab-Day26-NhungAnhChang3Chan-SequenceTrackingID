@@ -11,7 +11,6 @@
   "group_ready_to_submit": false,
   "blocking_dependencies": [
     "Van Phase1/current+goc",
-    "Vu QC corrections",
     "Phase1 group merged export",
     "Van frame18 gid handover and full gid register",
     "Phase2 exports and merged group result",
@@ -40,24 +39,25 @@
     },
     {
       "path": "QUYET_DINH.md",
-      "sha256": "d635218394f51f69520b4321e687f326043526df3bcf60627163d4ea5ac97475"
+      "sha256": "0562dec04f830bea39ae188a6b3f34ca10e4478c892eb864974c1a499e89a91b"
     },
     {
       "path": "KIEM_CHEO.md",
-      "sha256": "5a3f40a88e01e3eda7158e99c82a9250ac72d4a8653e026e79339623e8be9581"
+      "sha256": "9e95813962462aeb195e0f67c97b5d484bb6893f75f969bf695c48a4e7f81f18"
     },
     {
       "path": "ban_giao/KIEM_CHEO_MINH_VU.md",
-      "sha256": "9d5daea2ad35958c986180ab20923f87d6d691d254bb33614ed95f9506495f76"
+      "sha256": "c454206d081d89a2c0bce7cb33ec1f46f52cec9e21600d8d62529f1215175213"
     },
     {
       "path": "report/team/2A202603129_DinhHuuMinh.md",
-      "sha256": "2d0fcc684679e006fab3c37cc310fef3acd45df7c40725a7993610abc78bb061"
+      "sha256": "994b536b1cdce30bb33028f0f00ea8a46b45d5b31dee13da6be41a36c334ade4"
     }
   ],
   "backup_packages_tested": true,
   "phase_checks": {
     "1": 1,
     "2": 1
-  }
+  },
+  "vu_recheck_report": "ban_giao/KIEM_LAI_VU_176.md"
 }

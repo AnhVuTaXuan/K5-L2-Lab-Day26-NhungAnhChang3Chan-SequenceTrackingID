@@ -9,7 +9,7 @@ Chạy `git pull origin main` ở repo nhóm. Chưa đủ điều kiện nộp c
 | Hiệu chỉnh 0/12 | [hieu_chinh/3.json](../hieu_chinh/3.json) | Mỗi frame 11 khối, chờ nhóm đối chiếu |
 | Tracking nháp 9 vật | [3_p2_nhap_chua_gid.json](3_p2_nhap_chua_gid.json) | Chưa có gid, chưa phải bài Phase 2 cuối cùng |
 | Bảng vật cần nhận gid | [DOI_CHIEU_GID_MINH.csv](DOI_CHIEU_GID_MINH.csv) | Văn điền gid đúng vật và người cấp gốc |
-| Minh kiểm chéo Vũ | [KIEM_CHEO_MINH_VU.md](KIEM_CHEO_MINH_VU.md) | Đã kiểm, chờ Vũ sửa rồi kiểm lại |
+| Minh kiểm chéo Vũ | [KIEM_LAI_VU_176.md](KIEM_LAI_VU_176.md) | Đã kiểm lại 176 Shape, đóng VU-QC01–08 trong phạm vi đã nêu |
 | Báo cáo Minh | [Báo cáo cá nhân](../report/team/2A202603129_DinhHuuMinh.md) | Đã cập nhật phần thực hiện và phụ thuộc còn chờ |
 | Danh mục mã băm | [danh_muc_ban_giao_minh.json](danh_muc_ban_giao_minh.json) | Để đối chiếu đúng tệp tại đợt bàn giao |
 
@@ -28,7 +28,7 @@ Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu 
 ## Thứ tự chốt phần còn lại
 
 1. Văn gửi `nop_bai/p1/2.json`, bản `goc/2.json`, kiểm chéo Minh ở 18–24 và thống nhất frame nối 18.
-2. Vũ xử lý VU-QC01–08 trong biên bản, giữ goc/; gửi bản sửa để Minh rà lại. Nhóm so hiệu chỉnh 0/12, đặc biệt lớp xe buýt và ngưỡng khoảng cách.
+2. Vũ đã xử lý VU-QC01–08 và Minh đã kiểm lại, đóng trên bản 176 Shape tại 4f5c3ad; giữ goc/. Nhóm so hiệu chỉnh 0/12, đặc biệt lớp xe buýt và ngưỡng khoảng cách.
 3. Vũ ghép Phase 1, xử lý khác biệt, xuất `nop_bai/p1/nhom.json` và tự kiểm. Không dùng tên commit `Phase 1` để tuyên bố cả nhóm đã đạt khi còn thiếu dữ liệu.
 4. Vũ/Văn gửi sổ gid toàn nhóm, đối chiếu đúng vật ở frame 18, dải số đã dùng và người cấp đầu tiên. Không dùng CVAT object ID hoặc khóa local làm gid.
 5. Minh cập nhật SO_ID.csv, đối chiếu bản Track nháp với bản ghép Phase 1 đã sửa; chốt JSON Phase 2 và lưu goc/ trước kiểm chéo. Chưa được đưa bản nháp thiếu gid vào nop_bai/p2/.

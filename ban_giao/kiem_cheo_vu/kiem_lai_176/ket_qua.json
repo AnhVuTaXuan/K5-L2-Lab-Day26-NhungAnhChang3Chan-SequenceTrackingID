@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "reviewed_commit": "4f5c3ad",
+  "reviewed_file": "nop_bai/p1/1.json",
+  "sha256": "70300f79f4de7224d15f5ee20bd7ee88bd6fc6539876fd413205cdf79c1cf858",
+  "goc_sha256": "eed206f4da8906da46617e6cd35724ff882a18d843109512404fbb2e99b0a16a",
+  "shapes": 176,
+  "frames": {
+    "0": 13,
+    "1": 14,
+    "2": 14,
+    "3": 16,
+    "4": 14,
+    "5": 15,
+    "6": 15,
+    "7": 13,
+    "8": 14,
+    "9": 12,
+    "10": 12,
+    "11": 12,
+    "12": 12
+  },
+  "min_points_inside": 11,
+  "cases": {
+    "VU-QC01": "Đã kiểm lại, đóng trong phạm vi mục đã nêu",
+    "VU-QC02": "Đã kiểm lại, đóng trong phạm vi mục đã nêu",
+    "VU-QC03": "Đã kiểm lại, đóng trong phạm vi mục đã nêu",
+    "VU-QC04": "Đã kiểm lại, đóng trong phạm vi mục đã nêu",
+    "VU-QC05": "Đã kiểm lại, đóng trong phạm vi mục đã nêu",
+    "VU-QC06": "Đã kiểm lại, đóng trong phạm vi mục đã nêu",
+    "VU-QC07": "Đã kiểm lại, đóng trong phạm vi mục đã nêu",
+    "VU-QC08": "Đã kiểm lại, đóng trong phạm vi mục đã nêu"
+  },
+  "result": "Đóng VU-QC01–08 đối với bản 4f5c3ad; đủ chuyển bước ghép Phase 1, chưa xác nhận bài nhóm đạt",
+  "labels_modified_by_reviewer": false,
+  "phase2_reviewed": false,
+  "limits": [
+    "QC05 dùng mốc gốc frame 0 theo sổ quyết định, không phải vị trí cảm biến được hiệu chuẩn theo từng frame",
+    "QC06 dữ liệu mặt đường tại chỗ thưa; chấp nhận chỉnh sửa dựa trên điểm thấp lân cận và soi hình chiếu, không khẳng định ground truth",
+    "QC07 đối chiếu các vùng mép đã nêu, không khẳng định mọi vật trong cảnh được gán đầy đủ"
+  ]
+}
