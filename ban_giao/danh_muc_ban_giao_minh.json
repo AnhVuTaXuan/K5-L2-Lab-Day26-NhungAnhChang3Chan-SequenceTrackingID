@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "member": "Đinh Hữu Minh",
+  "mssv": "2A202603129",
+  "phase1_shapes": 50,
+  "draft_tracks": 9,
+  "calibration_frame_counts": {
+    "0": 11,
+    "12": 11
+  },
+  "group_ready_to_submit": false,
+  "blocking_dependencies": [
+    "Van Phase1/current+goc",
+    "Vu QC corrections",
+    "Phase1 group merged export",
+    "Van frame18 gid handover and full gid register",
+    "Phase2 exports and merged group result",
+    "Group report and other individual reports"
+  ],
+  "files": [
+    {
+      "path": "nop_bai/p1/3.json",
+      "sha256": "51f89278ab8e2087de9a5354fc911f5e9e1039762fea0d0b54dc1e896ead042d"
+    },
+    {
+      "path": "nop_bai/p1/goc/3.json",
+      "sha256": "51f89278ab8e2087de9a5354fc911f5e9e1039762fea0d0b54dc1e896ead042d"
+    },
+    {
+      "path": "hieu_chinh/3.json",
+      "sha256": "8c1101c3e9d8f7b8c6ac2597ac258f8edae95bbc70c130cdba67ca076bd1c509"
+    },
+    {
+      "path": "ban_giao/3_p2_nhap_chua_gid.json",
+      "sha256": "6a09e6ddee8d71899ffa7fd845dc1fac66e56076748848e1a042ca78882f6d1c"
+    },
+    {
+      "path": "ban_giao/DOI_CHIEU_GID_MINH.csv",
+      "sha256": "f2207b031dc9ac628464ba67efb4909dd0431f0e01ec9adce888386c596dfcad"
+    },
+    {
+      "path": "QUYET_DINH.md",
+      "sha256": "d635218394f51f69520b4321e687f326043526df3bcf60627163d4ea5ac97475"
+    },
+    {
+      "path": "KIEM_CHEO.md",
+      "sha256": "5a3f40a88e01e3eda7158e99c82a9250ac72d4a8653e026e79339623e8be9581"
+    },
+    {
+      "path": "ban_giao/KIEM_CHEO_MINH_VU.md",
+      "sha256": "9d5daea2ad35958c986180ab20923f87d6d691d254bb33614ed95f9506495f76"
+    },
+    {
+      "path": "report/team/2A202603129_DinhHuuMinh.md",
+      "sha256": "2d0fcc684679e006fab3c37cc310fef3acd45df7c40725a7993610abc78bb061"
+    }
+  ],
+  "backup_packages_tested": true,
+  "phase_checks": {
+    "1": 1,
+    "2": 1
+  }
+}

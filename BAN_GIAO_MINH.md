@@ -52,3 +52,8 @@ Chạy `git pull origin main`, sau đó lấy hai tệp Phase 1 của Minh trong
 ## Kết quả Minh kiểm chéo Vũ
 
 Đã rà bản Phase 1 của Vũ gồm 251 Shape ở 0–12, kết luận chưa đạt, chờ Vũ sửa. Xem [biên bản chi tiết](ban_giao/KIEM_CHEO_MINH_VU.md). Bài và goc của Vũ giữ nguyên; chưa có Phase 2 để kiểm tracking. Sau khi Vũ sửa cần rà lại đúng các mã VU-QC01–08.
+
+
+## Kiểm tra cuối trước bàn giao
+
+Xem [hướng dẫn nhận và mở bài trên máy khác](ban_giao/README.md), [danh mục mã băm](ban_giao/danh_muc_ban_giao_minh.json) và [kết quả tự kiểm](ban_giao/tu_kiem_truoc_ban_giao.txt). Công cụ đóng gói cá nhân đã được kiểm tra trên cả P1, Track nháp và hiệu chỉnh; không thay đổi dữ liệu nguồn. Tự kiểm nhóm hiện còn 3 lỗi Phase 1 và 13 lỗi Phase 2 do thiếu sản phẩm/chốt dữ liệu nhóm; chưa được coi là bản nộp cuối.

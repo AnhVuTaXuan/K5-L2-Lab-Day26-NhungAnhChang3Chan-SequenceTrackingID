@@ -1,0 +1,24 @@
+Ngay 12/12/2026, gio Viet Nam/Thai Lan (UTC+7).
+Ket qua cua repo tai dot ban giao; khong phai xac nhan dat bai nhom.
+
+Phase 1 (exit 1)
+[FAIL] Thiếu nop_bai/p1/2.json
+[FAIL] Thiếu nop_bai/p1/goc/2.json
+[FAIL] Thiếu nop_bai/p1/nhom.json (chép từ nhom_p1.json sau khi ghép)
+CHƯA ĐẠT Phase 1: 3 lỗi, 0 cảnh báo.
+
+Phase 2 (exit 1)
+[FAIL] Thiếu nop_bai/p1/2.json
+[FAIL] Thiếu nop_bai/p1/goc/2.json
+[FAIL] Thiếu nop_bai/p1/nhom.json (chép từ nhom_p1.json sau khi ghép)
+[FAIL] Thiếu nop_bai/p2/1.json
+[FAIL] Thiếu nop_bai/p2/goc/1.json
+[FAIL] Thiếu nop_bai/p2/2.json
+[FAIL] Thiếu nop_bai/p2/goc/2.json
+[FAIL] Thiếu nop_bai/p2/3.json
+[FAIL] Thiếu nop_bai/p2/goc/3.json
+[FAIL] Thiếu nop_bai/p2/nhom.json (chép từ nhom_p2.json sau khi ghép --track)
+[FAIL] SO_ID.csv chưa có dòng dữ liệu nào
+[FAIL] report/team/group_report.md vẫn còn chỗ đánh dấu '...' chưa điền
+[FAIL] Mới có 1 báo cáo cá nhân đúng mẫu trong report/team/, cần đủ 3 tệp <MSSV>_<HoTen>.md
+CHƯA ĐẠT Phase 2: 13 lỗi, 0 cảnh báo.

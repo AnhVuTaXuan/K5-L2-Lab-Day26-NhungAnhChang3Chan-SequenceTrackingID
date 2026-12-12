@@ -1,0 +1,37 @@
+# Nhận bàn giao phần Minh
+
+Chạy `git pull origin main` ở repo nhóm. Chưa đủ điều kiện nộp cả nhóm; xem [kết quả tự kiểm](tu_kiem_truoc_ban_giao.txt).
+
+| Sản phẩm | Tệp | Trạng thái |
+|---|---|---|
+| Phase 1, 50 cuboid ở 18–24 | [3.json](../nop_bai/p1/3.json) | Đã xuất từ CVAT, chờ Văn kiểm chéo |
+| Bản gốc Phase 1 | [goc/3.json](../nop_bai/p1/goc/3.json) | Giữ nguyên |
+| Hiệu chỉnh 0/12 | [hieu_chinh/3.json](../hieu_chinh/3.json) | Mỗi frame 11 khối, chờ nhóm đối chiếu |
+| Tracking nháp 9 vật | [3_p2_nhap_chua_gid.json](3_p2_nhap_chua_gid.json) | Chưa có gid, chưa phải bài Phase 2 cuối cùng |
+| Bảng vật cần nhận gid | [DOI_CHIEU_GID_MINH.csv](DOI_CHIEU_GID_MINH.csv) | Văn điền gid đúng vật và người cấp gốc |
+| Minh kiểm chéo Vũ | [KIEM_CHEO_MINH_VU.md](KIEM_CHEO_MINH_VU.md) | Đã kiểm, chờ Vũ sửa rồi kiểm lại |
+| Báo cáo Minh | [Báo cáo cá nhân](../report/team/2A202603129_DinhHuuMinh.md) | Đã cập nhật phần thực hiện và phụ thuộc còn chờ |
+| Danh mục mã băm | [danh_muc_ban_giao_minh.json](danh_muc_ban_giao_minh.json) | Để đối chiếu đúng tệp tại đợt bàn giao |
+
+## Mở bài Minh trên CVAT của thành viên khác
+
+JSON ở trên là annotations từ backup, không phải tệp ảnh hay định dạng tùy ý của Upload annotations. Đóng gói với backup đề rồi dùng **Tasks → Create from backup**. Chạy từ gốc repo, Python không cần thư viện ngoài. Ví dụ PowerShell:
+
+```powershell
+python -X utf8 tools/tao_backup_ca_nhan.py nop_bai/p1/3.json --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/Minh_P1_review.zip" --ten D26-P1-Minh-review
+python -X utf8 tools/tao_backup_ca_nhan.py ban_giao/3_p2_nhap_chua_gid.json --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/Minh_P2_DRAFT_review.zip" --ten D26-P2-Minh-DRAFT-CHO-GID
+python -X utf8 tools/tao_backup_ca_nhan.py hieu_chinh/3.json --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/Minh_calibration_review.zip" --ten D26-Minh-hieu-chinh-0-12
+```
+
+Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu cần tạo lại. ZIP chứa dữ liệu đề chỉ để mở local, không commit. Các URL localhost trong báo cáo chỉ mở task trên máy Minh. Đã kiểm tra ba gói tạo ra giữ nguyên PCD/RGB, đúng JSON và không hỏng ZIP; bản nhãn trước đó đã được mở trong CVAT.
+
+## Thứ tự chốt phần còn lại
+
+1. Văn gửi `nop_bai/p1/2.json`, bản `goc/2.json`, kiểm chéo Minh ở 18–24 và thống nhất frame nối 18.
+2. Vũ xử lý VU-QC01–08 trong biên bản, giữ goc/; gửi bản sửa để Minh rà lại. Nhóm so hiệu chỉnh 0/12, đặc biệt lớp xe buýt và ngưỡng khoảng cách.
+3. Vũ ghép Phase 1, xử lý khác biệt, xuất `nop_bai/p1/nhom.json` và tự kiểm. Không dùng tên commit `Phase 1` để tuyên bố cả nhóm đã đạt khi còn thiếu dữ liệu.
+4. Vũ/Văn gửi sổ gid toàn nhóm, đối chiếu đúng vật ở frame 18, dải số đã dùng và người cấp đầu tiên. Không dùng CVAT object ID hoặc khóa local làm gid.
+5. Minh cập nhật SO_ID.csv, đối chiếu bản Track nháp với bản ghép Phase 1 đã sửa; chốt JSON Phase 2 và lưu goc/ trước kiểm chéo. Chưa được đưa bản nháp thiếu gid vào nop_bai/p2/.
+6. Ghép Phase 2, kiểm nối 12/18 và toàn chuỗi; hoàn thiện báo cáo nhóm/cá nhân, tự kiểm và nộp theo phân công. Mỗi người tự nộp link trên LMS.
+
+Hiện không thiếu thêm thông tin cá nhân của Minh để bàn giao. Những việc còn treo cần dữ liệu hoặc sửa bài từ Vũ/Văn, không thể hoàn tất chỉ bằng bản Minh hiện có.
