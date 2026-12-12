@@ -13,7 +13,7 @@ Kết quả mới nhất: Minh đã kiểm lại bản **176 Shape tại commit 
 | P1 rà VU-QC07 | Minh → Vũ | 8–12 | Nhóm người gần mép phải | 7 khối cần đối chiếu vật còn trong camera hay đã ra ảnh; không kết luận chỉ từ điểm LiDAR | Đã kiểm lại 4f5c3ad: đóng |
 | P1 rà VU-QC08 | Minh → Vũ | 0, 12 | Cyclist cùng người và xe | Chiều dài khối từ khoảng 1.58 lên 2.16 m, lệch khoảng 37%; cần ước lượng từ frame rõ trước Phase 2 | Đã kiểm lại 4f5c3ad: đóng |
 | P1 tự rà, chưa phải kiểm chéo nhóm | Minh → Minh | 18–24 | Cụm mảnh xa gần xe buýt | Đối chiếu camera và ba hình chiếu cho thấy là cột biển báo | Đã loại khỏi bản hiện tại |
-| P1 kiểm chéo phần Minh | Văn → Minh | 18–24 | Toàn khúc | Chờ Văn rà bản cá nhân | Chưa thực hiện |
+| P1 kiểm chéo phần Minh | Văn → Minh | 18–24 | Toàn khúc | Chờ Văn rà bản cá nhân; theo dõi tại [hồ sơ Minh](ban_giao/kiem_cheo_minh/README.md) và [phiếu kiểm lại](ban_giao/kiem_cheo_minh/kiem_lai/README.md) | Chưa thực hiện |
 | Minh duyệt ca khó | Minh → phần Minh | 18–24 | 10 ca đã trình bày | Duyệt 1A 2B 3A 4A 5A 6A 7A 8A 9B 10A; không coi là kiểm chéo độc lập của Văn | Đã ghi QUYET_DINH.md |
 | Tự rà P2 | Minh → phần Minh | 19, 22, 24 | Hai người xa | Rà vùng mở rộng còn 3 / 5 / 9 điểm; sửa đánh dấu khuất hoàn toàn và bỏ Outside tại 24 | Đã sửa bản nháp; chờ gid |
 | Tự rà hiệu chỉnh | Minh → phần Minh | 12 | Hai người cạnh cây | Đủ ngưỡng, 96 và 90 điểm trong hai khối riêng | Đã thêm 2 Pedestrian vào bản hiệu chỉnh Minh |
@@ -68,7 +68,7 @@ Ghép thử với `tools/ghep.py --track` cho 20 Track, 275 lượt hiện, 0 kh
 
 ## Minh phản hồi VAN-MINH-08–10 theo tin bàn giao của Văn
 
-Đối chiếu bản `a10c21e` qua backup xuất lại từ CVAT local (task 63), ảnh camera và PCD đề. [Số điểm từng frame](ban_giao/kiem_cheo_phase2/minh_08_10.csv) đếm trong hộp xoay XYZ, không nới biên. Dòng `de_xuat` chỉ có trong bản thử (task 64).
+Đối chiếu bản `a10c21e` qua backup xuất lại từ CVAT local (task 63), ảnh camera và PCD đề. [Số điểm từng frame](ban_giao/kiem_cheo_minh/minh_08_10.csv) đếm trong hộp xoay XYZ, không nới biên. Dòng `de_xuat` chỉ có trong bản thử (task 64).
 
 - **08 · Mercedes gid 3.** Hai khúc đã cùng kích thước 3,79252 × 1,73553 × 1,56695 m. Chênh 16,07% tương ứng chiều cao nháp 1,35 m. Còn mở phần trạng thái. Bản hiện tại Outside từ 16 và hiện lại ở 21. Ảnh cho thấy van đi qua vị trí xe đỗ. Khi nội suy XY và hướng giữa 15 và 21, lấy đáy theo xe đỗ cùng lề, hộp thử chứa 29 điểm ở 16 và 0 điểm ở 17–20. Nội suy tuyến tính cả Z cho 26 điểm ở 16. Đây là ước lượng, 0 điểm trong hộp thử chưa tự chứng minh che hoàn toàn. Đề xuất giữ xe ở 16, bật Occluded 17–20, tắt ở 21. Cần Văn và Vũ xác nhận vì thay đổi cả hai phía frame 18 từ 9 lên 10 vật.
 - **09 · Gid 19.** Frame 18–20 có 25, 3, 13 điểm. Frame 19 dưới ngưỡng, có quan sát hai phía.
@@ -81,7 +81,7 @@ Theo GUIDELINE mục 1, 3, 4, uncertain không thay thế ngưỡng 10 điểm. 
 Từ gốc repo tại mốc dữ liệu trên, chạy với thư mục đầu ra mới. Bản thử chỉ thay gid 3, không ghi vào nop_bai hoặc goc.
 
 ```powershell
-python ban_giao/kiem_cheo_phase2/thu_gid3.py "$env:TEMP/thu_gid3"
+python ban_giao/kiem_cheo_minh/thu_gid3.py "$env:TEMP/thu_gid3"
 python tools/ghep.py nop_bai/p2/1.json "$env:TEMP/thu_gid3/2.json" "$env:TEMP/thu_gid3/3.json" --track --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/thu_gid3/nhom.zip" --bao-cao "$env:TEMP/thu_gid3/kiem.csv"
 ```
 

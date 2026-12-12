@@ -37,6 +37,7 @@ Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu 
 |---|---|---|
 | Vũ, 0–12 | [Bản 251 Shape](kiem_cheo_vu/README.md) | [Bản 176 Shape](kiem_cheo_vu/kiem_lai_176/README.md) |
 | Văn, 12–18 | [Bản 63 Shape](kiem_cheo_van/README.md) | [Bản 64 Shape](kiem_cheo_van/kiem_lai_64/README.md) |
+| Minh, 18–24 | [Hồ sơ rà phần Minh](kiem_cheo_minh/README.md) | [Phiếu kiểm lại](kiem_cheo_minh/kiem_lai/README.md) · đang chờ kiểm chéo độc lập |
 
 [Bảng kiểm nối Phase 2](kiem_cheo_phase2/README.md) dùng chung cho frame 12 và 18.
 
