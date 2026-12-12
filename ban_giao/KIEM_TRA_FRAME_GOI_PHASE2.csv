@@ -1,0 +1,22 @@
+﻿frame,khuc_truoc,khuc_sau,gid_truoc,gid_sau,lop_truoc,lop_sau,x,y,lech_tam_m,lech_kich_thuoc_pct,lech_huong_deg,ket_qua
+12,1,2,1,1,Car,Car,15.832,6.055,0.0,0.0,0.0,Khớp
+12,1,2,2,2,Car,Car,23.775,6.001,0.0,0.0,0.0,Khớp
+12,1,2,3,3,Car,Car,31.815,6.348,0.0,0.0,0.0,Khớp
+12,1,2,4,4,Cyclist,Cyclist,17.346,3.966,0.0,0.0,0.0,Khớp
+12,1,2,8,8,Pedestrian,Pedestrian,16.187,-5.173,0.0,0.0,0.0,Khớp
+12,1,2,11,11,Pedestrian,Pedestrian,32.078,-3.74,0.0,0.0,0.0,Khớp
+12,1,2,12,12,Pedestrian,Pedestrian,32.331,-5.205,0.0,0.0,0.0,Khớp
+12,1,2,13,13,Pedestrian,Pedestrian,32.376,-4.562,0.0,0.0,0.0,Khớp
+12,1,2,14,14,Van,Van,30.269,3.507,0.0,0.0,0.0,Khớp
+12,1,2,15,15,Pedestrian,Pedestrian,23.91,8.57,0.0,0.0,0.0,Khớp
+12,1,2,16,16,Pedestrian,Pedestrian,23.9,8.03,0.0,0.0,0.0,Khớp
+12,1,2,17,17,Pedestrian,Pedestrian,22.855,-9.014,0.0,0.0,0.0,Khớp
+18,2,3,2,,Car,Car,23.5,6.65,0.0,17.34,0.0,kích thước lệch quá 15% / thiếu gid bên Minh
+18,2,3,11,,Pedestrian,Pedestrian,29.45,-3.03,0.0,46.16,0.0,kích thước lệch quá 15% / thiếu gid bên Minh
+18,2,3,12,,Pedestrian,Pedestrian,29.7,-4.52,0.0,21.43,0.0,kích thước lệch quá 15% / thiếu gid bên Minh
+18,2,3,13,,Pedestrian,Pedestrian,29.74,-3.82,0.0,16.07,0.0,kích thước lệch quá 15% / thiếu gid bên Minh
+18,2,3,14,,Van,Van,24.15,4.05,0.0,10.16,0.0,thiếu gid bên Minh
+18,2,3,18,,Car,Car,39.5,6.55,0.0,0.0,0.0,thiếu gid bên Minh
+18,2,3,19,,Pedestrian,Pedestrian,48.95,-5.46,0.0,0.0,0.0,thiếu gid bên Minh
+18,2,3,20,,Pedestrian,Pedestrian,49.12,-6.395,0.0,0.0,0.0,thiếu gid bên Minh
+18,2,3,15,,Pedestrian,,24.98,8.68,,,,Thiếu vật trong bản nháp Minh

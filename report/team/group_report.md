@@ -1,9 +1,11 @@
 # Báo cáo nhóm — Day 26
 
+**Bản nháp báo cáo.** Kết quả kiểm tra và bàn giao tại [biên bản Phase 2](../../ban_giao/KIEM_CHEO_PHASE2_12_18.md).
+
 ## 1. Thông tin nhóm
 
-- Tên nhóm: ...
-- Số thành viên: ...
+- Tên nhóm: Những Anh Chàng 3 Chân
+- Số thành viên: 3
 - Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
@@ -18,8 +20,10 @@ Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép �
 
 | Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
 |---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | ... | ... | ... |
+| Phase 1 (`khac_biet_p1.csv`) | 0 | 0 | Hai frame gối dùng chung mốc đầu vào. Rà ảnh và LiDAR phát hiện một người thiếu tại frame 18 và bổ sung vào hai bản làm việc. |
 | Phase 2 (`khac_biet_p2.csv`) | ... | ... | ... |
+
+Bản ghép Phase 1 tại commit `1b89f01` có 270 Shape trên 25 frame. Các khúc 0–12, 12–18 và 18–24 lần lượt có 176, 64 và 51 Shape trước khi loại hai phần trùng ở frame gối. Xem `KIEM_CHEO.md` để đối chiếu phạm vi rà nội dung.
 
 ## 4. Ba ca khó nhất
 

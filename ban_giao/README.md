@@ -1,5 +1,7 @@
 # Nhận bàn giao phần Minh
 
+Bản cập nhật: xem [bàn giao Vũ và khúc 12–18](BAN_GIAO_VU_KHUC_12_18.md) và [biên bản kiểm tra nối Phase 2](KIEM_CHEO_PHASE2_12_18.md).
+
 Chạy `git pull origin main` ở repo nhóm. Chưa đủ điều kiện nộp cả nhóm; xem [kết quả tự kiểm](tu_kiem_truoc_ban_giao.txt).
 
 | Sản phẩm | Tệp | Trạng thái |
