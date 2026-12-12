@@ -38,7 +38,7 @@ Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu 
 
 Hiện không thiếu thêm thông tin cá nhân của Minh để bàn giao. Những việc còn treo cần dữ liệu hoặc sửa bài từ Vũ/Văn, không thể hoàn tất chỉ bằng bản Minh hiện có.
 
-## Bàn giao khúc 12–18 do Vũ bổ sung
+## Bàn giao khúc Văn phụ trách (12–18)
 
 - [Bản Track nháp khúc 12–18](2_p2_nhap_gid.json) có 13 Track và hai vật xuất hiện theo Shape một frame.
 - [Bảng gid gợi ý tại frame 12 và 18](DOI_CHIEU_GID_12_18_NHAP.csv) lấy từ kết quả ghép thử Phase 1. Các cột frame đầu và cuối lấy theo chuỗi đã ghép, người cấp là dự kiến theo khúc vật xuất hiện đầu tiên.

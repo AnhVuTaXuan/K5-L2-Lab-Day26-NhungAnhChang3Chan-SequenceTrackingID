@@ -1,11 +1,11 @@
 # Bàn giao phần Vũ và khúc 12–18
 
-Khúc 0–12 do Vũ phụ trách. Khúc 12–18 là khúc được giao cho Văn trong phân công ban đầu. Vũ phụ trách phần bổ sung và bàn giao khúc này với hỗ trợ AI, như ghi trong [TEAM.md](../TEAM.md).
+Bảng dưới đây ghi trách nhiệm theo [phân công của nhóm](../TEAM.md), kèm bộ tệp bàn giao của từng khúc.
 
-| Khúc | Phase 1 | Phase 2 |
-|---|---|---|
-| 0–12 | [176 Shape sau kiểm chéo](../nop_bai/p1/1.json) · [Bản gốc](../nop_bai/p1/goc/1.json) | [17 Track](../nop_bai/p2/1.json) · [Bản gốc](../nop_bai/p2/goc/1.json) |
-| 12–18 | [64 Shape bản làm việc](../nop_bai/p1/2.json) · [Bản gốc](../nop_bai/p1/goc/2.json) | [13 Track và 2 Shape một frame](../nop_bai/p2/2.json) · [Bản gốc](../nop_bai/p2/goc/2.json) |
+| Khúc | Phụ trách theo phân công | Phase 1 | Phase 2 |
+|---|---|---|---|
+| 0–12 | Tạ Xuân Anh Vũ | [176 Shape sau kiểm chéo](../nop_bai/p1/1.json) · [Bản gốc](../nop_bai/p1/goc/1.json) | [17 Track](../nop_bai/p2/1.json) · [Bản gốc](../nop_bai/p2/goc/1.json) |
+| 12–18 | Trần Anh Văn | [64 Shape bản làm việc](../nop_bai/p1/2.json) · [Bản gốc](../nop_bai/p1/goc/2.json) | [13 Track và 2 Shape một frame](../nop_bai/p2/2.json) · [Bản gốc](../nop_bai/p2/goc/2.json) |
 
 ## Kiểm chéo và giao cho Minh
 
