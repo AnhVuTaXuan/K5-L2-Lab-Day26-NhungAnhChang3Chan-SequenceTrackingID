@@ -65,3 +65,24 @@ Từ bản ghép Phase 1 tại `1b89f01` và dữ liệu trên `main` tại `304
 - Gid 19 tại 19 và gid 20 tại 22, 24 lần lượt có 3, 3, 8 điểm trong hộp. Dựa vào ảnh và quỹ đạo, giữ mã với occlusion=2 và uncertain=có. Đây là ước lượng, đặc biệt ở cuối chuỗi. Cần Văn rà trực quan độc lập.
 
 Ghép thử với `tools/ghep.py --track` cho 20 Track, 275 lượt hiện, 0 khác biệt ở frame 12 và 18. Đã đối chiếu lớp, kích thước cố định và khoảng frame của 20 gid với SO_ID.csv. Không cấp mã mới. Vũ phụ trách ghép chính thức và tự kiểm nhóm.
+
+## Minh phản hồi VAN-MINH-08–10 theo tin bàn giao của Văn
+
+Đối chiếu bản `a10c21e` qua backup xuất lại từ CVAT local (task 63), ảnh camera và PCD đề. [Số điểm từng frame](ban_giao/kiem_cheo_phase2/minh_08_10.csv) đếm trong hộp xoay XYZ, không nới biên. Dòng `de_xuat` chỉ có trong bản thử (task 64).
+
+- **08 · Mercedes gid 3.** Hai khúc đã cùng kích thước 3,79252 × 1,73553 × 1,56695 m. Chênh 16,07% tương ứng chiều cao nháp 1,35 m. Còn mở phần trạng thái. Bản hiện tại Outside từ 16 và hiện lại ở 21. Ảnh cho thấy van đi qua vị trí xe đỗ. Khi nội suy XY và hướng giữa 15 và 21, lấy đáy theo xe đỗ cùng lề, hộp thử chứa 29 điểm ở 16 và 0 điểm ở 17–20. Nội suy tuyến tính cả Z cho 26 điểm ở 16. Đây là ước lượng, 0 điểm trong hộp thử chưa tự chứng minh che hoàn toàn. Đề xuất giữ xe ở 16, bật Occluded 17–20, tắt ở 21. Cần Văn và Vũ xác nhận vì thay đổi cả hai phía frame 18 từ 9 lên 10 vật.
+- **09 · Gid 19.** Frame 18–20 có 25, 3, 13 điểm. Frame 19 dưới ngưỡng, có quan sát hai phía.
+- **10 · Gid 20.** Frame 21–24 có 22, 3, 32, 8 điểm. Frame 22 và 24 dưới ngưỡng. Frame 24 cuối chuỗi nên không có quan sát phía sau để xác nhận.
+
+Theo GUIDELINE mục 1, 3, 4, uncertain không thay thế ngưỡng 10 điểm. Ba trường hợp 3/3/8 điểm không đủ căn cứ bật Occluded cho che hoàn toàn. Bản hiện tại giữ các lựa chọn 3A, 4A của Minh. Đề nghị nhóm thống nhất có loại các lượt dưới ngưỡng khỏi phần hiện của Track và giữ cùng gid khi hiện lại hay không. Nếu loại frame 24 của gid 20, cập nhật mốc cuối thành 23 trong SO_ID.csv. Chưa đóng các mục này.
+
+### Thử đồng bộ Mercedes trước khi ghép
+
+Từ gốc repo tại mốc dữ liệu trên, chạy với thư mục đầu ra mới. Bản thử chỉ thay gid 3, không ghi vào nop_bai hoặc goc.
+
+```powershell
+python ban_giao/kiem_cheo_phase2/thu_gid3.py "$env:TEMP/thu_gid3"
+python tools/ghep.py nop_bai/p2/1.json "$env:TEMP/thu_gid3/2.json" "$env:TEMP/thu_gid3/3.json" --track --goc cvat/d26_nhom_backup.zip --ra "$env:TEMP/thu_gid3/nhom.zip" --bao-cao "$env:TEMP/thu_gid3/kiem.csv"
+```
+
+Bản thử có 20 Track, 280 lượt hiện kể cả 4 lượt Occluded, 0 khác biệt ở hai frame nối. Đã kiểm tra các cờ sau khi xuất lại từ CVAT. Bản bàn giao chính thức vẫn là 275 lượt hiện.
