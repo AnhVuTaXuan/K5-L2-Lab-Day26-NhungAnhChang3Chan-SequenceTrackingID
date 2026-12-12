@@ -35,7 +35,7 @@
     "10A"
   ],
   "vu_cross_review_passed": true,
-  "vu_cross_review_report": "ban_giao/KIEM_LAI_VU_176.md",
+  "vu_cross_review_report": "ban_giao/kiem_cheo_vu/kiem_lai_176/README.md",
   "vu_cross_review_scope": "Đóng VU-QC01–08 trên bản 176 Shape; chưa phải nghiệm thu toàn bài nhóm",
   "vu_reviewed_commit": "4f5c3ad",
   "p2_task": 62,

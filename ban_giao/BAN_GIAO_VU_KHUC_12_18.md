@@ -11,7 +11,8 @@ Bảng dưới đây ghi trách nhiệm theo [phân công của nhóm](../TEAM.m
 
 Minh kiểm khúc 0–12, Vũ kiểm khúc 12–18, Văn phụ trách kiểm khúc 18–24. Các kết quả đã rà và việc còn chờ được ghi ở từng biên bản dưới đây.
 
-- [Kiểm lại Phase 1 của Vũ](KIEM_LAI_VU_176.md) ghi kết quả độc lập của Minh. [Biên bản chung](../KIEM_CHEO.md) ghi các lượt rà khúc 12–24 và việc thêm người tại frame 18.
+- [Kiểm lại Phase 1 của Vũ](kiem_cheo_vu/kiem_lai_176/README.md) ghi kết quả độc lập của Minh. [Biên bản chung](../KIEM_CHEO.md) ghi các lượt rà khúc 12–24 và việc thêm người tại frame 18.
+- [Hồ sơ kiểm chéo và kiểm lại khúc 12–18](kiem_cheo_van/README.md).
 - [Biên bản nối Phase 2](kiem_cheo_phase2/README.md) và [bảng từng vật](kiem_cheo_phase2/chi_tiet_frame_goi.csv) ghi kết quả tại hai frame gối.
 - [Bản ghép Phase 1](../nop_bai/p1/nhom.json) có 270 Shape trên 25 frame. Minh dùng bản này cùng [bảng gid đã cấp](DOI_CHIEU_GID_12_18_DA_CAP.csv) và [sổ ID](../SO_ID.csv).
 - Gid 1–20 đã cấp. Khi rà xong khúc 18–24, Minh cập nhật phạm vi xuất hiện trong sổ và bàn giao `nop_bai/p2/3.json` cùng `nop_bai/p2/goc/3.json`.

@@ -1,0 +1,27 @@
+{
+  "khu_canh": "Khúc 12–18 theo phân công Văn",
+  "phase": 1,
+  "nguon": "nop_bai/p1/2.json",
+  "commit": "1b89f01",
+  "sha256": "c52345f22bcdf5d37f0ff9be3591c8bef9778a757cd3768ad02f221b2856baad",
+  "so_shape": 64,
+  "frames": {
+    "12": 12,
+    "13": 10,
+    "14": 9,
+    "15": 9,
+    "16": 6,
+    "17": 9,
+    "18": 9
+  },
+  "min_diem_lidar": 11,
+  "pham_vi": "Rà kỹ thuật có hỗ trợ AI, xem KIEM_CHEO.md",
+  "so_shape_giu_nguyen": 63,
+  "bo_sung": {
+    "frame": 18,
+    "lop": "Pedestrian",
+    "diem_lidar": 32
+  },
+  "sha256_goc": "ef851fd67eb4543a9befbf53f4ac4e83242d562a2609caf364d9360dfa3273d4",
+  "kiem_lai": "Rà kỹ thuật sau sửa"
+}

@@ -1,6 +1,6 @@
 # Biên bản kiểm chéo
 
-Kết quả mới nhất: Minh đã kiểm lại bản **176 Shape tại commit 4f5c3ad**, đóng VU-QC01–08 trong phạm vi đã nêu, đủ chuyển sang ghép Phase 1. Chưa xác nhận bài nhóm đạt. Xem [báo cáo kiểm lại](ban_giao/KIEM_LAI_VU_176.md). Báo cáo 251 Shape trước sửa được giữ làm lịch sử.
+Kết quả mới nhất: Minh đã kiểm lại bản **176 Shape tại commit 4f5c3ad**, đóng VU-QC01–08 trong phạm vi đã nêu, đủ chuyển sang ghép Phase 1. Chưa xác nhận bài nhóm đạt. Xem [báo cáo kiểm lại](ban_giao/kiem_cheo_vu/kiem_lai_176/README.md). Báo cáo 251 Shape trước sửa được giữ làm lịch sử.
 
 | Phase | Người kiểm → chủ khúc | Frame | Vật | Vấn đề | Đã sửa |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Kết quả lịch sử trước sửa — kiểm tra cấu trúc/điểm: 251/2
 
 Bản làm việc `nop_bai/p1/1.json` đã được xuất lại từ CVAT job #49. Có 176 Shape trên frame 0–12, mỗi Shape chứa ít nhất 11 điểm LiDAR. Bản `goc/1.json` giữ nguyên.
 
-Ground ở các frame thân xe thưa điểm QC06 được ước lượng từ mặt đường lân cận và các frame kế tiếp. QC05 đã xử lý theo quy ước đo đến tâm từ gốc frame 0. Backup thiếu vị trí cảm biến theo frame, nên khoảng cách này phụ thuộc vào mốc làm việc. Minh đã kiểm lại bản sửa: 176/176 khối có ít nhất 11 điểm, các mục VU-QC01–08 đã đóng theo phạm vi và giới hạn ghi trong ban_giao/KIEM_LAI_VU_176.md. Chờ bài Văn và kiểm nối để ghép nhóm.
+Ground ở các frame thân xe thưa điểm QC06 được ước lượng từ mặt đường lân cận và các frame kế tiếp. QC05 đã xử lý theo quy ước đo đến tâm từ gốc frame 0. Backup thiếu vị trí cảm biến theo frame, nên khoảng cách này phụ thuộc vào mốc làm việc. Minh đã kiểm lại bản sửa: 176/176 khối có ít nhất 11 điểm, các mục VU-QC01–08 đã đóng theo phạm vi và giới hạn ghi trong ban_giao/kiem_cheo_vu/kiem_lai_176/README.md. Chờ bài Văn và kiểm nối để ghép nhóm.
 
 ## Bổ sung khúc 12–18
 

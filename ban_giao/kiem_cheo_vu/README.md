@@ -1,6 +1,6 @@
 # Minh kiểm chéo Phase 1 của Vũ — frame 0–12
 
-**Lịch sử bản 251 Shape.** Vũ đã sửa thành 176 Shape tại 4f5c3ad; xem [kết quả kiểm lại mới nhất](KIEM_LAI_VU_176.md).
+**Lịch sử bản 251 Shape.** Vũ đã sửa thành 176 Shape tại 4f5c3ad; xem [kết quả kiểm lại mới nhất](kiem_lai_176/README.md).
 
 Ngày rà: 12/12/2026. Người kiểm: Đinh Hữu Minh; chủ khúc: Tạ Xuân Anh Vũ.
 
@@ -38,7 +38,7 @@ Ba nhóm lỗi trên các khối hiện có gồm 59 khối sau camera, 13 khố
 
 ## Bằng chứng bàn giao
 
-- [Danh sách 251 khối và số điểm](kiem_cheo_vu/chi_tiet_251_cuboid.csv)
-- [Từng phát hiện, tọa độ và trạng thái](kiem_cheo_vu/phat_hien.csv)
-- [Mã băm nguồn, phạm vi và thống kê](kiem_cheo_vu/ket_qua.json)
+- [Danh sách 251 khối và số điểm](chi_tiet_251_cuboid.csv)
+- [Từng phát hiện, tọa độ và trạng thái](phat_hien.csv)
+- [Mã băm nguồn, phạm vi và thống kê](ket_qua.json)
 - Ảnh và point cloud dùng trực tiếp từ backup đề; không đưa các bản giải nén hoặc ảnh cắt lên repo.

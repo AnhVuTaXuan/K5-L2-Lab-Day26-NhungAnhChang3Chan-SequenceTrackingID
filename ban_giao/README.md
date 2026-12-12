@@ -1,4 +1,4 @@
-# Nhận bàn giao phần Minh
+# Bàn giao và kiểm chéo Day 26
 
 [Minh đã bàn giao Phase 2 và cập nhật sổ ID](../BAN_GIAO_MINH.md).
 
@@ -15,7 +15,7 @@ Chạy `git pull origin main` ở repo nhóm. Xem [mốc chốt Phase 1 và chec
 | Hiệu chỉnh 0/12 | [hieu_chinh/3.json](../hieu_chinh/3.json) | Mỗi frame 11 khối, chờ nhóm đối chiếu |
 | Tracking nháp 9 vật | [3_p2_nhap_chua_gid.json](3_p2_nhap_chua_gid.json) | Chưa có gid, chưa phải bài Phase 2 cuối cùng |
 | Bảng vật cần nhận gid | [DOI_CHIEU_GID_MINH.csv](DOI_CHIEU_GID_MINH.csv) | Văn điền gid đúng vật và người cấp gốc |
-| Minh kiểm chéo Vũ | [KIEM_LAI_VU_176.md](KIEM_LAI_VU_176.md) | Đã kiểm lại 176 Shape, đóng VU-QC01–08 trong phạm vi đã nêu |
+| Minh kiểm chéo Vũ | [Biên bản kiểm lại 176 Shape](kiem_cheo_vu/kiem_lai_176/README.md) | Đã kiểm lại 176 Shape, đóng VU-QC01–08 trong phạm vi đã nêu |
 | Báo cáo Minh | [Báo cáo cá nhân](../report/team/2A202603129_DinhHuuMinh.md) | Đã cập nhật phần thực hiện và phụ thuộc còn chờ |
 | Danh mục mã băm | [danh_muc_ban_giao_minh.json](danh_muc_ban_giao_minh.json) | Để đối chiếu đúng tệp tại đợt bàn giao |
 
@@ -30,6 +30,15 @@ python -X utf8 tools/tao_backup_ca_nhan.py hieu_chinh/3.json --goc cvat/d26_nhom
 ```
 
 Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu cần tạo lại. ZIP chứa dữ liệu đề chỉ để mở local, không commit. Các URL localhost trong báo cáo chỉ mở task trên máy Minh. Đã kiểm tra ba gói tạo ra giữ nguyên PCD/RGB, đúng JSON và không hỏng ZIP; bản nhãn trước đó đã được mở trong CVAT.
+
+## Hồ sơ kiểm chéo theo khúc
+
+| Khúc | Kiểm chéo | Kiểm lại |
+|---|---|---|
+| Vũ, 0–12 | [Bản 251 Shape](kiem_cheo_vu/README.md) | [Bản 176 Shape](kiem_cheo_vu/kiem_lai_176/README.md) |
+| Văn, 12–18 | [Bản 63 Shape](kiem_cheo_van/README.md) | [Bản 64 Shape](kiem_cheo_van/kiem_lai_64/README.md) |
+
+[Bảng kiểm nối Phase 2](kiem_cheo_phase2/README.md) dùng chung cho frame 12 và 18.
 
 ## Kiểm chéo và việc còn lại
 

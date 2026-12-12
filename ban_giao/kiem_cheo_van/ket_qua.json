@@ -1,0 +1,19 @@
+{
+  "khu_canh": "Khúc 12–18 theo phân công Văn",
+  "phase": 1,
+  "nguon": "nop_bai/p1/2.json",
+  "commit": "30c5336",
+  "sha256": "ef851fd67eb4543a9befbf53f4ac4e83242d562a2609caf364d9360dfa3273d4",
+  "so_shape": 63,
+  "frames": {
+    "12": 12,
+    "13": 10,
+    "14": 9,
+    "15": 9,
+    "16": 6,
+    "17": 9,
+    "18": 8
+  },
+  "min_diem_lidar": 11,
+  "pham_vi": "Rà kỹ thuật có hỗ trợ AI, xem KIEM_CHEO.md"
+}

@@ -14,5 +14,5 @@ Ghép thử với `tools/ghep.py --track` cho 20 Track, 275 lượt hiện, 0 kh
 ## Hồ sơ
 
 - Phase 1 có 51 Shape sau khi bổ sung gid 15 (gid chỉ điền ở Phase 2). Bản gốc giữ nguyên 50 Shape.
-- [Đối chiếu 10 vật](ban_giao/DOI_CHIEU_GID_MINH.csv) · [10 lựa chọn đã duyệt](ban_giao/duyet_10_ca_minh.json) · [Kiểm lại phần Vũ](ban_giao/KIEM_LAI_VU_176.md)
+- [Đối chiếu 10 vật](ban_giao/DOI_CHIEU_GID_MINH.csv) · [10 lựa chọn đã duyệt](ban_giao/duyet_10_ca_minh.json) · [Kiểm lại phần Vũ](ban_giao/kiem_cheo_vu/kiem_lai_176/README.md)
 - [Cách mở trên CVAT](ban_giao/README.md) · [Tự kiểm](ban_giao/tu_kiem_truoc_ban_giao.txt) · [Báo cáo](report/team/2A202603129_DinhHuuMinh.md)

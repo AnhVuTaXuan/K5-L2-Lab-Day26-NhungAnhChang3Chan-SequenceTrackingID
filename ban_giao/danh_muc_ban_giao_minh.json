@@ -44,8 +44,9 @@
       "sha256": "68f655bf0129ffc0962a14c6957ad88e8a9c9274cd01bc842c6f13cd48c78308"
     },
     {
-      "path": "ban_giao/KIEM_CHEO_MINH_VU.md",
-      "sha256": "c454206d081d89a2c0bce7cb33ec1f46f52cec9e21600d8d62529f1215175213"
+      "path": "ban_giao/kiem_cheo_vu/README.md",
+      "sha256": "c454206d081d89a2c0bce7cb33ec1f46f52cec9e21600d8d62529f1215175213",
+      "path_at_export": "ban_giao/KIEM_CHEO_MINH_VU.md"
     },
     {
       "path": "report/team/2A202603129_DinhHuuMinh.md",
@@ -77,7 +78,8 @@
     "1": 0,
     "2": 1
   },
-  "vu_recheck_report": "ban_giao/KIEM_LAI_VU_176.md",
+  "vu_recheck_report": "ban_giao/kiem_cheo_vu/kiem_lai_176/README.md",
   "phase2_tracks": 9,
-  "phase2_single_shapes": 1
+  "phase2_single_shapes": 1,
+  "sha256_scope": "Mã băm ghi nhận tại thời điểm Minh bàn giao. Dùng path_at_export khi đối chiếu tệp đã chuyển thư mục trong các commit sau."
 }
