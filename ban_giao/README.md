@@ -35,3 +35,9 @@ Công cụ từ chối ghi đè backup đã tồn tại; dùng tên mới nếu 
 6. Ghép Phase 2, kiểm nối 12/18 và toàn chuỗi; hoàn thiện báo cáo nhóm/cá nhân, tự kiểm và nộp theo phân công. Mỗi người tự nộp link trên LMS.
 
 Hiện không thiếu thêm thông tin cá nhân của Minh để bàn giao. Những việc còn treo cần dữ liệu hoặc sửa bài từ Vũ/Văn, không thể hoàn tất chỉ bằng bản Minh hiện có.
+
+## Bàn giao khúc 12–18 do Vũ bổ sung
+
+- [Bản Track nháp khúc 12–18](2_p2_nhap_gid.json) có 13 Track và hai vật xuất hiện theo Shape một frame.
+- [Bảng gid gợi ý tại frame 12 và 18](DOI_CHIEU_GID_12_18_NHAP.csv) lấy từ kết quả ghép thử Phase 1. Các cột frame đầu và cuối lấy theo chuỗi đã ghép, người cấp là dự kiến theo khúc vật xuất hiện đầu tiên.
+- Vũ và Minh đối chiếu vật và gid tại hai frame gối trước khi điền SO_ID.csv và chốt bài Phase 2. Kiểm tra kích thước Track và các ca gián đoạn trước lần xuất cuối.
