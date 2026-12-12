@@ -17,16 +17,16 @@ Theo [TEAM.md](../../TEAM.md), phạm vi Văn phụ trách là frame 12–18. B�
 
 ## 3. Kết quả và hồ sơ
 
-- **Phase 1:** bản làm việc khúc 12–18 có 64 Shape; bản gốc có 63 Shape. [Hồ sơ kiểm chéo](../../ban_giao/kiem_cheo_van/README.md) lưu số liệu và các phát hiện kỹ thuật.
-- **Phase 2:** khúc 12–18 có 13 Track và 2 Shape một frame. Bản làm việc đã được cập nhật để nối Mercedes gid 3 tại frame 16–18 phía khúc Văn; phần frame 18–20 phía Minh chờ đồng bộ; bản gốc không đổi.
-- **Frame gối:** frame 12 khớp 12/12. Bản thử của Vũ ghi nhận frame 18 khớp 10/10 khi cả hai khúc đã nối Mercedes. Gói nhận chỉ cập nhật khúc Văn, nên trên nhánh hiện tại frame 18 có 10 vật phía Văn và 9 phía Minh; chờ đồng bộ trước khi nghiệm thu.
-- **Kiểm chéo Minh:** hồ sơ AI-assisted của Mercedes và gid 19/20 nằm tại [kiem_cheo_minh](../../ban_giao/kiem_cheo_minh/README.md) và [phiếu kiểm lại](../../ban_giao/kiem_cheo_minh/kiem_lai/README.md). Mercedes đã được nối trong bản làm việc của Văn; phần Minh chờ đồng bộ; các frame gid 19/20 có 3/3/8 điểm vẫn dưới ngưỡng 10 và cần xác nhận của nhóm. Repo chưa ghi lượt kiểm độc lập do Văn trực tiếp xác nhận.
+- **Phase 1:** bản làm việc khúc 12–18 hiện có 59 Shape sau khi loại 5 khối có tâm ngoài 40 m; bản gốc giữ 63 Shape. [Hồ sơ kiểm chéo](../../ban_giao/kiem_cheo_van/README.md) lưu số liệu và các phát hiện kỹ thuật.
+- **Phase 2:** khúc 12–18 hiện còn 10 Track và 2 Shape một frame sau khi lọc các nhãn ngoài 40 m. Bản khúc Văn đã nối Mercedes gid 3 ở frame 16–18; đoạn 18–20 phía Minh chờ đồng bộ từ bản của nhóm. Bản gốc không đổi.
+- **Frame gối:** frame 12 khớp 12/12. Theo hồ sơ bản local của Vũ, sau khi đồng bộ các khúc và lọc ngoài 40 m, frame 18 khớp 7/7. Gói chỉ chứa phần Văn; kết quả này chưa phải kết quả ghép của nhánh hiện tại, cần Vũ/Minh đồng bộ các khúc còn lại.
+- **Kiểm chéo Minh:** hồ sơ AI-assisted của Mercedes và gid 19/20 nằm tại [kiem_cheo_minh](../../ban_giao/kiem_cheo_minh/README.md) và [phiếu kiểm lại](../../ban_giao/kiem_cheo_minh/kiem_lai/README.md). Mercedes đã được nối trong bản làm việc; các nhãn tâm ngoài 40 m đã bị loại khỏi P1/P2 làm việc; goc/ giữ nguyên. Repo chưa ghi lượt kiểm độc lập do Văn trực tiếp xác nhận.
 
 ## 4. Bằng chứng
 
 - Phase 1: [bản làm việc](../../nop_bai/p1/2.json), [bản gốc](../../nop_bai/p1/goc/2.json)
 - Phase 2: [bản làm việc](../../nop_bai/p2/2.json), [bản gốc](../../nop_bai/p2/goc/2.json)
-- Sổ ID: [SO_ID.csv](../../SO_ID.csv). Bản ghép `nop_bai/p2/nhom.json` chờ Vũ tạo sau khi đồng bộ bản Minh.
+- Tracking ghép: `nop_bai/p2/nhom.json` chờ nhóm đồng bộ và tạo bản cuối. [SO_ID.csv](../../SO_ID.csv) hiện trên nhánh chưa được thay bằng sổ 17 gid của bản local Vũ.
 - Quyết định và kiểm chéo: [QUYET_DINH.md](../../QUYET_DINH.md), [KIEM_CHEO.md](../../KIEM_CHEO.md)
 
 ## 5. Ghi chú kỹ thuật
