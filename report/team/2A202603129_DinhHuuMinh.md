@@ -20,7 +20,8 @@ STT 3, nhóm NhungAnhChang3Chan, K5-L2. Khúc phụ trách: frame 18–24, gồm
 - hieu_chinh/3.json: hiệu chỉnh độc lập 0 và 12, task http://localhost:8080/tasks/60.
 - ban_giao/DOI_CHIEU_GID_MINH.csv: danh sách vật local cần ánh xạ gid.
 - BAN_GIAO_MINH.md: các ca khó, vị trí bản tracking nháp và dữ liệu còn thiếu.
-- Đã nhận JSON Phase 1 của Vũ từ commit 0225330; còn kiểm chéo hình học khúc 0–12. SO_ID.csv chờ dữ liệu gid thực tế; chưa có JSON Phase 2 cuối cùng.
+- ban_giao/KIEM_CHEO_MINH_VU.md và ban_giao/kiem_cheo_vu/: báo cáo, từng phát hiện, số điểm và mã băm bài Vũ đã rà.
+- Đã kiểm chéo Phase 1 của Vũ tại khúc 0–12: 251 Shape, đủ 13 frame; phát hiện 59 khối sau camera, 13 khối xe buýt gán Van, 5 khối thiếu truncated và thiếu hai người ở frame 12. Đã ghi biên bản, chờ Vũ sửa; các nghi vấn hình học được tách riêng. SO_ID.csv chờ dữ liệu gid thực tế; chưa có JSON Phase 2 cuối cùng.
 - Bàn giao lên repo gồm Phase 1 cá nhân, hiệu chỉnh, quyết định và tracking nháp; bài nhóm chưa đủ điều kiện tự kiểm cuối và chưa nộp LMS.
 
 ## Ghi chú kỹ thuật

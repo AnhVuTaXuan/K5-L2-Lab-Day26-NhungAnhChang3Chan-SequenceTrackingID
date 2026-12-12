@@ -1,0 +1,85 @@
+{
+  "review_date": "2026-12-12",
+  "reviewer": "Đinh Hữu Minh",
+  "owner": "Tạ Xuân Anh Vũ",
+  "phase": 1,
+  "reviewed_commit": "9518ef6d6f2674208cc9bf3691c657d4441bca9a",
+  "source_file_commit": "0225330",
+  "source_files": {
+    "nop_bai/p1/1.json": "2343080aa323f60278a130a5286c047a854079d9d7e2298c2d165ab71d9b58b0",
+    "nop_bai/p1/goc/1.json": "eed206f4da8906da46617e6cd35724ff882a18d843109512404fbb2e99b0a16a"
+  },
+  "shape_count": 251,
+  "original_shape_count": 213,
+  "frame_counts": {
+    "0": 20,
+    "1": 20,
+    "2": 20,
+    "3": 22,
+    "4": 19,
+    "5": 21,
+    "6": 21,
+    "7": 19,
+    "8": 19,
+    "9": 17,
+    "10": 17,
+    "11": 17,
+    "12": 19
+  },
+  "all_point_counts_at_least_10": true,
+  "min_points_inside": 11,
+  "max_points_inside": 1701,
+  "findings_by_case": {
+    "VU-QC01": 59,
+    "VU-QC05": 1,
+    "VU-QC02": 13,
+    "VU-QC06": 10,
+    "VU-QC07": 7,
+    "VU-QC04": 5,
+    "VU-QC08": 1,
+    "VU-QC03": 2
+  },
+  "labels_changed": false,
+  "group_validation_passed": false,
+  "visual_camera_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "orthographic_samples": [
+    {
+      "frame": 0,
+      "frame_object": 11
+    },
+    {
+      "frame": 0,
+      "frame_object": 13
+    },
+    {
+      "frame": 0,
+      "frame_object": 16
+    },
+    {
+      "frame": 6,
+      "frame_object": 5
+    },
+    {
+      "frame": 12,
+      "frame_object": 15
+    },
+    {
+      "frame": 12,
+      "frame_object": 16
+    }
+  ]
+}

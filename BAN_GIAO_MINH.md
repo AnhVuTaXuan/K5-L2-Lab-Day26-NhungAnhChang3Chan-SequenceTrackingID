@@ -11,10 +11,10 @@
 ## Cần nhận từ nhóm để chốt
 
 1. Văn: JSON Phase 1/Phase 2 hoặc backup của khúc 12–18; gid tương ứng từng vật tại frame 18; dải số đã cấp.
-2. Vũ: đã có JSON Phase 1 khúc 0–12 từ commit 0225330; còn kiểm chéo hình học, bảng gid/người cấp và bản ghép Phase 1 của nhóm.
+2. Vũ: đã có JSON Phase 1 khúc 0–12 từ commit 0225330; đã kiểm chéo hình học và ghi lỗi trong KIEM_CHEO.md, chờ Vũ sửa; còn bảng gid/người cấp và bản ghép Phase 1 của nhóm.
 3. Thông tin nhóm: TEAM.md đã có họ tên/MSSV đủ ba người từ commit 0225330; còn các quyết định đã thống nhất ở frame 0 và 12.
 
-Sau khi nhận đủ: đối chiếu gid, cập nhật SO_ID.csv bằng thông tin thực tế, xuất `nop_bai/p2/3.json` và `nop_bai/p2/goc/3.json`, kiểm chéo Vũ rồi ghi kết quả. Chưa có bàn giao gid nên chưa tạo các tệp Phase 2 cuối cùng.
+Sau khi nhận đủ: đối chiếu gid, cập nhật SO_ID.csv bằng thông tin thực tế, xuất `nop_bai/p2/3.json` và `nop_bai/p2/goc/3.json`, kiểm lại bản Vũ sửa rồi ghi kết quả. Chưa có bàn giao gid nên chưa tạo các tệp Phase 2 cuối cùng.
 
 ## Các ca cần nhóm xem
 
@@ -47,3 +47,8 @@ Lựa chọn: 1A, 2B, 3A, 4A, 5A, 6A, 7A, 8A, 9B, 10A. Nội dung chi tiết tro
 ## Cách các thành viên lấy bài
 
 Chạy `git pull origin main`, sau đó lấy hai tệp Phase 1 của Minh trong `nop_bai/p1/`. Bản tracking chưa chốt nằm riêng trong `ban_giao/`, không dùng thay JSON Phase 2 cuối cùng. Các liên kết localhost chỉ mở trên máy Minh; dữ liệu JSON trong repo là phần bàn giao dùng chung.
+
+
+## Kết quả Minh kiểm chéo Vũ
+
+Đã rà bản Phase 1 của Vũ gồm 251 Shape ở 0–12, kết luận chưa đạt, chờ Vũ sửa. Xem [biên bản chi tiết](ban_giao/KIEM_CHEO_MINH_VU.md). Bài và goc của Vũ giữ nguyên; chưa có Phase 2 để kiểm tracking. Sau khi Vũ sửa cần rà lại đúng các mã VU-QC01–08.

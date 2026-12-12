@@ -17,7 +17,7 @@
   "calibration_task": 60,
   "phase2_final": false,
   "gid_handover_received": false,
-  "vu_cross_review_completed": false,
+  "vu_cross_review_completed": true,
   "calibration_frames": {
     "0": 11,
     "12": 11
@@ -33,5 +33,7 @@
     "8A",
     "9B",
     "10A"
-  ]
+  ],
+  "vu_cross_review_passed": false,
+  "vu_cross_review_report": "ban_giao/KIEM_CHEO_MINH_VU.md"
 }

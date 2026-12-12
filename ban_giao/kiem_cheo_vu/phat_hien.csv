@@ -1,0 +1,99 @@
+﻿case_id,classification,frame,frame_object,json_shape_index_1based,label,x,y,points_inside,finding,status
+VU-QC01,Lỗi xác nhận,0,1,1,Pedestrian,-17.1459,-4.2467,52,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC05,Cần đối chiếu,0,2,2,Van,41.1413,3.1504,79,"Khoảng cách tâm XY từ gốc frame 0 khoảng 41.26 m, vượt 40 m; đối chiếu quy ước đo theo tâm đã được Minh duyệt, chưa coi là đồng thuận nhóm.",Chờ Vũ đối chiếu
+VU-QC01,Lỗi xác nhận,0,4,4,Pedestrian,-6.4956,-4.6486,375,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,0,5,5,Pedestrian,-6.5363,-5.4484,331,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC02,Lỗi xác nhận,0,13,13,Van,26.3042,0.2359,546,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,0,19,19,Pedestrian,-11.2018,20.213,58,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,0,20,20,Pedestrian,-17.0973,-4.9562,113,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC02,Lỗi xác nhận,1,1,21,Van,27.2764,0.3002,554,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,1,2,22,Pedestrian,-11.0563,20.4599,59,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,1,12,32,Pedestrian,-6.9107,-4.6792,365,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,1,13,33,Pedestrian,-6.8367,-5.4434,305,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,1,14,34,Pedestrian,-17.3873,-4.2152,71,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,1,15,35,Pedestrian,-17.4342,-5.0069,100,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,2,1,41,Pedestrian,-7.3742,-5.4608,241,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,2,3,43,Pedestrian,-7.1392,-4.7182,325,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,2,10,50,Pedestrian,-10.786,20.7187,55,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC02,Lỗi xác nhận,2,12,52,Van,28.1807,0.3934,586,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,2,14,54,Car,31.7552,6.2895,12,"Đáy thấp hơn mặt đường ước lượng 0.273 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC01,Lỗi xác nhận,2,19,59,Pedestrian,-17.7242,-4.9984,80,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,2,20,60,Pedestrian,-17.7129,-4.3298,82,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,3,1,61,Pedestrian,-18.1035,-4.3235,94,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,3,2,62,Pedestrian,-17.9973,-5.0099,83,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,3,3,63,Pedestrian,-7.6855,-5.4895,244,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,3,4,64,Pedestrian,-7.7235,-4.6193,265,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,3,6,66,Pedestrian,-10.5116,20.8633,40,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,3,18,78,Car,31.6342,6.1624,20,"Đáy thấp hơn mặt đường ước lượng 0.286 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC02,Lỗi xác nhận,3,19,79,Van,29.0406,0.3704,557,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,4,11,93,Car,31.7672,6.3011,12,"Đáy thấp hơn mặt đường ước lượng 0.285 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC02,Lỗi xác nhận,4,12,94,Van,29.7706,0.3484,553,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,4,15,97,Pedestrian,-7.9907,-4.6716,201,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,4,16,98,Pedestrian,-8.082,-5.4865,214,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,4,17,99,Pedestrian,-18.1494,-4.3229,74,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,4,18,100,Pedestrian,-18.1184,-5.0307,72,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,5,1,102,Pedestrian,-18.652,-4.3051,76,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,5,2,103,Pedestrian,-18.5696,-5.0042,68,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,5,3,104,Pedestrian,-9.9778,21.3357,40,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,5,4,105,Pedestrian,-8.3225,-4.7233,174,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,5,13,114,Car,31.6432,6.3052,18,"Đáy thấp hơn mặt đường ước lượng 0.305 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC02,Lỗi xác nhận,5,14,115,Van,30.6306,0.3259,520,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,5,21,122,Pedestrian,-8.4777,-5.468,186,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,6,1,123,Pedestrian,-9.9185,21.611,44,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,6,5,127,Car,31.6491,6.3116,11,"Đáy thấp hơn mặt đường ước lượng 0.313 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC02,Lỗi xác nhận,6,6,128,Van,31.3606,0.3054,567,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,6,18,140,Pedestrian,-18.8548,-5.0388,58,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,6,19,141,Pedestrian,-18.9293,-4.3204,75,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,6,20,142,Pedestrian,-8.8324,-5.4607,166,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,6,21,143,Pedestrian,-8.6931,-4.7416,168,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,7,3,146,Pedestrian,-9.0637,-4.7598,143,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,7,4,147,Pedestrian,-9.1882,-5.4833,132,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,7,5,148,Pedestrian,-19.2066,-4.3358,52,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,7,6,149,Pedestrian,-19.14,-5.0733,55,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,7,7,150,Pedestrian,-9.6083,21.8337,40,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC02,Lỗi xác nhận,7,12,155,Van,32.2206,0.2834,546,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,8,1,163,Car,31.6609,6.1945,28,"Đáy thấp hơn mặt đường ước lượng 0.329 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC02,Lỗi xác nhận,8,2,164,Van,33.0806,0.2614,553,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC07,Cần đối chiếu,8,8,170,Pedestrian,14.4806,-6.7421,284,Nhóm người gần bên phải dần rời ảnh trong 8–12. Đối chiếu từng vật với mép phải; không suy ra còn hợp lệ chỉ vì còn điểm LiDAR. Chưa có hiệu chuẩn camera để tự kết luận từng khối.,Chờ Vũ đối chiếu
+VU-QC07,Cần đối chiếu,8,9,171,Pedestrian,14.4529,-6.0351,276,Nhóm người gần bên phải dần rời ảnh trong 8–12. Đối chiếu từng vật với mép phải; không suy ra còn hợp lệ chỉ vì còn điểm LiDAR. Chưa có hiệu chuẩn camera để tự kết luận từng khối.,Chờ Vũ đối chiếu
+VU-QC01,Lỗi xác nhận,8,13,175,Pedestrian,-9.4343,-4.778,130,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,8,14,176,Pedestrian,-9.5445,-5.5359,121,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,8,15,177,Pedestrian,-19.384,-4.3514,57,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,8,16,178,Pedestrian,-19.4252,-5.1079,47,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC04,Lỗi xác nhận,8,17,179,Car,15.767,5.952,1145,"Xe con đỗ gần nhất bên trái bị cắt bởi mép ảnh, nhưng truncated=không; đề nghị truncated=có, giữ kích thước thật.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,9,1,182,Pedestrian,-9.8049,-4.7962,94,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,9,2,183,Pedestrian,-9.9002,-5.5586,114,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,9,3,184,Pedestrian,-19.7613,-4.3666,50,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,9,4,185,Pedestrian,-19.7104,-5.1425,47,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC07,Cần đối chiếu,9,5,186,Pedestrian,14.6912,-6.0337,294,Nhóm người gần bên phải dần rời ảnh trong 8–12. Đối chiếu từng vật với mép phải; không suy ra còn hợp lệ chỉ vì còn điểm LiDAR. Chưa có hiệu chuẩn camera để tự kết luận từng khối.,Chờ Vũ đối chiếu
+VU-QC04,Lỗi xác nhận,9,11,192,Car,15.7837,5.9452,1219,"Xe con đỗ gần nhất bên trái bị cắt bởi mép ảnh, nhưng truncated=không; đề nghị truncated=có, giữ kích thước thật.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,9,14,195,Car,31.6663,6.2009,57,"Đáy thấp hơn mặt đường ước lượng 0.333 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC02,Lỗi xác nhận,9,15,196,Van,33.9406,0.2395,589,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,10,1,199,Pedestrian,-20.0386,-4.382,45,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,10,2,200,Pedestrian,-10.1755,-4.8145,87,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC04,Lỗi xác nhận,10,3,201,Car,15.8004,5.9384,1340,"Xe con đỗ gần nhất bên trái bị cắt bởi mép ảnh, nhưng truncated=không; đề nghị truncated=có, giữ kích thước thật.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,10,6,204,Car,31.6716,6.2073,66,"Đáy thấp hơn mặt đường ước lượng 0.346 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC02,Lỗi xác nhận,10,7,205,Van,34.9305,0.2133,561,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,10,16,214,Pedestrian,-19.9956,-5.1771,41,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,10,17,215,Pedestrian,-10.2558,-5.5812,92,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,11,1,216,Pedestrian,-10.6114,-5.6038,90,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,11,2,217,Pedestrian,-10.5461,-4.8327,87,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC02,Lỗi xác nhận,11,11,226,Van,35.7905,0.1908,597,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,11,12,227,Car,31.679,6.3437,75,"Đáy thấp hơn mặt đường ước lượng 0.350 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC04,Lỗi xác nhận,11,15,230,Car,15.817,5.9317,1501,"Xe con đỗ gần nhất bên trái bị cắt bởi mép ảnh, nhưng truncated=không; đề nghị truncated=có, giữ kích thước thật.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,11,16,231,Pedestrian,-20.3807,-5.2116,37,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,11,17,232,Pedestrian,-20.316,-4.3973,45,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC07,Cần đối chiếu,12,5,237,Pedestrian,15.3759,-8.2878,232,Nhóm người gần bên phải dần rời ảnh trong 8–12. Đối chiếu từng vật với mép phải; không suy ra còn hợp lệ chỉ vì còn điểm LiDAR. Chưa có hiệu chuẩn camera để tự kết luận từng khối.,Chờ Vũ đối chiếu
+VU-QC07,Cần đối chiếu,12,6,238,Pedestrian,15.9786,-7.4644,270,Nhóm người gần bên phải dần rời ảnh trong 8–12. Đối chiếu từng vật với mép phải; không suy ra còn hợp lệ chỉ vì còn điểm LiDAR. Chưa có hiệu chuẩn camera để tự kết luận từng khối.,Chờ Vũ đối chiếu
+VU-QC07,Cần đối chiếu,12,7,239,Pedestrian,15.8642,-6.6807,329,Nhóm người gần bên phải dần rời ảnh trong 8–12. Đối chiếu từng vật với mép phải; không suy ra còn hợp lệ chỉ vì còn điểm LiDAR. Chưa có hiệu chuẩn camera để tự kết luận từng khối.,Chờ Vũ đối chiếu
+VU-QC07,Cần đối chiếu,12,8,240,Pedestrian,15.8061,-6.0296,377,Nhóm người gần bên phải dần rời ảnh trong 8–12. Đối chiếu từng vật với mép phải; không suy ra còn hợp lệ chỉ vì còn điểm LiDAR. Chưa có hiệu chuẩn camera để tự kết luận từng khối.,Chờ Vũ đối chiếu
+VU-QC01,Lỗi xác nhận,12,10,242,Pedestrian,-20.5659,-5.2462,38,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,12,11,243,Pedestrian,-20.5933,-4.4127,42,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,12,12,244,Pedestrian,-10.967,-5.6264,74,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC01,Lỗi xác nhận,12,13,245,Pedestrian,-10.9167,-4.8509,74,"Toàn bộ khối có x<0, phía sau camera trước đang nhìn dọc +X; không đáp ứng điều kiện xuất hiện trong ảnh camera.",Chờ Vũ sửa
+VU-QC02,Lỗi xác nhận,12,14,246,Van,37.0804,0.1631,565,"Khối tương ứng xe buýt lớn giữa đường, dài 7–8 m; không thuộc Van/minibus nhỏ theo guideline. Đề nghị loại, không đổi thành Truck.",Chờ Vũ sửa
+VU-QC06,Cần đối chiếu,12,15,247,Car,31.815,6.3475,78,"Đáy thấp hơn mặt đường ước lượng 0.338 m; cần rà Side/Front và mặt đường tại chỗ, chưa tự nâng khối theo phép fit.",Chờ Vũ đối chiếu
+VU-QC04,Lỗi xác nhận,12,18,250,Car,15.8318,6.0549,1701,"Xe con đỗ gần nhất bên trái bị cắt bởi mép ảnh, nhưng truncated=không; đề nghị truncated=có, giữ kích thước thật.",Chờ Vũ sửa
+VU-QC08,Cần đối chiếu,12,19,251,Cyclist,17.3464,3.9656,485,"Cùng người đi xe đạp có chiều dài khối 1.575 m ở 0 và 2.158 m ở 12, lệch khoảng 37.0%; rà bánh xe và kích thước thật ở frame rõ trước khi làm Track.",Chờ Vũ đối chiếu
+VU-QC03,Lỗi xác nhận,12,,,Pedestrian thiếu,23.9,8.03,96,"Người đứng/đi cạnh cây bên trái có trong ảnh frame 12, đủ điểm trong khối đối chiếu; bài Vũ chưa có Pedestrian tương ứng. Đề nghị Vũ bổ sung, tham chiếu hieu_chinh/3.json của Minh.",Chờ Vũ sửa
+VU-QC03,Lỗi xác nhận,12,,,Pedestrian thiếu,23.91,8.57,90,"Người đứng/đi cạnh cây bên trái có trong ảnh frame 12, đủ điểm trong khối đối chiếu; bài Vũ chưa có Pedestrian tương ứng. Đề nghị Vũ bổ sung, tham chiếu hieu_chinh/3.json của Minh.",Chờ Vũ sửa
