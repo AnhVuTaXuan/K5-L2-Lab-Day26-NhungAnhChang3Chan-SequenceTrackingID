@@ -49,3 +49,5 @@ Mỗi thành viên sao chép [mẫu báo cáo cá nhân](report/team/MSSV_HoTen.
 ## Bổ sung khúc 12–18
 
 Vũ phụ trách bàn giao khúc 12–18 với hỗ trợ AI trong việc gán cuboid. Khúc này dùng số tệp 2 theo sơ đồ chia frame. Phần giao gồm 43 Shape ở frame 13–17 và 20 Shape ở hai frame gối. Frame 12 lấy mốc từ bài đã rà của Vũ, frame 18 lấy mốc từ bài Minh. `nop_bai/p1/goc/2.json` lưu lần xuất đầu của phần Vũ bổ sung. Phần kiểm chéo độc lập sẽ được ghi theo người thực hiện.
+
+Vũ cũng phụ trách bàn giao Phase 2 cho khúc 12–18 với hỗ trợ AI. Xem [bảng gid ở frame gối](ban_giao/DOI_CHIEU_GID_12_18_DA_CAP.csv) và [SO_ID.csv](SO_ID.csv) để nối tiếp ở frame 18.

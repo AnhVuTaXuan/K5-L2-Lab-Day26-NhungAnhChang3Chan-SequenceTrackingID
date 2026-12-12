@@ -47,3 +47,11 @@ Hiện không thiếu thêm thông tin cá nhân của Minh để bàn giao. Nh�
 - [Bản ghép Phase 1](../nop_bai/p1/nhom.json) đã tự kiểm đạt, gồm 270 Shape trên 25 frame. Dùng bản này làm đầu vào cho Phase 2.
 - Frame 18 có 9 vật. Vật bổ sung là người sát mép trái, dùng gid dự kiến 15 nối tiếp từ frame 17. Người phía trong vỉa hè ở frame 24 vẫn giữ Shape Minh đã gán.
 - Các gid trong bảng bàn giao là gợi ý để đối chiếu với Track của Minh. Minh điền SO_ID.csv sau khi rà nhận diện và xác nhận mã.
+
+## Bàn giao Phase 2 cho Minh
+
+Bản Phase 2 của Vũ (frame 0–12) và khúc 12–18 do Vũ bổ sung với hỗ trợ AI đã được xuất từ CVAT. Bản làm việc nằm ở `nop_bai/p2/1.json` và `nop_bai/p2/2.json`. Các bản xuất đầu tiên nằm trong `goc/`.
+
+- [Bảng gid đã cấp ở frame 12 và 18](DOI_CHIEU_GID_12_18_DA_CAP.csv) có tọa độ và kích thước đã chuẩn hóa. Frame 12 có 12 vật và kiểm ghép báo 0 khác biệt. Frame 18 có 9 vật để Minh đối chiếu.
+- [SO_ID.csv](../SO_ID.csv) chứa các gid 1–20 và phạm vi quan sát đã kiểm đến frame 18. Minh nối lại các gid có sẵn, cập nhật frame cuối khi vật còn xuất hiện và dùng từ 21 nếu cần thêm gid mới.
+- Track gid 3 ở frame 7 và gid 17 ở frame 9 có keyframe nội suy với lần lượt 9 và 3 điểm trong hộp kiểm tra. Đã ghi occlusion=2 và uncertain=có.

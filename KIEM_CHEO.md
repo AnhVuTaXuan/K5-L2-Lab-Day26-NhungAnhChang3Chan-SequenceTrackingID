@@ -48,3 +48,7 @@ Vũ nhờ trợ lý AI kiểm tra trên bản `bedf2ee`, đối chiếu ảnh ca
 Sau lượt rà, Vũ bổ sung với hỗ trợ AI một Pedestrian tại frame 18 vào hai bản làm việc. Khối chứa 32 điểm LiDAR. Ở frame 24, người phía trong đã có Shape với 45 điểm LiDAR, nên giữ bản hiện có. Các bản gốc trong goc giữ nguyên. Vị trí xe ghi hình theo frame chưa có trong backup, nên kiểm tra khoảng cách ở ca người xa dựa trên đối chiếu ảnh và đặc điểm cảnh, không phải phép đo có pose chuẩn.
 
 Bản Phase 1 ghép lại có 270 Shape trong 25 frame. Công cụ ghép không báo khác biệt ở frame 12 và 18. Các ghi chú tại frame 17 được giữ để Minh đối chiếu trong Phase 2.
+
+## Tự kiểm tracking 0–18
+
+Vũ và trợ lý AI thực hiện tracking cho hai khúc đầu trên bản Phase 1 đã chốt. Bản 0–12 có 17 Track. Bản 12–18 có 13 Track và 2 Shape một frame. Đã kiểm tính duy nhất của gid trong từng frame, kích thước cố định theo Track và dữ liệu xuất lại từ CVAT. Ở frame 12, 12 vật trùng lớp, gid và hình học. Frame 18 có 9 vật chờ Minh đối chiếu với khúc cuối.
