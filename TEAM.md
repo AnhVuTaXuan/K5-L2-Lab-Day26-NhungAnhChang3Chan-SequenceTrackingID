@@ -37,3 +37,11 @@ python3 tools/kiem_tra.py --phase 2 --so-nguoi 3
 ## Cá nhân
 
 Mỗi thành viên sao chép [mẫu báo cáo cá nhân](report/team/MSSV_HoTen.md) và đặt tên theo MSSV và họ tên, ví dụ `report/team/20241234_NguyenVanAn.md`. Ghi phần việc thực tế và dẫn tới bản JSON trong `goc/` của hai phase cùng các dòng liên quan trong sổ nhóm.
+
+
+## Bàn giao phần Minh
+
+- Phase 1: [nop_bai/p1/3.json](nop_bai/p1/3.json), bản gốc [nop_bai/p1/goc/3.json](nop_bai/p1/goc/3.json): 50 cuboid tại 18–24.
+- Tracking nháp chưa có gid: [ban_giao/3_p2_nhap_chua_gid.json](ban_giao/3_p2_nhap_chua_gid.json).
+- [Hiệu chỉnh độc lập frame 0/12](hieu_chinh/3.json), [quyết định và dữ liệu còn chờ](BAN_GIAO_MINH.md), [báo cáo Minh](report/team/2A202603129_DinhHuuMinh.md).
+- Các URL localhost trong tài liệu chỉ dùng trên máy Minh; thành viên khác lấy JSON từ repo để ghép hoặc nhập vào CVAT của mình.

@@ -1,0 +1,37 @@
+{
+  "phase1_shapes": 50,
+  "phase1_frames": {
+    "18": 8,
+    "19": 7,
+    "20": 7,
+    "21": 8,
+    "22": 7,
+    "23": 7,
+    "24": 6
+  },
+  "native_points_length": 16,
+  "original_sha256": "51f89278ab8e2087de9a5354fc911f5e9e1039762fea0d0b54dc1e896ead042d",
+  "original_matches_current": true,
+  "cvat_task": 56,
+  "p2_draft_task": 59,
+  "calibration_task": 60,
+  "phase2_final": false,
+  "gid_handover_received": false,
+  "vu_cross_review_completed": false,
+  "calibration_frames": {
+    "0": 11,
+    "12": 11
+  },
+  "approved_case_choices": [
+    "1A",
+    "2B",
+    "3A",
+    "4A",
+    "5A",
+    "6A",
+    "7A",
+    "8A",
+    "9B",
+    "10A"
+  ]
+}

@@ -1,0 +1,10 @@
+﻿local_track,lop,mo_ta,frame_dau_local,frame_cuoi_local,gid_nhan_tu_Van,nguoi_cap_gid
+black_car_left,Car,"Xe con den sat mep trai, truoc van xanh",18,19,,
+blue_van,Van,"VW van xanh dang di nguoc chieu, roi anh sau frame 22",18,22,,
+mercedes,Car,"Mercedes den do ben trai, lo ro khi van di qua",21,24,,
+hatchback,Car,Xe hatchback den do sau Mercedes ben trai,18,24,,
+man_navy,Pedestrian,"Nguoi ao xanh dam, ben trai nhom ba nguoi",18,24,,
+man_shorts,Pedestrian,"Nguoi ao den quan short caro, giua nhom ba nguoi",18,24,,
+man_checked,Pedestrian,"Nguoi ao so mi caro, ben phai nhom ba nguoi",18,24,,
+far_inner,Pedestrian,"Nguoi xa phia trong via he, thieu diem frame 19",18,24,,
+far_outer,Pedestrian,"Nguoi xa phia ngoai via he; 22 va 24 noi suy thua diem, khong Outside tai 24",18,24,,

@@ -1,4 +1,20 @@
 # Sổ quyết định
 
-| # | Frame, vật | Câu hỏi | Đã chốt | Người ghi |
+Đinh Hữu Minh duyệt ngày 12/12/2026 theo thứ tự: **1A, 2B, 3A, 4A, 5A, 6A, 7A, 8A, 9B, 10A**. Đây là quyết định cho phần Minh; chưa thay thế bàn giao gid hoặc đồng thuận cả nhóm. Bản sổ của Văn chưa được bàn giao.
+
+| Ca | Frame | Lựa chọn | Quyết định và áp dụng | Trạng thái |
 |---|---|---|---|---|
+| 1 | 18–23 | A | Van xanh: giữ lớp Van và nhận diện; truncated ở 20–22; Outside tại 23 | Minh đã duyệt, đã áp dụng |
+| 2 | 18–20 | B | Xe con đen sát trái: theo xác nhận của Minh, đã khỏi vùng gán; Outside tại 20 | Minh đã duyệt, đã áp dụng |
+| 3 | 19 | A | Giữ liên kết người xa; rà vùng thân mở rộng còn 3 điểm. Không thêm Shape P1; Track nháp dùng occlusion=2, uncertain=có, không ghi Occluded hoàn toàn | Đã rà và sửa nháp; chờ đối chiếu gid |
+| 4 | 22, 24 | A | Giữ liên kết người xa; rà mở rộng còn 5 điểm ở 22 và 9 ở 24. Bỏ Outside tại 24, không ghi Occluded hoàn toàn; dùng occlusion=2, uncertain=có | Đã rà và sửa nháp; chờ đối chiếu gid |
+| 5 | 21–24 | A | Mercedes là Car, giữ kích thước; ưu tiên gid Văn đã cấp, chưa tự cấp gid mới | Minh đã duyệt, chờ bàn giao |
+| 6 | 18–24 | A | Hatchback là Car, Track riêng với Mercedes; giữ nhận diện và kích thước | Minh đã duyệt, đã áp dụng ở nháp |
+| 7 | 18–24 | A | Ba người gần nhau là ba Pedestrian/Track riêng; nối theo trang phục và quỹ đạo | Minh đã duyệt, đã áp dụng ở nháp |
+| 8 | 18–24 | A | Không gán cột biển báo, xe buýt lớn ngoài năm lớp và xe đạp dựng không người | Minh đã duyệt, đã áp dụng |
+| 9 | 0 | B | Áp dụng khoảng cách theo tâm. Tâm van đang ước lượng khoảng 41 m, ngoài ngưỡng nên không thêm Shape ở 0 | Minh đã duyệt; giá trị khoảng cách là ước lượng |
+| 10 | 12 | A | Giữ một Cyclist cho người và xe. Hai người cạnh cây có 96 và 90 điểm trong các khối đề xuất; bổ sung hai Pedestrian | Minh đã duyệt, đã kiểm tra và bổ sung |
+
+Các frame dưới ngưỡng điểm ở ca 3–4 vẫn là trạng thái ước lượng trong Track nháp, không được dùng để tuyên bố có Shape quan sát đủ điểm. Khi ghép với nhóm cần kiểm tra lại cùng gid và quy ước cho đoạn thưa điểm.
+
+Bằng chứng kiểm tra và lựa chọn: `ban_giao/duyet_10_ca_minh.json`.

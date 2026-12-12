@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-12",
+  "approved_by": "Đinh Hữu Minh",
+  "choices": {
+    "1": "A",
+    "2": "B",
+    "3": "A",
+    "4": "A",
+    "5": "A",
+    "6": "A",
+    "7": "A",
+    "8": "A",
+    "9": "B",
+    "10": "A"
+  },
+  "scope": "Phần Minh; chưa thay thế đồng thuận nhóm hoặc bàn giao gid",
+  "lidar_checks": [
+    {
+      "case": 3,
+      "frame": 19,
+      "points_inside_proposed_cuboid": 3,
+      "points_in_expanded_body_region": 3,
+      "fully_occluded": false,
+      "below_10": true
+    },
+    {
+      "case": 4,
+      "frame": 22,
+      "points_inside_proposed_cuboid": 3,
+      "points_in_expanded_body_region": 5,
+      "fully_occluded": false,
+      "below_10": true
+    },
+    {
+      "case": 4,
+      "frame": 24,
+      "points_inside_proposed_cuboid": 8,
+      "points_in_expanded_body_region": 9,
+      "fully_occluded": false,
+      "below_10": true
+    },
+    {
+      "case": 10,
+      "frame": 12,
+      "label": "Pedestrian",
+      "xy": [
+        23.9,
+        8.03
+      ],
+      "points_inside_proposed_cuboid": 96
+    },
+    {
+      "case": 10,
+      "frame": 12,
+      "label": "Pedestrian",
+      "xy": [
+        23.91,
+        8.57
+      ],
+      "points_inside_proposed_cuboid": 90
+    }
+  ],
+  "case9": {
+    "rule": "horizontal distance from sensor to cuboid center <=40m",
+    "estimated_center_xy": [
+      41.2,
+      3.4
+    ],
+    "estimated_horizontal_distance_m": 41.34,
+    "estimate_not_calibrated_ground_truth": true,
+    "decision": "Do not add Van at frame 0 under center-distance convention"
+  }
+}
