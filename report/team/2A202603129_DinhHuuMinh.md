@@ -9,7 +9,7 @@ STT 3, nhóm NhungAnhChang3Chan, K5-L2. Khúc phụ trách: frame 18–24, gồm
 - Hiệu chỉnh độc lập 11 khối ở mỗi frame 0 và 12 trong `hieu_chinh/3.json`. Hai người cạnh cây ở frame 12 có 96 và 90 điểm trong hộp.
 - Bản gốc Phase 1 khúc Minh giữ 50 Shape; bản làm việc hiện có 33 Shape sau khi rà người sát mép trái và loại nhãn có tâm ngoài 40 m. Bản ghép nhóm có 249 Shape.
 - Kiểm chéo Vũ ở 0–12, phát hiện các nhóm lỗi gồm người sau camera, bus bị gán Van, thiếu người và thiếu truncated. Đã [kiểm lại 176 Shape](../../ban_giao/kiem_cheo_vu/kiem_lai_176/README.md) và đóng VU-QC01–08.
-- Phase 2 có 9 Track và một Shape đơn trong [bản xuất](../../nop_bai/p2/3.json) từ [CVAT local](http://localhost:8080/tasks/62). Khớp cả 9 vật tại frame 18. Đã cập nhật 9 mốc cuối trong [sổ 20 gid](../../SO_ID.csv). [Biên bản](../../BAN_GIAO_MINH.md) ghi kết quả ghép thử và các ca cần kiểm chéo.
+- Bản làm việc Phase 2 hiện có 6 Track và 1 Shape đơn trong [bản xuất](../../nop_bai/p2/3.json). Frame 18 khớp 7/7 vật với khúc giữa; [sổ ID nhóm](../../SO_ID.csv) có 17 gid sau lọc phạm vi. Bản bàn giao ban đầu tại a10c21e có 9 Track và 1 Shape; số liệu đó là lịch sử, không phải bản hiện hành.
 
 ## Tự đánh giá
 
