@@ -33,9 +33,15 @@ Nêu 3 trường hợp khó nhất nhóm gặp phải (ghi rõ frame, vật / `g
 2. ...
 3. ...
 
-## 5. Tổng hợp đóng góp
+## 5. Trách nhiệm theo phân công
 
-Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEAM.md) và các tệp `report/team/<MSSV>_<HoTen>.md`.
+| Thành viên | Khúc | Trách nhiệm |
+|---|---|---|
+| [Tạ Xuân Anh Vũ](2A202603173_TaXuanAnhVu.md) | 0–12 | Ghép, tự kiểm và tổng hợp biên bản nhóm |
+| [Trần Anh Văn](2A202603058_TranAnhVan.md) | 12–18 | Giữ sổ quyết định và đối chiếu hai frame gối |
+| [Đinh Hữu Minh](2A202603129_DinhHuuMinh.md) | 18–24 | Nối khúc cuối, tổng hợp sổ gid và kiểm chéo khúc đầu |
+
+Xem [TEAM.md](../../TEAM.md) và [gói bàn giao](../../ban_giao/BAN_GIAO_VU_KHUC_12_18.md) để đối chiếu hồ sơ từng khúc.
 
 ## 6. Nếu làm lại (đề xuất bổ sung guideline)
 
