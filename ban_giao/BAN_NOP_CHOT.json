@@ -1,5 +1,5 @@
 {
-  "decision": "Vu selected current annotations for submission with disclosed sparse-point limitations",
+  "decision": "Group decision recorded by Vu under GUIDELINE.md unspecified-case procedure: retain both sparse Phase 2 estimates; no separate Coach approval pending",
   "annotation_base_commit": "21d540f9615079adb4931ed88695f72c82dd051a",
   "files_sha256": {
     "nop_bai/p1/1.json": "b176764105446bd765fb6ccfb246fa4ad5270447b51b3515eb1a79071ae58611",
@@ -30,6 +30,7 @@
       "points": 3
     }
   ],
-  "coach_exception_confirmed": false,
-  "lms_submission_confirmed": false
+  "lms_submission_confirmed": false,
+  "separate_coach_approval_pending": false,
+  "decision_authority": "Group decision per GUIDELINE.md, recorded by Vu"
 }

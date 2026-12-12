@@ -160,6 +160,6 @@
     ],
     "occluded": false,
     "uncertain": "có",
-    "status": "geometry_and_threshold_acceptance_pending"
+    "status": "retained_by_group_decision_under_guideline_unspecified_case_rule"
   }
 }

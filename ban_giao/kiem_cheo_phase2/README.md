@@ -15,3 +15,7 @@ Rà lại PCD xác nhận Car gid 3 frame 7 có 9 điểm và Pedestrian gid 17 
 ## Tình trạng duyệt
 
 Bản ghép đồng bộ được dựng từ ba chunk; báo cáo rà kỹ thuật có hỗ trợ Codex. Văn chưa xác nhận kiểm chéo độc lập trực tiếp; hai keyframe thưa điểm được ghi riêng là chưa nghiệm thu theo ngưỡng 10 điểm.
+
+## Chốt quy ước hai frame thưa điểm
+
+Theo phần mở đầu GUIDELINE.md, ca chưa quy định được nhóm chốt và ghi vào QUYET_DINH.md. Nhóm chốt theo quyết định của Vũ: giữ gid 3/frame 7 (9 điểm) và gid 17/frame 9 (3 điểm) dưới dạng trạng thái ước lượng Phase 2 trong cùng Track/gid; uncertain=có, Occluded=false. Không thêm Shape Phase 1 tại hai vị trí dưới ngưỡng. Quyết định này không cần chờ Coach duyệt riêng; không tuyên bố hai frame có đủ 10 điểm và không thay thế kiểm chéo trực quan.

@@ -16,4 +16,8 @@ Kết quả đếm điểm trong hộp chưa chứng minh tất cả điểm đ�
 
 ## Hai frame Phase 2
 
-Đếm lại gid 3/frame 7 = 9 điểm; gid 17/frame 9 = 3 điểm. Giữ nguyên annotation vì chưa có bằng chứng để chỉnh hình học. Việc ủy quyền xử lý không thay đổi ngưỡng 10 điểm trong GUIDELINE.md. Chưa nhận được quy ước cụ thể của Coach cho trường hợp nội suy còn 1–9 điểm; không ghi hai frame là đạt hoặc bị che hoàn toàn (0 điểm).
+Đếm lại gid 3/frame 7 = 9 điểm; gid 17/frame 9 = 3 điểm. Giữ nguyên annotation vì chưa có bằng chứng để chỉnh hình học. Việc ủy quyền xử lý không thay đổi ngưỡng 10 điểm trong GUIDELINE.md. Nhóm đã chốt giữ hai trạng thái ước lượng theo GUIDELINE.md; không cần chờ Coach duyệt riêng, không ghi hai frame đủ 10 điểm hoặc bị che hoàn toàn (0 điểm).
+
+## Chốt quy ước hai frame thưa điểm
+
+Theo phần mở đầu GUIDELINE.md, ca chưa quy định được nhóm chốt và ghi vào QUYET_DINH.md. Nhóm chốt theo quyết định của Vũ: giữ gid 3/frame 7 (9 điểm) và gid 17/frame 9 (3 điểm) dưới dạng trạng thái ước lượng Phase 2 trong cùng Track/gid; uncertain=có, Occluded=false. Không thêm Shape Phase 1 tại hai vị trí dưới ngưỡng. Quyết định này không cần chờ Coach duyệt riêng; không tuyên bố hai frame có đủ 10 điểm và không thay thế kiểm chéo trực quan.

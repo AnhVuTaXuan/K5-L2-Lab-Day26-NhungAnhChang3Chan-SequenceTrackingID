@@ -25,10 +25,14 @@ Theo quy ước đo ngang từ gốc đến tâm và ngưỡng tối đa 40 m, �
 
 ## Sửa cờ hai frame thưa điểm — 13/12/2026
 
-Codex thực hiện theo yêu cầu Vũ: tắt Occluded tại gid 3/frame 7 (9 điểm) và gid 17/frame 9 (3 điểm) trong P2/1 và bản ghép. Không có bằng chứng che hoàn toàn 0 điểm để dùng cờ này. Giữ một Track/gid, hình học và uncertain=có; không gán occlusion=0/1/2 vì guideline giới hạn thuộc tính đó cho vật còn ít nhất 10 điểm. Đây là sửa cờ có căn cứ, chưa phải nghiệm thu ngưỡng điểm hay xác nhận Coach chấp nhận nội suy 1–9 điểm. Bản gốc giữ nguyên.
+Codex thực hiện theo yêu cầu Vũ: tắt Occluded tại gid 3/frame 7 (9 điểm) và gid 17/frame 9 (3 điểm) trong P2/1 và bản ghép. Không có bằng chứng che hoàn toàn 0 điểm để dùng cờ này. Giữ một Track/gid, hình học và uncertain=có; không gán occlusion=0/1/2 vì guideline giới hạn thuộc tính đó cho vật còn ít nhất 10 điểm. Cách giữ hai trạng thái ước lượng đã được nhóm chốt theo phần mở đầu GUIDELINE.md; không xác nhận chúng đạt ngưỡng 10 điểm. Bản gốc giữ nguyên.
 
 ## Quyết định chốt bản nộp của Vũ — 13/12/2026
 
 Sau khi mở task P2 0–12 trên CVAT và xác nhận hai đối tượng có ít điểm, Vũ yêu cầu giữ nguyên Car gid 3/frame 7 (9 điểm) và Pedestrian gid 17/frame 9 (3 điểm), ghi rõ trong báo cáo và chốt bản nộp hiện tại. Giữ hình học, cùng Track/gid, uncertain=có và Occluded=false theo bản repo; không thay đổi annotation trong lần chốt này. Số điểm là kết quả đo PCD đã lưu, không phải số đếm mới trên CVAT.
 
-Hai frame vẫn dưới ngưỡng 10 điểm; việc chốt nộp là quyết định của Vũ, không phải xác nhận Coach chấp nhận ngoại lệ hoặc xác nhận toàn bộ kiểm chéo trực quan đã hoàn thành. Các giới hạn đã công bố được giữ trong hồ sơ để đánh giá.
+Hai frame vẫn dưới ngưỡng 10 điểm. Cách biểu diễn Phase 2 đã được nhóm chốt theo GUIDELINE.md; không còn mục chờ Coach duyệt riêng. Kiểm chéo trực quan độc lập vẫn có giới hạn như đã công bố.
+
+## Chốt quy ước hai frame thưa điểm
+
+Theo phần mở đầu GUIDELINE.md, ca chưa quy định được nhóm chốt và ghi vào QUYET_DINH.md. Nhóm chốt theo quyết định của Vũ: giữ gid 3/frame 7 (9 điểm) và gid 17/frame 9 (3 điểm) dưới dạng trạng thái ước lượng Phase 2 trong cùng Track/gid; uncertain=có, Occluded=false. Không thêm Shape Phase 1 tại hai vị trí dưới ngưỡng. Quyết định này không cần chờ Coach duyệt riêng; không tuyên bố hai frame có đủ 10 điểm và không thay thế kiểm chéo trực quan.
