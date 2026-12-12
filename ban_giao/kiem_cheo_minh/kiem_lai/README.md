@@ -1,21 +1,22 @@
 # Kiểm lại phần Minh — frame 18–24
 
-**Trạng thái: chờ kiểm chéo độc lập và bản sửa sau góp ý.** Repo hiện ghi Văn chưa thực hiện lượt kiểm chéo độc lập khúc Phase 1 của Minh; các mục Phase 2 cũng còn cần Vũ/Văn đối chiếu. Vì vậy phiếu này là nơi ghi kết quả tiếp theo, không phải biên bản đạt.
+**Trạng thái: rà kỹ thuật đã cập nhật, còn chờ xác nhận độc lập và quyết định nhóm cho các frame dưới ngưỡng.**
 
-## Nguồn cần chốt
+## Nguồn
 
-- Bản đang có: [nop_bai/p2/3.json](../../../nop_bai/p2/3.json)
-- Bản xuất gốc: [nop_bai/p2/goc/3.json](../../../nop_bai/p2/goc/3.json)
-- SHA-256 hiện tại của hai tệp trùng nhau: 75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b.
-- Báo cáo hiện trạng: [hồ sơ Minh](../README.md) và [biên bản chung](../../../KIEM_CHEO.md).
+- Bản làm việc Minh: [nop_bai/p2/3.json](../../../nop_bai/p2/3.json), SHA-256 bản đã nối theo gói Vũ: `0c0b39bc71d13cfe22526ebbd18290421d17ab90adc851675578416891741eac` (chưa được kèm trong gói; bản trên nhánh vẫn giống goc).
+- Bản gốc: [nop_bai/p2/goc/3.json](../../../nop_bai/p2/goc/3.json), SHA-256: 75670fd27db5e955fde841cfd2c3728b65dda37650d4ddd53936ce34755ae88b.
+- Bản Phase 2 nhóm theo hồ sơ Vũ: `nop_bai/p2/nhom.json`, SHA-256 dự kiến `122115dc19bbe5f96d06f9eef5f6afffa04a07445e7b64817a7fedde1b44c7c7`; chưa có trong gói/nhánh nhận.
+- [Biên bản kiểm chéo chung](../../../KIEM_CHEO.md) · [Hồ sơ Minh](../README.md).
 
-## Checklist lượt kiểm lại
+## Kết quả
 
-| Mục | Nội dung cần đối chiếu | Kết quả lượt kiểm |
+| Mục | Nội dung rà | Kết quả |
 |---|---|---|
-| P2-MINH-01 | Frame 18: đủ vật, lớp, gid, hình học và khớp khúc liền trước | Chờ ghi nhận độc lập |
-| P2-MINH-02 | Mercedes gid 3: nhận diện xe đỗ qua đoạn van che; trạng thái 16–21, không tự suy ra che hoàn toàn từ 0 điểm trong hộp thử | Chờ Văn/Vũ kết luận |
-| P2-MINH-03 | Gid 19 frame 19 (3 điểm), gid 20 frame 22 (3 điểm), frame 24 (8 điểm): xử lý theo ngưỡng và quy ước track; nếu đổi frame cuối thì cập nhật SO_ID.csv | Chờ thống nhất |
-| P2-MINH-04 | Sau sửa: tự kiểm Phase 2, đối chiếu hai tệp xuất và gốc, ghi SHA-256, người kiểm, commit và từng mã mục đã đóng | Chưa thực hiện |
+| P2-MINH-01 | Frame 18 đủ vật và khớp khúc liền trước | Bản thử Vũ báo 10/10; nhánh nhận hiện 10/9, chờ đồng bộ bản Minh |
+| P2-MINH-02 | Mercedes gid 3 qua đoạn van che | Bản thử nối frames 16–20; bản nhận chỉ cập nhật phía Văn 16–18, chưa cập nhật phía Minh; frame 16 có 29 điểm, frames 17–20 có 0 điểm trong hộp thử và bật Occluded. Bản gốc giữ nguyên |
+| P2-MINH-03 | Gid 19 frame 19; gid 20 frames 22 và 24 | 3/3/8 điểm, dưới ngưỡng 10; chưa sửa và chờ quyết định nhóm |
+| P2-MINH-04 | Ghép cả chuỗi, gid, SO_ID và sai khác biên | Kết quả bản thử Vũ: 20 Track, 280 lượt Track-frame, 0 sai khác; chưa phải kết quả nhánh nhận |
+| P2-MINH-05 | Kiểm chéo độc lập của Văn và duyệt cuối | Chờ xác nhận độc lập và đồng bộ đủ tệp |
 
-Khi có kết quả, cập nhật từng dòng bằng bằng chứng cụ thể và thêm ngày, người kiểm, commit của bản được rà. Giữ nguyên dữ liệu gốc; không đánh dấu đạt chỉ dựa vào việc JSON hợp lệ hoặc ghép thử thành công.
+Rà camera hỗ trợ việc nối liên tục Mercedes khi van che khuất, nhưng không tự giải quyết các lượt gid 19/20 dưới ngưỡng. Không xem bản này là duyệt LMS cuối cho đến khi nhóm xem các mục còn chờ.
