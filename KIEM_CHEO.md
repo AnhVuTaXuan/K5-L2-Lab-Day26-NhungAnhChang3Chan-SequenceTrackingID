@@ -62,9 +62,19 @@ Rà kỹ thuật có hỗ trợ Codex. Văn đã push phần khúc 12–18; lư�
 - Mercedes gid 3 được nối qua frames 16–20 ở hai tệp làm việc; kích thước giữ ổn định, bật Occluded frames 17–20. Bản gốc goc/ giữ nguyên.
 - Gid 19/20 và Car gid 18 đều có tâm ngoài 40 m; đã loại các Track khỏi Phase 2 làm việc/SO_ID. Van gid 14 ở frame 1 có tâm 40,24 m nên frame này cũng đã bỏ; Track bắt đầu ở frame 2.
 - Ghép lại còn 17 Track (gid 1–17), 256 lượt Track-frame hoạt động, 269 shape record gồm Outside; frame 12 khớp 12/12, frame 18 khớp 7/7, CSV biên có 0 khác biệt.
-- Car gid 3 frame 7 (9 điểm) và Pedestrian gid 17 frame 9 (3 điểm) là hai frame thưa điểm; đã đánh dấu cờ Occluded/uncertain để giữ Track, không gán thuộc tính occlusion vì dưới 10 điểm. Keyframe P2 còn lại không bị đánh dấu Occluded có ít nhất 12 điểm; P1 thấp nhất 11 điểm.
+- Car gid 3 frame 7 (9 điểm) và Pedestrian gid 17 frame 9 (3 điểm) là hai frame thưa điểm; đã tắt Occluded tại commit `1c491ac`, giữ uncertain=có và liên kết Track, không gán thuộc tính occlusion vì dưới 10 điểm. Ngoài hai frame thưa điểm nêu trên, keyframe P2 còn lại không bị đánh dấu Occluded có ít nhất 12 điểm; P1 thấp nhất 11 điểm.
 - Các shape có tâm ngoài 40 m đã được loại khỏi bản làm việc: 24 Shape Phase 1 và các keyframe tương ứng trong P2; goc/ giữ nguyên. gid 14 bắt đầu ở frame 2; gid 18/19/20 không còn trong SO_ID.
 
 Kết quả rà riêng hai keyframe thưa điểm (9 và 3 điểm) được ghi tại [rà kỹ thuật keyframe thưa](ban_giao/kiem_cheo_phase2/RA_SOAT_KY_THUAT_KEYFRAME_THUA.md). Đây là rà kỹ thuật có hỗ trợ Codex, không phải xác nhận trực tiếp của Văn; chưa nghiệm thu ngưỡng 10 điểm.
 
 Bằng chứng chi tiết ở ban_giao/kiem_cheo_phase2/README.md, ban_giao/kiem_cheo_phase2/RA_SOAT_KY_THUAT_KEYFRAME_THUA.md, ban_giao/kiem_cheo_minh/README.md và ban_giao/kiem_cheo_minh/kiem_lai/README.md. Hai keyframe thưa điểm chưa được nghiệm thu theo ngưỡng 10 điểm; Văn chưa có xác nhận kiểm độc lập trực tiếp trong repo.
+
+## Trạng thái nộp có ghi nhận giới hạn — 13/12/2026
+
+Vũ chọn giữ bản hiện tại để nộp kèm ghi chú, không tuyên bố hai frame thưa điểm đã đạt ngưỡng hoặc đã được Coach duyệt ngoại lệ.
+
+- Car gid 3/frame 7: 9 điểm; Pedestrian gid 17/frame 9: 3 điểm. Đã tắt Occluded tại commit `1c491ac`, giữ uncertain=có và cùng Track/gid; không nới hộp để đạt số điểm. Đây là trạng thái ước lượng chưa nghiệm thu theo ngưỡng 10 điểm.
+- Rà kỹ thuật Phase 1 Minh: 33/33 Shape có 32–14046 điểm, tâm XY trong 20,51377–31,80267 m; frame nối 18 khớp 6/6 Shape. Bằng chứng: `ban_giao/kiem_cheo_minh/kiem_lai/RA_KY_THUAT_20261213.md` và CSV đi kèm.
+- Kiểm tra tự động không thay thế kiểm chéo trực quan về lớp, độ khít, đáy, hướng và camera visibility. Phần kiểm chéo trực quan độc lập chưa có xác nhận; không đánh dấu hoàn tất C5.
+- Hồ sơ ghi đầy đủ hạn chế để Coach đánh giá. Chưa có mức trừ điểm cố định cho hai ca này trong rubric.
+- Mỗi thành viên tự nộp link repo trên LMS. Chưa có bằng chứng xác nhận đã nộp LMS. Email cá nhân chưa cung cấp, theo yêu cầu để bổ sung sau của Vũ.
